@@ -1,0 +1,54 @@
+{
+  "model": "gemini-3.6-flash",
+  "models_tried": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash"
+  ],
+  "analyses": [
+    {
+      "hook_summary": "The host asks what happens to your phone when you delete a state-mandated messenger app, accompanied by animated graphics showing the app being thrown into a trash bin.",
+      "hook_quote": "Что происходит с телефоном, с которого удалили мессенджер Макс?",
+      "hook_type": "question",
+      "first_30s": "The opening creates urgency by highlighting new security research about hidden app tracking, introduces the channel, asks for engagement, and teasers solutions for turning off stealth tracking features.",
+      "structure_beats": [
+        "Introduction to state messenger forced adoption and security research findings",
+        "Expert breakdown of how the app detects VPNs and scans network targets",
+        "Privacy analysis of contact list syncing, lack of end-to-end encryption, and server logs",
+        "Explanation of remote feature flags causing custom behavior per device",
+        "What remains on servers versus local devices when the app is uninstalled",
+        "Actionable safety tips to isolate and restrict the app"
+      ],
+      "retention_devices": [
+        "On-screen graphic callouts and animated UI mockups",
+        "Remote expert interview cut-ins with expert title badges",
+        "Sponsor integration tied directly to the topic (VPN workaround)",
+        "Numbered step-by-step safety tips on screen",
+        "Comment call-to-action with safety reminder"
+      ],
+      "visual_style": "mixed (studio talking head with motion graphics, remote video call inserts, and close-up phone/server footage)",
+      "language": "Russian",
+      "why_it_worked": "It tackles a high-stakes privacy concern with objective third-party cybersecurity findings and expert testimony. Instead of just raising alarm, it provides realistic technical workarounds, keeping viewers engaged for practical solutions.",
+      "angle_for_creator": "What REALLY happens to your data when you delete popular Indian apps? Technical breakdown of background server logs versus local app deletion using real packet capture analysis.",
+      "video_id": "TERlMHKTkKw",
+      "url": "https://www.youtube.com/watch?v=TERlMHKTkKw",
+      "title": "MAX шпионит за нами? Что под капотом у национального мессенджера",
+      "channel_title": "7x7 Горизонтальная Россия",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 202593,
+      "views_per_day": 19772,
+      "outlier_x": 24.99,
+      "published": "2026-11-19",
+      "model": "gemini-3.6-flash"
+    }
+  ],
+  "errors": [
+    "WD0XDOdcq_o: gemini-3.8-flash: The read operation timed out",
+    "6E2cBXFCDyQ: gemini-3.8-flash: The read operation timed out",
+    "13x3enmFPM0: gemini-3.8-flash: The read operation timed out",
+    "uz-Iq7nCfnA: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "R4M7R-j9Qfk: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "aN-65z6bvKk: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "Time budget reached; skipped 1 video(s)."
+  ]
+}

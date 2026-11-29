@@ -1,0 +1,26 @@
+{
+  "youtube_quota_units_estimate": 1809,
+  "videos": 228,
+  "channels": 191,
+  "lookback_days": 14,
+  "errors": [],
+  "run_at_utc": "2026-11-29T18:55:34Z",
+  "run_date_ist": "2026-11-30",
+  "gemini_model": "gemini-3.6-flash",
+  "gemini_analysed": 1,
+  "gemini_errors": [
+    "WD0XDOdcq_o: gemini-3.8-flash: The read operation timed out",
+    "6E2cBXFCDyQ: gemini-3.8-flash: The read operation timed out",
+    "13x3enmFPM0: gemini-3.8-flash: The read operation timed out",
+    "uz-Iq7nCfnA: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "R4M7R-j9Qfk: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "aN-65z6bvKk: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "Time budget reached; skipped 1 video(s)."
+  ],
+  "method": {
+    "views_per_day": "views / days since upload (min 0.5 day)",
+    "outlier_x": "video views / channel's lifetime average views per video",
+    "opportunity_score": "60% x demand percentile (median views/day of a topic's top 10) + 0.4 x % of those top 10 from channels under 100k subs",
+    "format": "Short if duration <= 180 s, else Long-form"
+  }
+}
