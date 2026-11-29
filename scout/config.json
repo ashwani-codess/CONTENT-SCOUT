@@ -16,7 +16,8 @@
       "gemini-3.5-flash-lite",
       "gemini-flash-lite-latest"
     ],
-    "seconds_between_calls": 8
+    "seconds_between_calls": 6,
+    "time_budget_minutes": 18
   },
   "channels": {
     "A": {

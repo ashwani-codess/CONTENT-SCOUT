@@ -53,7 +53,7 @@ def http_post_json(url: str, body: dict, headers: dict | None = None) -> dict:
     h = {"Content-Type": "application/json"}
     h.update(headers or {})
     req = urllib.request.Request(url, data=data, headers=h, method="POST")
-    with urllib.request.urlopen(req, timeout=300) as r:
+    with urllib.request.urlopen(req, timeout=150) as r:
         return json.loads(r.read().decode("utf-8"))
 
 
@@ -299,7 +299,14 @@ def analyse_with_gemini(cfg: dict, key: str, rows: list[dict]) -> dict:
         result["errors"].append("No suitable Gemini model found for this key.")
         return result
     mi = 0
-    for i, r in enumerate(choose_videos(cfg, rows)):
+    picked = choose_videos(cfg, rows)
+    deadline = time.monotonic() + g.get("time_budget_minutes", 18) * 60
+    for i, r in enumerate(picked):
+        if time.monotonic() > deadline:
+            result["errors"].append(f"Time budget reached; skipped {len(picked) - i} video(s).")
+            print(f"Gemini: time budget reached, skipping {len(picked) - i} video(s)", flush=True)
+            break
+        print(f"Gemini {i + 1}/{len(picked)}: {r['video_id']} ({r['duration_s']} s)", flush=True)
         letter = r["target_channel"].split("/")[0]
         about = cfg["channels"][letter]["about"]
         body = {
@@ -329,8 +336,8 @@ def analyse_with_gemini(cfg: dict, key: str, rows: list[dict]) -> dict:
                 except urllib.error.HTTPError as e:
                     err = f"{model}: {safe_error(e)}"
                     quota_zero = e.code == 429 and "limit: 0" in err
-                    if e.code in (429, 500, 503) and not quota_zero and attempt < 2:
-                        time.sleep(30 * (attempt + 1))
+                    if e.code in (429, 500, 503) and not quota_zero and attempt < 2 and time.monotonic() < deadline:
+                        time.sleep(20 * (attempt + 1))
                         continue
                     # a model problem (not the video's): try the next model
                     switch = e.code in (403, 404) or quota_zero or (e.code == 429 and result["model"] is None)
@@ -344,7 +351,9 @@ def analyse_with_gemini(cfg: dict, key: str, rows: list[dict]) -> dict:
             break
         if data is None:
             result["errors"].append(f"{r['video_id']}: {err}")
+            print("  failed:", err[:200], flush=True)
             continue
+        print("  ok via", result["model"], flush=True)
         data.update({k: r[k] for k in ("video_id", "url", "title", "channel_title", "target_channel",
                                        "format", "views", "views_per_day", "outlier_x", "published")})
         data["model"] = result["model"]
@@ -392,12 +401,19 @@ def run(out_dir: Path | None = None) -> int:
     latest = out_dir / "latest"
 
     rows, topics, meta = scout_youtube(cfg, yt_key, now)
-    print(f"Scout: {len(rows)} videos, {len(topics)} topics, ~{meta['youtube_quota_units_estimate']} quota units")
+    print(f"Scout: {len(rows)} videos, {len(topics)} topics, ~{meta['youtube_quota_units_estimate']} quota units", flush=True)
+    for err in meta["errors"]:
+        print("  scout error:", err[:200], flush=True)
+    # Save the YouTube numbers first, so a slow or failed Gemini step never loses them.
+    if latest.exists():
+        shutil.rmtree(latest)
+    write_csv(latest / "videos.csv", rows)
+    write_csv(latest / "topics.csv", topics)
 
     gem = {"model": None, "analyses": [], "errors": ["GEMINI_API_KEY not set; skipped."]}
     if gm_key and rows:
         gem = analyse_with_gemini(cfg, gm_key, rows)
-        print(f"Gemini ({gem['model']}): {len(gem['analyses'])} videos analysed, {len(gem['errors'])} errors")
+        print(f"Gemini ({gem['model']}): {len(gem['analyses'])} videos analysed, {len(gem['errors'])} errors", flush=True)
 
     meta.update({
         "run_at_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -412,10 +428,6 @@ def run(out_dir: Path | None = None) -> int:
         },
     })
 
-    if latest.exists():
-        shutil.rmtree(latest)
-    write_csv(latest / "videos.csv", rows)
-    write_csv(latest / "topics.csv", topics)
     write_csv(latest / "gemini_analysis.csv", flat_analyses(gem["analyses"]))
     (latest / "gemini_analysis.json").write_text(json.dumps(gem, ensure_ascii=False, indent=2), encoding="utf-8")
     (latest / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")

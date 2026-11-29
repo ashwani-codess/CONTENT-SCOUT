@@ -123,5 +123,25 @@ def test_model_fallback():
     print("OK fallback:", res["models_tried"], "->", res["model"])
 
 
+def test_time_budget():
+    """After the time budget runs out, remaining videos are skipped instead of hanging the job."""
+    clock = {"t": 0.0}
+    scout.time.monotonic = lambda: clock["t"]
+
+    def slow_post(url, body, headers=None):
+        clock["t"] += 400          # each analysis "takes" 400 s
+        return fake_post(url, body, headers)
+
+    scout.http_get_json, scout.http_post_json = fake_get, slow_post
+    cfg = json.loads(scout.CONFIG_PATH.read_text())
+    rows, _, _ = scout.scout_youtube(cfg, "k", scout.now_utc())
+    res = scout.analyse_with_gemini(cfg, "AQ." + "z" * 50, rows)
+    budget = cfg["gemini"]["time_budget_minutes"] * 60
+    assert len(res["analyses"]) == -(-budget // 400), len(res["analyses"])
+    assert any("Time budget reached" in e for e in res["errors"]), res["errors"]
+    print("OK time budget:", len(res["analyses"]), "analysed before the", cfg["gemini"]["time_budget_minutes"], "min budget ran out")
+
+
 if __name__ == "__main__":
     test_model_fallback()
+    test_time_budget()
