@@ -1,0 +1,141 @@
+{
+  "lookback_days": 14,
+  "results_per_keyword": 15,
+  "gemini": {
+    "videos_to_analyse": 8,
+    "max_per_channel": 4,
+    "max_per_keyword": 2,
+    "min_views": 5000,
+    "max_video_minutes": 25,
+    "daily_video_hours_budget": 7,
+    "preferred_models": [
+      "gemini-3.8-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "gemini-flash-latest",
+      "gemini-3.5-flash-lite",
+      "gemini-flash-lite-latest"
+    ],
+    "seconds_between_calls": 8
+  },
+  "channels": {
+    "A": {
+      "name": "A — Tech Explainer",
+      "about": "Hinglish tech explainer channel for Indian viewers aged 18-30: how everyday apps, AI and the internet really work, explained by an engineer with on-screen evidence."
+    },
+    "B": {
+      "name": "B — Graphics Engineer",
+      "about": "Game-tech and graphics channel by a working graphics programmer: how game physics, rendering and GPUs really work, explained with side-by-side footage."
+    }
+  },
+  "keywords": [
+    {
+      "q": "app reverse engineering",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "how this app works hindi",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "astrotalk",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "rapido uber algorithm",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "zomato swiggy delivery algorithm",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "apps tracking your data",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "AI kaise kaam karta hai",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "tech news hindi",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "candy crush psychology",
+      "channel": "A",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "gta 6 physics",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "gta 6 vs gta 5",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "gta 6 graphics breakdown",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "game physics explained",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "how gpus work",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "ray tracing explained",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "directx 12 graphics programming",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "game engine c++",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "gta 6 hindi",
+      "channel": "B",
+      "region": "IN",
+      "lang": "hi"
+    }
+  ]
+}

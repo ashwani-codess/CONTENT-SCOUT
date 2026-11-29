@@ -1,0 +1,40 @@
+name: Nightly content scout
+
+on:
+  schedule:
+    - cron: "30 20 * * *"   # 20:30 UTC = 02:00 IST, two hours before the Claude night shift
+  workflow_dispatch: {}      # "Run workflow" button for a manual test
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Data Scout + Gemini Analyst
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scout/scout.py
+
+      - name: Save results to the repo
+        if: always()
+        run: |
+          git config user.name "content-scout-bot"
+          git config user.email "content-scout-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && echo "Nothing new" && exit 0
+          git commit -m "scout: $(TZ=Asia/Kolkata date +%F)"
+          git push
