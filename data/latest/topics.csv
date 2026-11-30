@@ -1,19 +1,19 @@
 topic,target_channel,videos_found,median_views_per_day,median_channel_subs,small_channel_pct,best_outlier_x,shorts_pct,opportunity_score
-gta 6 physics,B,15,1371008,1133000,20,62.63,70,61
-gta 6 hindi,B,15,4025246,63000000,0,21.6,20,60
-app reverse engineering,A,15,21368,202600,50,28.28,50,59
-game engine c++,B,15,6626,30100,90,6.03,20,57
-gta 6 vs gta 5,B,15,1920595,4920000,0,36.95,70,56
-game physics explained,B,15,11496,37250,70,60.17,70,56
-gta 6 graphics breakdown,B,15,760778,1850000,10,126.96,60,53
-astrotalk,A,15,12855,105950,50,4.19,60,52
-AI kaise kaam karta hai,A,15,41178,815000,20,8.19,50,50
-apps tracking your data,A,15,17130,224000,30,24.99,0,47
-tech news hindi,A,15,95996,11185000,0,34.76,10,46
-ray tracing explained,B,15,4140,31310,70,13.98,20,46
-how this app works hindi,A,15,8190,295000,40,10.25,0,41
-rapido uber algorithm,A,4,50,1124,75,0.75,100,41
-how gpus work,B,15,1540,8255,60,34.71,90,38
+gta 6 physics,B,15,1340077,1133000,20,62.75,70,61
+gta 6 hindi,B,15,3908118,63000000,0,12.49,10,60
+app reverse engineering,A,15,19138,202650,50,10.21,50,59
+AI kaise kaam karta hai,A,15,64963,366500,40,28.76,60,58
+gta 6 graphics breakdown,B,15,746004,1059500,20,128.34,70,57
+game engine c++,B,15,6703,30100,90,6.05,20,57
+gta 6 vs gta 5,B,15,1854772,6485000,0,38.46,60,56
+game physics explained,B,15,11194,37250,70,60.3,70,53
+apps tracking your data,A,15,14248,224000,40,25.03,0,51
+astrotalk,A,15,11933,105950,50,4.21,60,48
+tech news hindi,A,15,93096,11185000,0,34.79,10,46
+ray tracing explained,B,15,4258,31310,70,13.99,20,46
+how this app works hindi,A,15,12681,359000,30,63.29,10,44
+rapido uber algorithm,A,4,48,1124,75,0.75,100,41
+how gpus work,B,15,1484,8310,60,34.81,90,38
 zomato swiggy delivery algorithm,A,6,10,8,83,0.68,100,37
-directx 12 graphics programming,B,15,25,16,70,3.62,30,35
-candy crush psychology,A,8,1,14,75,2.0,62,30
+directx 12 graphics programming,B,15,23,16,70,3.52,30,35
+candy crush psychology,A,7,1,20,71,2.0,57,28

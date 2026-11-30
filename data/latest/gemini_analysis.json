@@ -6,49 +6,116 @@
   ],
   "analyses": [
     {
-      "hook_summary": "The host asks what happens to your phone when you delete a state-mandated messenger app, accompanied by animated graphics showing the app being thrown into a trash bin.",
-      "hook_quote": "Что происходит с телефоном, с которого удалили мессенджер Макс?",
-      "hook_type": "question",
-      "first_30s": "The opening creates urgency by highlighting new security research about hidden app tracking, introduces the channel, asks for engagement, and teasers solutions for turning off stealth tracking features.",
+      "hook_summary": "The presenter urgently warns anyone holding or considering a gold loan to stop because of a major crisis in the market.",
+      "hook_quote": "नमस्कार। अगर आपने अपने सोने पर लोन लिया है",
+      "hook_type": "bold claim",
+      "first_30s": "It creates immediate urgency by announcing a major shakeup in the gold loan market after RBI summoned top NBFC officials for an emergency 1.5-hour meeting, leaving viewers eager to know how their loans are impacted.",
       "structure_beats": [
-        "Introduction to state messenger forced adoption and security research findings",
-        "Expert breakdown of how the app detects VPNs and scans network targets",
-        "Privacy analysis of contact list syncing, lack of end-to-end encryption, and server logs",
-        "Explanation of remote feature flags causing custom behavior per device",
-        "What remains on servers versus local devices when the app is uninstalled",
-        "Actionable safety tips to isolate and restrict the app"
+        "Urgent warning on gold loan market disruption",
+        "Impact of falling gold prices on loan-to-value ratios",
+        "Spike in NPAs based on CIBIL data",
+        "New RBI rules on monthly installments and net owned funds",
+        "Summary and channel call to action"
       ],
       "retention_devices": [
-        "On-screen graphic callouts and animated UI mockups",
-        "Remote expert interview cut-ins with expert title badges",
-        "Sponsor integration tied directly to the topic (VPN workaround)",
-        "Numbered step-by-step safety tips on screen",
-        "Comment call-to-action with safety reminder"
+        "Open loops regarding secret meeting outcomes",
+        "High-stakes financial urgency",
+        "Specific numerical figures and regulatory deadlines",
+        "Breaking news graphic frame"
       ],
-      "visual_style": "mixed (studio talking head with motion graphics, remote video call inserts, and close-up phone/server footage)",
+      "visual_style": "mixed (static breaking news graphic card with newsroom style voiceover)",
+      "language": "Hindi",
+      "why_it_worked": "It leverages financial anxiety around gold loans by framing recent RBI regulatory meetings as an urgent crisis. By breaking down specific statistics like rising NPAs and new EMI mandates, it keeps borrowers hooked until the end.",
+      "angle_for_creator": "How RBI's new digital lending rules and AI credit scoring instantly affect your instant loan approval chances on apps like LoanTap.",
+      "video_id": "R4M7R-j9Qfk",
+      "url": "https://www.youtube.com/watch?v=R4M7R-j9Qfk",
+      "title": "Gold पर RBI का बड़ा अलर्ट! NBFC को सख्त हिदायत! Gold Loan NPA दोगुना! | Gold Loan News Today",
+      "channel_title": "Tech Net India",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 780443,
+      "views_per_day": 162003,
+      "outlier_x": 34.79,
+      "published": "2026-11-25",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "hook_summary": "A poor anthropomorphic lion in worn clothes steps out of a humble mud hut into a dry field, vowing to change his fate.",
+      "hook_quote": "आज मेरे पास कुछ नहीं है",
+      "hook_type": "story",
+      "first_30s": "The lion vows to change his life through farming, works tirelessly tilling dry soil and fetching well water, until rain finally transforms his fields into lush crops.",
+      "structure_beats": [
+        "Humble beginnings: Lion farms dry land through relentless hard work.",
+        "First business: Harvesting vegetables to make home-cooked thalis on a street cart.",
+        "First restaurant: Upgrading from a food cart to a small local eatery.",
+        "Massive scaling: Building central kitchens, factories, and nationwide logistics.",
+        "Empire & Redemption: Becoming a suit-wearing tycoon, winning over rivals, and uplifting local farmers."
+      ],
+      "retention_devices": [
+        "Rags-to-riches progression arc",
+        "Satisfying culinary prep sequence",
+        "Hyper-realistic AI animal characters",
+        "Rivalry and conflict resolution",
+        "Fast-paced visual storytelling"
+      ],
+      "visual_style": "animation / AI-generated 3D realistic cinematic animation with anthropomorphic animals",
+      "language": "Hindi",
+      "why_it_worked": "The video taps into a classic, emotionally resonant rags-to-riches story centered around Indian food culture and hard work. Stunning AI-generated visual storytelling keeps viewers captivated by showing rapid progression from poverty to an empire.",
+      "angle_for_creator": "How Zomato Built a Food Empire: The Tech and Logistics Infrastructure Behind Delivering 2 Million Meals Daily",
+      "video_id": "HWrIHU6WMMQ",
+      "url": "https://www.youtube.com/watch?v=HWrIHU6WMMQ",
+      "title": "🦁 गरीब किसान से बना करोड़पति! Sheru Bhai का Desi Thali Empire 😱 | 80 पार्ट की पूरी कहानी | AI 3D ",
+      "channel_title": "youtubeAI",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 918773,
+      "views_per_day": 246378,
+      "outlier_x": 28.76,
+      "published": "2026-11-26",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "hook_summary": "The presenter asks what happens to a phone after deleting a mandated messaging app, illustrated with on-screen phone graphics.",
+      "hook_quote": "Что происходит с телефоном, с которого удалили мессенджер Макс?",
+      "hook_type": "question",
+      "first_30s": "The host presents recent security findings showing how a government-backed app tracks VPNs, monitors online activity, and retains background data, prompting viewers to stay for solutions.",
+      "structure_beats": [
+        "Introduction to security research on the mandated app Max",
+        "Cybersecurity expert explains hidden VPN detection and traffic scanning",
+        "Sponsor segment highlighting alternative VPN solutions",
+        "Analysis of contact tracing, server logging, and dynamic feature flags",
+        "Assessment of what data remains after deleting the application",
+        "Practical security recommendations for mandatory users"
+      ],
+      "retention_devices": [
+        "Expert interview soundbites",
+        "On-screen graphics & text overlays",
+        "Pattern interrupts with b-roll footage",
+        "Actionable security tips",
+        "Open loops regarding app deletion risks"
+      ],
+      "visual_style": "mixed (studio talking head formatted with remote expert video calls and graphic screen overlays)",
       "language": "Russian",
-      "why_it_worked": "It tackles a high-stakes privacy concern with objective third-party cybersecurity findings and expert testimony. Instead of just raising alarm, it provides realistic technical workarounds, keeping viewers engaged for practical solutions.",
-      "angle_for_creator": "What REALLY happens to your data when you delete popular Indian apps? Technical breakdown of background server logs versus local app deletion using real packet capture analysis.",
+      "why_it_worked": "The video addresses widespread user anxiety over mandatory software by offering concrete technical research rather than speculation. Combining expert soundbites with clear actionable advice keeps viewers engaged and provides genuine utility.",
+      "angle_for_creator": "What Popular Government & Telecom Apps In India Actually Track On Your Phone: A Technical Security Audit",
       "video_id": "TERlMHKTkKw",
       "url": "https://www.youtube.com/watch?v=TERlMHKTkKw",
       "title": "MAX шпионит за нами? Что под капотом у национального мессенджера",
       "channel_title": "7x7 Горизонтальная Россия",
       "target_channel": "A",
       "format": "Long-form",
-      "views": 202593,
-      "views_per_day": 19772,
-      "outlier_x": 24.99,
+      "views": 202918,
+      "views_per_day": 19241,
+      "outlier_x": 25.03,
       "published": "2026-11-19",
       "model": "gemini-3.6-flash"
     }
   ],
   "errors": [
     "WD0XDOdcq_o: gemini-3.8-flash: The read operation timed out",
-    "6E2cBXFCDyQ: gemini-3.8-flash: The read operation timed out",
+    "E3UfUHQx3Qc: gemini-3.8-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "6E2cBXFCDyQ: gemini-3.8-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "13x3enmFPM0: gemini-3.8-flash: The read operation timed out",
-    "uz-Iq7nCfnA: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "R4M7R-j9Qfk: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "aN-65z6bvKk: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "Time budget reached; skipped 1 video(s)."
+    "uz-Iq7nCfnA: gemini-3.8-flash: The read operation timed out"
   ]
 }
