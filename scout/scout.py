@@ -24,6 +24,7 @@ import math
 import os
 import re
 import shutil
+import socket
 import statistics
 import sys
 import time
@@ -48,13 +49,24 @@ def http_get_json(url: str, params: dict, headers: dict | None = None) -> dict:
         return json.loads(r.read().decode("utf-8"))
 
 
+POST_TIMEOUT_S = 150      # set per call by analyse_with_gemini (sized to the video)
+
+
 def http_post_json(url: str, body: dict, headers: dict | None = None) -> dict:
     data = json.dumps(body).encode("utf-8")
     h = {"Content-Type": "application/json"}
     h.update(headers or {})
     req = urllib.request.Request(url, data=data, headers=h, method="POST")
-    with urllib.request.urlopen(req, timeout=150) as r:
+    with urllib.request.urlopen(req, timeout=POST_TIMEOUT_S) as r:
         return json.loads(r.read().decode("utf-8"))
+
+
+def is_timeout(e: Exception) -> bool:
+    if isinstance(e, (TimeoutError, socket.timeout)):
+        return True
+    if isinstance(e, urllib.error.URLError) and isinstance(getattr(e, "reason", None), (TimeoutError, socket.timeout)):
+        return True
+    return "timed out" in str(e).lower()
 
 
 def safe_error(e: Exception) -> str:
@@ -85,6 +97,31 @@ def iso_duration_seconds(d: str) -> int:
         return 0
     days, h, mi, s = (int(x) if x else 0 for x in m.groups())
     return days * 86400 + h * 3600 + mi * 60 + s
+
+
+def other_script_share(text: str) -> float:
+    """Share of the title's letters that are neither Latin nor Devanagari (e.g. Cyrillic, Arabic, Tamil)."""
+    letters = [c for c in text if c.isalpha()]
+    if not letters:
+        return 0.0
+    def ok(c: str) -> bool:
+        o = ord(c)
+        return o < 0x250 or 0x900 <= o <= 0x97F or 0x1E00 <= o <= 0x1EFF
+    return sum(1 for c in letters if not ok(c)) / len(letters)
+
+
+def keep_video(title: str, lang: str, flt: dict) -> str | None:
+    """None if the video fits the channels, else the reason it is dropped."""
+    allowed = [a.lower() for a in flt.get("allowed_languages", ["hi", "en"])]
+    base = (lang or "").split("-")[0].lower()
+    if base and base not in ("zxx", "und", "mul") and base not in allowed:
+        return "other_language"
+    if other_script_share(title) > flt.get("max_other_script_share", 0.3):
+        return "other_language"
+    for term in flt.get("exclude_title_terms", []):
+        if re.search(r"(?<![\w])" + re.escape(term.lower()) + r"(?![\w])", title.lower()):
+            return "off_topic"
+    return None
 
 
 def chunks(seq, n):
@@ -158,8 +195,15 @@ def scout_youtube(cfg: dict, key: str, now: dt.datetime) -> tuple[list[dict], li
             channels[it["id"]] = it.get("statistics", {})
 
     rows = []
+    flt = cfg.get("filters", {})
+    dropped = {"other_language": [], "off_topic": []}
     for vid, v in videos.items():
         sn, st, cd = v["snippet"], v.get("statistics", {}), v.get("contentDetails", {})
+        lang = sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or ""
+        why = keep_video(sn.get("title", ""), lang, flt)
+        if why:
+            dropped[why].append(vid)
+            continue
         cs = channels.get(sn["channelId"], {})
         views = int(st.get("viewCount", 0) or 0)
         likes = int(st.get("likeCount", 0) or 0)
@@ -180,6 +224,7 @@ def scout_youtube(cfg: dict, key: str, now: dt.datetime) -> tuple[list[dict], li
             "target_channel": "/".join(sorted(hits[vid]["channels"])),
             "keywords": "; ".join(hits[vid]["keywords"]),
             "format": "Short" if 0 < dur <= 180 else "Long-form",
+            "language": lang,
             "duration_s": dur,
             "views": views,
             "likes": likes,
@@ -195,7 +240,9 @@ def scout_youtube(cfg: dict, key: str, now: dt.datetime) -> tuple[list[dict], li
 
     topics = build_topics(cfg, rows, keyword_meta)
     meta = {"youtube_quota_units_estimate": quota, "videos": len(rows), "channels": len(channels),
-            "lookback_days": cfg["lookback_days"], "errors": errors}
+            "lookback_days": cfg["lookback_days"], "errors": errors,
+            "dropped_videos": {k: len(v) for k, v in dropped.items()},
+            "dropped_video_ids": {k: v[:50] for k, v in dropped.items()}}
     return rows, topics, meta
 
 
@@ -266,10 +313,12 @@ def candidate_models(key: str, preferred: list[str]) -> list[str]:
     return ordered + extra
 
 
-def choose_videos(cfg: dict, rows: list[dict]) -> list[dict]:
+def choose_videos(cfg: dict, rows: list[dict], skip_ids: set | frozenset = frozenset()) -> list[dict]:
+    """Top outliers to analyse tonight, spread across channels and keywords.
+    Videos analysed on an earlier night (skip_ids) are left out, so each night adds new ones."""
     g = cfg["gemini"]
     pool = [r for r in rows if r["views"] >= g["min_views"] and r["outlier_x"] is not None
-            and 0 < r["duration_s"] <= g["max_video_minutes"] * 60]
+            and 0 < r["duration_s"] <= g["max_video_minutes"] * 60 and r["video_id"] not in skip_ids]
     pool.sort(key=lambda r: (r["outlier_x"], r["views_per_day"]), reverse=True)
     picked, per_ch, per_kw, seconds = [], {}, {}, 0
     budget = g["daily_video_hours_budget"] * 3600
@@ -289,22 +338,32 @@ def choose_videos(cfg: dict, rows: list[dict]) -> list[dict]:
     return picked
 
 
-def analyse_with_gemini(cfg: dict, key: str, rows: list[dict]) -> dict:
-    """Analyse the chosen videos. If a model refuses (not on the free tier, quota 0,
-    not found), move to the next candidate model and retry that video."""
+def analyse_with_gemini(cfg: dict, key: str, rows: list[dict], skip_ids: set | frozenset = frozenset()) -> dict:
+    """Analyse the chosen videos.
+
+    Two kinds of model problem are handled differently from a problem with the video:
+    - refused  (403/404, or a free quota of 0): the model is dropped for the whole run;
+    - overloaded (timeout, 500/502/503/504 "high demand", or 429): after one short retry,
+      that video moves on to the next model, and the overloaded model goes to the back.
+    The model that last worked is tried first for the next video.
+    """
+    global POST_TIMEOUT_S
     g = cfg["gemini"]
     models = candidate_models(key, g["preferred_models"])
-    result = {"model": None, "models_tried": [], "analyses": [], "errors": []}
+    result = {"model": None, "models_tried": [], "analyses": [], "errors": [], "overloads": {}}
     if not models:
         result["errors"].append("No suitable Gemini model found for this key.")
         return result
-    mi = 0
-    picked = choose_videos(cfg, rows)
-    deadline = time.monotonic() + g.get("time_budget_minutes", 18) * 60
+    picked = choose_videos(cfg, rows, skip_ids)
+    deadline = time.monotonic() + g.get("time_budget_minutes", 24) * 60
+    max_models = g.get("max_models_per_video", 3)
+    max_timeout = g.get("request_timeout_max_seconds", 240)
     for i, r in enumerate(picked):
-        if time.monotonic() > deadline:
-            result["errors"].append(f"Time budget reached; skipped {len(picked) - i} video(s).")
-            print(f"Gemini: time budget reached, skipping {len(picked) - i} video(s)", flush=True)
+        left = deadline - time.monotonic()
+        if left < 60 or not models:
+            why = "Time budget reached" if models else "No Gemini model left"
+            result["errors"].append(f"{why}; skipped {len(picked) - i} video(s).")
+            print(f"Gemini: {why.lower()}, skipping {len(picked) - i} video(s)", flush=True)
             break
         print(f"Gemini {i + 1}/{len(picked)}: {r['video_id']} ({r['duration_s']} s)", flush=True)
         letter = r["target_channel"].split("/")[0]
@@ -319,39 +378,61 @@ def analyse_with_gemini(cfg: dict, key: str, rows: list[dict]) -> dict:
         }
         if i:
             time.sleep(g["seconds_between_calls"])
-        data, err = None, None
-        while data is None and mi < len(models):
-            model = models[mi]
+        data, errs, tried = None, [], 0
+        while data is None and models and tried < max_models:
+            left = deadline - time.monotonic()
+            if left < 60:
+                errs.append("time budget reached")
+                break
+            model = models[0]
+            tried += 1
             if model not in result["models_tried"]:
                 result["models_tried"].append(model)
-            switch = False
-            for attempt in range(3):
+            POST_TIMEOUT_S = max(30, min(max_timeout, 90 + 0.15 * r["duration_s"], left - 10))
+            problem = None                      # None | "refused" | "overloaded" | "video"
+            for attempt in range(2):
                 try:
                     resp = http_post_json(f"{GEMINI}/models/{model}:generateContent", body,
                                           headers={"x-goog-api-key": key})
                     text = resp["candidates"][0]["content"]["parts"][0]["text"]
                     data = json.loads(text)
-                    result["model"] = model
+                    problem = None
                     break
                 except urllib.error.HTTPError as e:
-                    err = f"{model}: {safe_error(e)}"
-                    quota_zero = e.code == 429 and "limit: 0" in err
-                    if e.code in (429, 500, 503) and not quota_zero and attempt < 2 and time.monotonic() < deadline:
-                        time.sleep(20 * (attempt + 1))
-                        continue
-                    # a model problem (not the video's): try the next model
-                    switch = e.code in (403, 404) or quota_zero or (e.code == 429 and result["model"] is None)
+                    msg = safe_error(e)
+                    errs.append(f"{model}: {msg[:160]}")
+                    if e.code in (403, 404) or (e.code == 429 and "limit: 0" in msg):
+                        problem = "refused"
+                        break
+                    if e.code in (429, 500, 502, 503, 504):
+                        problem = "overloaded"
+                        if attempt == 0 and deadline - time.monotonic() > 120:
+                            time.sleep(15)      # one short retry on the same model
+                            continue
+                        break
+                    problem = "video"           # 400 etc.: this video can't be read
                     break
                 except Exception as e:
-                    err = f"{model}: {safe_error(e)}"
+                    errs.append(f"{model}: {safe_error(e)[:160]}")
+                    problem = "overloaded" if is_timeout(e) else "video"
                     break
-            if data is None and switch:
-                mi += 1
-                continue
-            break
+            if data is not None:
+                result["model"] = model
+                break
+            if problem == "refused":
+                models.pop(0)
+                print(f"  {model} refused; dropped for this run", flush=True)
+            elif problem == "overloaded":
+                result["overloads"][model] = result["overloads"].get(model, 0) + 1
+                if len(models) > 1:
+                    models.append(models.pop(0))     # next model gets this video now
+                    print(f"  {model} overloaded; trying {models[0]}", flush=True)
+            else:
+                break                                # the video's problem, not the model's
         if data is None:
+            err = " | ".join(errs) or "no model available"
             result["errors"].append(f"{r['video_id']}: {err}")
-            print("  failed:", err[:200], flush=True)
+            print("  failed:", err[:300], flush=True)
             continue
         print("  ok via", result["model"], flush=True)
         data.update({k: r[k] for k in ("video_id", "url", "title", "channel_title", "target_channel",
@@ -389,7 +470,42 @@ def flat_analyses(analyses: list[dict]) -> list[dict]:
     return out
 
 
-def run(out_dir: Path | None = None) -> int:
+def read_csv(path: Path) -> list[dict]:
+    if not path.exists() or not path.stat().st_size:
+        return []
+    with path.open(newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def update_library(lib: Path, run_date: str, topics: list[dict], analyses: list[dict]) -> dict:
+    """Keep what December's research adds up to, not just tonight's run.
+
+    gemini_library.csv  every video Gemini has analysed, newest first, one row per video
+    topics_history.csv  each night's topic scores, so trends over time can be charted
+    """
+    old = read_csv(lib / "gemini_library.csv")
+    new = [dict(a, analysed_on=run_date) for a in flat_analyses(analyses)]
+    seen = {r["video_id"] for r in new}
+    library = new + [r for r in old if r.get("video_id") not in seen]
+    hist = [r for r in read_csv(lib / "topics_history.csv") if r.get("run_date") != run_date]
+    hist += [dict({"run_date": run_date}, **t) for t in topics]
+    hist.sort(key=lambda r: (r["run_date"], r["topic"]))
+    write_csv(lib / "gemini_library.csv", library)
+    write_csv(lib / "topics_history.csv", hist)
+    return {"gemini_library_videos": len(library), "topic_history_days": len({r["run_date"] for r in hist})}
+
+
+def fresh_run_exists(out_dir: Path, hours: float) -> bool:
+    """True when data/latest already holds a good run from the last `hours` hours (used by the backup schedule)."""
+    try:
+        meta = json.loads((out_dir / "latest" / "meta.json").read_text(encoding="utf-8"))
+        ran = dt.datetime.strptime(meta["run_at_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+    except Exception:
+        return False
+    return meta.get("videos", 0) > 0 and (now_utc() - ran).total_seconds() < hours * 3600
+
+
+def run(out_dir: Path | None = None, scheduled: bool = False) -> int:
     cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     yt_key = os.environ.get("YT_API_KEY", "").strip()
     gm_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -399,6 +515,10 @@ def run(out_dir: Path | None = None) -> int:
     now = now_utc()
     out_dir = out_dir or ROOT / "data"
     latest = out_dir / "latest"
+    lib = out_dir / "library"
+    if scheduled and fresh_run_exists(out_dir, cfg.get("skip_if_fresh_hours", 10)):
+        print("A good run already happened in the last", cfg.get("skip_if_fresh_hours", 10), "hours; skipping this backup run.")
+        return 0
 
     rows, topics, meta = scout_youtube(cfg, yt_key, now)
     print(f"Scout: {len(rows)} videos, {len(topics)} topics, ~{meta['youtube_quota_units_estimate']} quota units", flush=True)
@@ -412,22 +532,29 @@ def run(out_dir: Path | None = None) -> int:
 
     gem = {"model": None, "analyses": [], "errors": ["GEMINI_API_KEY not set; skipped."]}
     if gm_key and rows:
-        gem = analyse_with_gemini(cfg, gm_key, rows)
+        done = set()
+        if cfg["gemini"].get("skip_already_analysed", True):
+            done = {r.get("video_id") for r in read_csv(lib / "gemini_library.csv")}
+        gem = analyse_with_gemini(cfg, gm_key, rows, done)
         print(f"Gemini ({gem['model']}): {len(gem['analyses'])} videos analysed, {len(gem['errors'])} errors", flush=True)
 
     meta.update({
         "run_at_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "run_date_ist": (now + dt.timedelta(hours=5, minutes=30)).strftime("%Y-%m-%d"),
         "gemini_model": gem["model"], "gemini_analysed": len(gem["analyses"]),
+        "gemini_models_tried": gem.get("models_tried", []), "gemini_overloads": gem.get("overloads", {}),
         "gemini_errors": gem["errors"],
         "method": {
             "views_per_day": "views / days since upload (min 0.5 day)",
             "outlier_x": "video views / channel's lifetime average views per video",
             "opportunity_score": "60% x demand percentile (median views/day of a topic's top 10) + 0.4 x % of those top 10 from channels under 100k subs",
             "format": "Short if duration <= 180 s, else Long-form",
+            "library": "data/library keeps every analysed video (a video is analysed once, ever) and each night's topic scores",
+            "filters": "videos whose audio language is not Hindi/English, whose title is mostly in another script, or whose title has an excluded term are dropped before any metric",
         },
     })
 
+    meta.update(update_library(lib, meta["run_date_ist"], topics, gem["analyses"]))
     write_csv(latest / "gemini_analysis.csv", flat_analyses(gem["analyses"]))
     (latest / "gemini_analysis.json").write_text(json.dumps(gem, ensure_ascii=False, indent=2), encoding="utf-8")
     (latest / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -440,4 +567,4 @@ def run(out_dir: Path | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(run())
+    sys.exit(run(scheduled="--scheduled" in sys.argv))

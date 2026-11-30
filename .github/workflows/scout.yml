@@ -2,8 +2,9 @@ name: Nightly content scout
 
 on:
   schedule:
-    - cron: "30 20 * * *"   # 20:30 UTC = 02:00 IST, two hours before the Claude night shift
-  workflow_dispatch: {}      # "Run workflow" button for a manual test
+    - cron: "17 16 * * *"   # 16:17 UTC = 21:47 IST, main run (GitHub often starts scheduled runs late)
+    - cron: "47 19 * * *"   # 19:47 UTC = 01:17 IST, backup: does nothing if the main run already worked
+  workflow_dispatch: {}      # "Run workflow" button for a manual run
 
 permissions:
   contents: write
@@ -15,7 +16,7 @@ concurrency:
 jobs:
   scout:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -27,7 +28,12 @@ jobs:
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scout/scout.py
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python scout/scout.py --scheduled
+          else
+            python scout/scout.py
+          fi
 
       - name: Save results to the repo
         if: always()
@@ -37,4 +43,5 @@ jobs:
           git add data
           git diff --cached --quiet && echo "Nothing new" && exit 0
           git commit -m "scout: $(TZ=Asia/Kolkata date +%F)"
+          git pull --rebase --autostash
           git push

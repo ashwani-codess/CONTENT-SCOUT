@@ -78,17 +78,16 @@ def main():
         assert files == ["gemini_analysis.csv", "gemini_analysis.json", "meta.json", "topics.csv", "videos.csv"], files
         assert "AIza" not in all_text and "AQ.zzz" not in all_text, "key leaked into output"
         assert scout.safe_error(Exception("bad key AQ." + "z" * 50)) == "bad key [key]"
-        assert len(topics) == 1 + 18, len(topics)
-        assert meta["gemini_analysed"] == 8, meta
+        cfg = json.loads(scout.CONFIG_PATH.read_text())
+        assert len(topics) == 1 + len(cfg["keywords"]), len(topics)
+        assert meta["gemini_analysed"] == cfg["gemini"]["videos_to_analyse"], meta
+        assert meta["gemini_library_videos"] == cfg["gemini"]["videos_to_analyse"], meta
+        assert (Path(d) / "library" / "topics_history.csv").exists()
         assert (Path(d) / "history" / meta["run_date_ist"] / "videos.csv").exists()
         print("OK", files, "| videos:", len(videos) - 1, "| topics:", len(topics) - 1,
               "| gemini rows:", len(gem) - 1, "| calls:", CALLS)
         print("top topic:", topics[1])
         print("quota estimate:", meta["youtube_quota_units_estimate"])
-
-
-if __name__ == "__main__":
-    main()
 
 
 def test_model_fallback():
@@ -118,7 +117,8 @@ def test_model_fallback():
     res = scout.analyse_with_gemini(cfg, "AQ." + "z" * 50, rows)
     assert res["model"] == "gemini-3.6-flash", res
     assert res["models_tried"] == ["gemini-3.8-flash", "gemini-3.6-flash"], res["models_tried"]
-    assert len(res["analyses"]) == 8 and not res["errors"], res["errors"]
+    target = cfg["gemini"]["videos_to_analyse"]
+    assert len(res["analyses"]) == target and not res["errors"], res["errors"]
     assert used.count("gemini-3.8-flash") == 1, used
     print("OK fallback:", res["models_tried"], "->", res["model"])
 
@@ -139,9 +139,115 @@ def test_time_budget():
     budget = cfg["gemini"]["time_budget_minutes"] * 60
     assert len(res["analyses"]) == -(-budget // 400), len(res["analyses"])
     assert any("Time budget reached" in e for e in res["errors"]), res["errors"]
+    scout.time.monotonic = REAL_MONOTONIC
     print("OK time budget:", len(res["analyses"]), "analysed before the", cfg["gemini"]["time_budget_minutes"], "min budget ran out")
 
 
+def test_overload_fallback():
+    """Last night's failure: 3.8 Flash times out and 3.6 Flash answers 503 'high demand'.
+    Each video must move on to the next model instead of failing, and later videos
+    must start with the model that worked."""
+    import io
+    import socket
+    import urllib.error
+
+    def models_get(url, params, headers=None):
+        if url.endswith("/models"):
+            return {"models": [{"name": f"models/{n}", "supportedGenerationMethods": ["generateContent"]}
+                               for n in ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash")]}
+        return fake_get(url, params, headers)
+
+    used = []
+
+    def post(url, body, headers=None):
+        model = url.split("/models/")[1].split(":")[0]
+        used.append(model)
+        if model == "gemini-3.8-flash":
+            raise socket.timeout("The read operation timed out")
+        if model == "gemini-3.6-flash":
+            raise urllib.error.HTTPError(url, 503, "busy", {}, io.BytesIO(
+                b'{"error":{"code":503,"message":"This model is currently experiencing high demand."}}'))
+        return fake_post(url, body, headers)
+
+    scout.http_get_json, scout.http_post_json = models_get, post
+    cfg = json.loads(scout.CONFIG_PATH.read_text())
+    rows, _, _ = scout.scout_youtube(cfg, "k", scout.now_utc())
+    res = scout.analyse_with_gemini(cfg, "AQ." + "z" * 50, rows)
+    target = cfg["gemini"]["videos_to_analyse"]
+    assert len(res["analyses"]) == target and not res["errors"], res["errors"]
+    assert res["model"] == "gemini-3.5-flash", res
+    # first video: 3.8 (timeout) -> 3.6 (503, one retry) -> 3.5 ok; every later video goes straight to 3.5
+    assert used[:4] == ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.6-flash", "gemini-3.5-flash"], used[:6]
+    assert used[4:] == ["gemini-3.5-flash"] * (target - 1), used[4:]
+    assert res["overloads"] == {"gemini-3.8-flash": 1, "gemini-3.6-flash": 1}, res["overloads"]
+    print("OK overload fallback:", res["models_tried"], "->", res["model"], "| calls:", len(used))
+
+
+def test_filters():
+    """Videos in other languages or off-topic are dropped before any metric."""
+    flt = json.loads(scout.CONFIG_PATH.read_text())["filters"]
+    keep = lambda title, lang="": scout.keep_video(title, lang, flt)
+    assert keep("GTA 6 vs GTA 5 physics") is None
+    assert keep("Ye app aapka data kaise leti hai | Hindi") is None
+    assert keep("ये ऐप आपका डेटा कैसे लेती है") is None                     # Devanagari Hindi is kept
+    assert keep("GTA 6 физика") == "other_language"                            # mostly Cyrillic
+    assert keep("Что под капотом у национального мессенджера") == "other_language"
+    assert keep("Tech review", "ru") == "other_language"                     # audio language says Russian
+    assert keep("Tech review", "en-US") is None and keep("Tech review", "hi") is None
+    assert keep("Tech review", "zxx") is None                                # "no speech" is not a language
+    assert keep("Gold पर RBI का बड़ा अलर्ट! Gold Loan NPA दोगुना") == "off_topic"
+    assert keep("Turbine engines explained") is None                         # "rbi" only as a whole word
+    assert keep("GTA 6 😱🔥 #shorts") is None                                # emoji are not letters
+
+    def get(url, params, headers=None):
+        res = fake_get(url, params, headers)
+        if url.endswith("/videos"):
+            for it in res["items"]:
+                if it["id"].endswith("_1"):
+                    it["snippet"]["title"] = "Что под капотом"
+                if it["id"].endswith("_2"):
+                    it["snippet"]["defaultAudioLanguage"] = "ta"
+        return res
+
+    scout.http_get_json = get
+    cfg = json.loads(scout.CONFIG_PATH.read_text())
+    rows, topics, meta = scout.scout_youtube(cfg, "k", scout.now_utc())
+    k = len(cfg["keywords"])
+    assert meta["dropped_videos"] == {"other_language": 2 * k, "off_topic": 0}, meta["dropped_videos"]
+    assert len(rows) == k * 5 - 2 * k and all(not r["video_id"].endswith(("_1", "_2")) for r in rows)
+    print("OK filters:", meta["dropped_videos"], "| kept", len(rows))
+
+
+def test_library_and_backup_run():
+    """Night 2 analyses NEW videos (night 1's are in the library), the topic history keeps one copy
+    per date, and a scheduled backup run right after a good run does nothing."""
+    CALLS["search"] = 0
+    scout.http_get_json, scout.http_post_json = fake_get, fake_post
+    cfg = json.loads(scout.CONFIG_PATH.read_text())
+    target = cfg["gemini"]["videos_to_analyse"]
+    with tempfile.TemporaryDirectory() as d:
+        assert scout.run(Path(d)) == 0
+        first = {r["video_id"] for r in scout.read_csv(Path(d) / "latest" / "gemini_analysis.csv")}
+        CALLS["search"] = 0                                   # same fake videos again
+        assert scout.run(Path(d)) == 0
+        second = {r["video_id"] for r in scout.read_csv(Path(d) / "latest" / "gemini_analysis.csv")}
+        assert len(first) == len(second) == target and not (first & second), (len(first), len(second))
+        lib = scout.read_csv(Path(d) / "library" / "gemini_library.csv")
+        assert len(lib) == 2 * target and {r["video_id"] for r in lib} == first | second
+        hist = scout.read_csv(Path(d) / "library" / "topics_history.csv")
+        assert len(hist) == len(cfg["keywords"]), len(hist)     # same date twice -> kept once
+        before = (Path(d) / "latest" / "meta.json").read_text()
+        assert scout.run(Path(d), scheduled=True) == 0
+        assert (Path(d) / "latest" / "meta.json").read_text() == before, "backup run should not touch data"
+    print("OK library:", len(lib), "videos after two nights, no repeats; backup run skipped")
+
+
+REAL_MONOTONIC = scout.time.monotonic
+
 if __name__ == "__main__":
+    main()
     test_model_fallback()
+    test_overload_fallback()
+    test_filters()
+    test_library_and_backup_run()
     test_time_budget()

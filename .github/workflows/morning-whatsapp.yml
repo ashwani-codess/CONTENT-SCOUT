@@ -1,0 +1,24 @@
+name: Morning WhatsApp
+
+on:
+  schedule:
+    - cron: "17 1 * * *"     # 01:17 UTC = 06:47 IST, after the Claude night shift
+  workflow_dispatch: {}       # "Run workflow" button to send a test message now
+
+permissions:
+  contents: read
+
+jobs:
+  whatsapp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send the morning message
+        env:
+          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+        run: python notify/whatsapp.py

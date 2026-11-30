@@ -1,13 +1,33 @@
 {
   "lookback_days": 14,
-  "results_per_keyword": 15,
+  "results_per_keyword": 25,
+  "filters": {
+    "allowed_languages": [
+      "hi",
+      "en"
+    ],
+    "max_other_script_share": 0.3,
+    "exclude_title_terms": [
+      "gold loan",
+      "rbi",
+      "nbfc",
+      "sensex",
+      "nifty",
+      "share market",
+      "stock market",
+      "mutual fund",
+      "ipo",
+      "loan",
+      "bhajan"
+    ]
+  },
   "gemini": {
-    "videos_to_analyse": 8,
-    "max_per_channel": 4,
+    "videos_to_analyse": 24,
+    "max_per_channel": 12,
     "max_per_keyword": 2,
     "min_views": 5000,
-    "max_video_minutes": 25,
-    "daily_video_hours_budget": 7,
+    "max_video_minutes": 15,
+    "daily_video_hours_budget": 6,
     "preferred_models": [
       "gemini-3.8-flash",
       "gemini-3.6-flash",
@@ -17,7 +37,10 @@
       "gemini-flash-lite-latest"
     ],
     "seconds_between_calls": 6,
-    "time_budget_minutes": 18
+    "time_budget_minutes": 60,
+    "max_models_per_video": 3,
+    "request_timeout_max_seconds": 240,
+    "skip_already_analysed": true
   },
   "channels": {
     "A": {
@@ -37,13 +60,49 @@
       "lang": "hi"
     },
     {
+      "q": "reverse engineering android app",
+      "channel": "A",
+      "region": null,
+      "lang": "en"
+    },
+    {
       "q": "how this app works hindi",
       "channel": "A",
       "region": "IN",
       "lang": "hi"
     },
     {
+      "q": "app kaise paise kamata hai",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "how apps make money",
+      "channel": "A",
+      "region": null,
+      "lang": "en"
+    },
+    {
       "q": "astrotalk",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "astrotalk app",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "astrology app india",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "jioastro",
       "channel": "A",
       "region": "IN",
       "lang": "hi"
@@ -55,7 +114,61 @@
       "lang": "hi"
     },
     {
+      "q": "rapido app",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "ola uber driver earnings",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "uber surge pricing",
+      "channel": "A",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "candy crush psychology",
+      "channel": "A",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "candy crush",
+      "channel": "A",
+      "region": null,
+      "lang": "en"
+    },
+    {
       "q": "zomato swiggy delivery algorithm",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "zomato app",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "blinkit zepto 10 minute delivery",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "pubg mobile",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "bgmi",
       "channel": "A",
       "region": "IN",
       "lang": "hi"
@@ -67,7 +180,43 @@
       "lang": "hi"
     },
     {
+      "q": "android permissions privacy",
+      "channel": "A",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "data privacy india",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "upi kaise kaam karta hai",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "instagram algorithm",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
       "q": "AI kaise kaam karta hai",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "chatgpt hindi",
+      "channel": "A",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "ai news hindi",
       "channel": "A",
       "region": "IN",
       "lang": "hi"
@@ -77,12 +226,6 @@
       "channel": "A",
       "region": "IN",
       "lang": "hi"
-    },
-    {
-      "q": "candy crush psychology",
-      "channel": "A",
-      "region": null,
-      "lang": "en"
     },
     {
       "q": "gta 6 physics",
@@ -103,6 +246,24 @@
       "lang": "en"
     },
     {
+      "q": "gta 6 pc",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "gta 6 ps5 pro",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "gta 6 hindi",
+      "channel": "B",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
       "q": "game physics explained",
       "channel": "B",
       "region": null,
@@ -115,7 +276,37 @@
       "lang": "en"
     },
     {
+      "q": "gpu hindi",
+      "channel": "B",
+      "region": "IN",
+      "lang": "hi"
+    },
+    {
+      "q": "nvidia gpu news",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
       "q": "ray tracing explained",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "dlss frame generation",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "unreal engine 5 nanite lumen",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "shader compilation stutter",
       "channel": "B",
       "region": null,
       "lang": "en"
@@ -127,16 +318,42 @@
       "lang": "en"
     },
     {
+      "q": "vulkan vs directx",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
+      "q": "graphics programming",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
+    },
+    {
       "q": "game engine c++",
       "channel": "B",
       "region": null,
       "lang": "en"
     },
     {
-      "q": "gta 6 hindi",
+      "q": "game development hindi",
       "channel": "B",
       "region": "IN",
       "lang": "hi"
+    },
+    {
+      "q": "ai in games",
+      "channel": "B",
+      "region": null,
+      "lang": "en"
     }
-  ]
+  ],
+  "skip_if_fresh_hours": 10,
+  "notify": {
+    "links": {
+      "Brief": "https://claude.ai/artifact/8PkZkazvXCsZ6vzey2x4AV",
+      "PDFs": "https://drive.google.com/drive/folders/1_0ONLc0qGt39dqjtOwbdzzyhxYYJ108E",
+      "Dashboard": "https://claude.ai/artifact/UqxWoaEpEsffJ9fwMoDxNy"
+    }
+  }
 }
