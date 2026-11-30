@@ -45,3 +45,7 @@ Edit `scout/config.json`: add or remove keywords (each with `channel` A or B), c
 ## Test locally
 
 `python -I tests/test_offline.py` runs the whole pipeline against fake API answers.
+
+## WhatsApp relay
+
+`notify/whatsapp.py --relay` runs every 30 minutes (`.github/workflows/morning-whatsapp.yml`). It reads the private iCal feed in the `CALENDAR_ICS_URL` secret and forwards each Content HQ reminder to WhatsApp once through CallMeBot (secrets `WHATSAPP_PHONE`, `CALLMEBOT_APIKEY`). `data/notify/sent.json` keeps hashes of what was sent, never the text.

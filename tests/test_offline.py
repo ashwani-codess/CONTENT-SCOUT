@@ -242,6 +242,68 @@ def test_library_and_backup_run():
     print("OK library:", len(lib), "videos after two nights, no repeats; backup run skipped")
 
 
+def test_whatsapp_plan():
+    """The morning WhatsApp reads today's plan event from the calendar's iCal feed."""
+    import datetime as dt
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "notify"))
+    import whatsapp
+    ics = "\r\n".join([
+        "BEGIN:VCALENDAR",
+        "BEGIN:VEVENT", "DTSTART:20261201T020000Z", "SUMMARY:Content HQ — Aaj ka plan",
+        "DESCRIPTION:07:30 Brief padho (10 min)\\n13:00 Ideas par approve/reject\\, 15 min\\n18:00 Test pho",
+        " ne setup\\ncontent-hq-key: plan|2026-12-01", "END:VEVENT",
+        "BEGIN:VEVENT", "DTSTART;TZID=Asia/Kolkata:20261202T073000", "SUMMARY:Content HQ — Aaj ka plan",
+        "DESCRIPTION:kal ka plan", "END:VEVENT",
+        "BEGIN:VEVENT", "DTSTART;VALUE=DATE:20261201", "SUMMARY:Somebody's birthday", "END:VEVENT",
+        "END:VCALENDAR"])
+    plan = whatsapp.todays_plan(ics, dt.date(2026, 12, 1))
+    assert plan == "07:30 Brief padho (10 min)\n13:00 Ideas par approve/reject, 15 min\n18:00 Test phone setup", repr(plan)
+    assert whatsapp.todays_plan(ics, dt.date(2026, 12, 2)) == "kal ka plan"
+    assert whatsapp.todays_plan(ics, dt.date(2026, 12, 3)) is None
+    msg = whatsapp.message(plan=plan, today=dt.date(2026, 12, 1))
+    assert "Aaj ka plan" in msg and "18:00 Test phone setup" in msg and "https://" in msg, msg
+    assert "content-hq-key" not in msg
+    print("OK whatsapp plan:", msg.splitlines()[0])
+
+
+def test_whatsapp_relay():
+    """The relay forwards each Content HQ reminder once, at the right time, and nothing else."""
+    import datetime as dt
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "notify"))
+    import whatsapp
+    ics = "\r\n".join([
+        "BEGIN:VCALENDAR",
+        "BEGIN:VEVENT", "UID:plan1", "DTSTART:20261201T023000Z", "SUMMARY:Content HQ — Aaj ka plan",
+        "DESCRIPTION:1. 08:30 · Brief padho\\ncontent-hq-key: plan|2026-12-01", "END:VEVENT",
+        "BEGIN:VEVENT", "UID:shoot1", "DTSTART;TZID=Asia/Kolkata:20261201T110000", "SUMMARY:Shoot: Channel A trailer",
+        "DESCRIPTION:A · Short\\ncontent-hq-key: A|Channel A trailer", "END:VEVENT",
+        "BEGIN:VEVENT", "UID:rev1", "DTSTART:20261129T053000Z", "RRULE:FREQ=WEEKLY;COUNT=4",
+        "SUMMARY:Content HQ: weekly research review", "DESCRIPTION:30 min review\\ncontent-hq-key: milestone|weekly", "END:VEVENT",
+        "BEGIN:VEVENT", "UID:bday", "DTSTART:20261201T030000Z", "SUMMARY:Dentist", "END:VEVENT",
+        "END:VCALENDAR"])
+    IST = whatsapp.IST
+    at = lambda h, m, d=1: dt.datetime(2026, 12, d, h, m, tzinfo=IST)
+    assert [t.split("\n")[0] for _, t in whatsapp.due_messages(ics, at(7, 59))] == []
+    first = whatsapp.due_messages(ics, at(8, 5))
+    assert len(first) == 1 and "Aaj ka plan" in first[0][1] and "Brief padho" in first[0][1], first
+    shoot = [t for _, t in whatsapp.due_messages(ics, at(10, 5))]
+    assert any(t.startswith("⏰ *Shoot: Channel A trailer*") and "11:00" in t for t in shoot), shoot
+    assert not any("Dentist" in t for _, t in whatsapp.due_messages(ics, at(9, 0)))
+    review = [t for _, t in whatsapp.due_messages(ics, at(10, 10, 6))]            # 2nd weekly occurrence, 6 Dec
+    assert any("weekly research review" in t for t in review), review
+
+    sent_texts = []
+    whatsapp.send = lambda text: sent_texts.append(text) or 0
+    with tempfile.TemporaryDirectory() as d:
+        state = Path(d) / "sent.json"
+        assert whatsapp.relay(at(10, 5), state, ics) == 0
+        n = len(sent_texts)
+        assert n == 2, sent_texts                       # plan (within 6 h) + shoot reminder
+        assert whatsapp.relay(at(10, 35), state, ics) == 0
+        assert len(sent_texts) == n, "nothing may be sent twice"
+    print("OK whatsapp relay:", n, "messages, no repeats")
+
+
 REAL_MONOTONIC = scout.time.monotonic
 
 if __name__ == "__main__":
@@ -250,4 +312,6 @@ if __name__ == "__main__":
     test_overload_fallback()
     test_filters()
     test_library_and_backup_run()
+    test_whatsapp_plan()
+    test_whatsapp_relay()
     test_time_budget()

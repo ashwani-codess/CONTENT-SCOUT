@@ -1,15 +1,19 @@
-name: Morning WhatsApp
+name: WhatsApp relay
 
 on:
   schedule:
-    - cron: "17 1 * * *"     # 01:17 UTC = 06:47 IST, after the Claude night shift
-  workflow_dispatch: {}       # "Run workflow" button to send a test message now
+    - cron: "*/30 * * * *"   # every 30 minutes: forwards Content HQ calendar reminders to WhatsApp once
+  workflow_dispatch: {}       # "Run workflow" button to send anything that is due now
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: whatsapp-relay
+  cancel-in-progress: false
 
 jobs:
-  whatsapp:
+  relay:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -17,8 +21,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Send the morning message
+      - name: Forward due reminders
         env:
           WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
-        run: python notify/whatsapp.py
+          CALENDAR_ICS_URL: ${{ secrets.CALENDAR_ICS_URL }}
+        run: python notify/whatsapp.py --relay
+      - name: Remember what was sent
+        if: always()
+        run: |
+          git config user.name "content-scout-bot"
+          git config user.email "content-scout-bot@users.noreply.github.com"
+          git add data/notify 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "relay: sent $(TZ=Asia/Kolkata date '+%F %H:%M')"
+          git pull --rebase --autostash
+          git push
