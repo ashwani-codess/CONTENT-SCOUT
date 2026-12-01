@@ -1,12 +1,12 @@
 {
   "youtube_quota_units_estimate": 4939,
-  "videos": 883,
-  "channels": 865,
+  "videos": 888,
+  "channels": 862,
   "lookback_days": 14,
   "errors": [],
   "dropped_videos": {
     "other_language": 131,
-    "off_topic": 13
+    "off_topic": 9
   },
   "dropped_video_ids": {
     "other_language": [
@@ -14,19 +14,15 @@
       "BNh5S-WH8nQ",
       "goKqbcRhXuM",
       "ocJbAKe5d-g",
-      "CuP_XMc5AR8",
-      "DEmtLozwKFI",
       "VHSMIQMWHUg",
+      "DEmtLozwKFI",
       "8yjdycpjmgA",
       "8HcbFAP9Q-E",
       "FwpZrcMns8g",
       "Fq5nuZDNLEM",
-      "0jr5O754vBg",
       "NWseiG4d9E8",
-      "YO2GcARa_gE",
       "UQTyw4A5F6E",
       "Kre4Sjp_zzQ",
-      "rOLsqpz2raY",
       "7hIxWneCSUw",
       "MKQ7GHAQOqQ",
       "k6DJtlexVcg",
@@ -34,32 +30,36 @@
       "9Sj7MVKT89A",
       "wj2S9wevLNY",
       "Om4W1MHkH2Q",
-      "rP0qc4z9VRg",
+      "79L1v-Q479A",
+      "2SRDVuWXhFU",
       "mpB0diYuMs8",
+      "phLjbYo0bYo",
       "pww0tSmfJrQ",
       "5BAcguLI9GQ",
+      "KkN_I30pdIo",
       "BWA-MTVfuUA",
-      "pJjzCwsvQ5s",
-      "ewbieFp2Ocg",
-      "uef0vTtE9kU",
-      "HrBqlwnmlOU",
       "Q1zsw2Ikr-g",
-      "P-gW7Bymw8c",
+      "ewbieFp2Ocg",
+      "HrBqlwnmlOU",
+      "0Jb6zWylXrg",
       "3IpPTs04Ut4",
       "9GkAzt6AYqo",
+      "7UweNrU8NaI",
       "f3anUWj8hMk",
       "V5sXNlhDVzM",
       "2T0OEQsmOek",
       "TquEoeiDnTc",
       "K5WvOltZ_Ok",
       "knGNmYqYCds",
+      "s8sDWPpN_0g",
       "6_knXb3Vlys",
-      "Tnyrc4XsKdM",
       "6B9AW94-xCQ",
       "E_4zph4_rmo",
       "GSnff_BrqNk",
       "6c-3YAPAoZU",
-      "wKSZfoSqxds"
+      "wKSZfoSqxds",
+      "4uVOJzAIgNk",
+      "xyIx9LsqWuk"
     ],
     "off_topic": [
       "esQbOER5UkI",
@@ -67,18 +67,14 @@
       "8u5C26jLf9s",
       "VsTiG1xgM7M",
       "ncAVYyZpve8",
-      "WchS3_GAflU",
       "FRHr23NpoO8",
+      "WchS3_GAflU",
       "c3WNzOq-v3k",
-      "0EtAp3FCouE",
-      "9YCSBW0VwVk",
-      "YXdqs4eGPzU",
-      "b-Q4BFJLS_o",
-      "R4M7R-j9Qfk"
+      "0EtAp3FCouE"
     ]
   },
-  "run_at_utc": "2026-11-30T18:25:38Z",
-  "run_date_ist": "2026-11-30",
+  "run_at_utc": "2026-12-01T09:06:08Z",
+  "run_date_ist": "2026-12-01",
   "gemini_model": "gemini-3.5-flash-lite",
   "gemini_analysed": 23,
   "gemini_models_tried": [
@@ -95,7 +91,7 @@
     "gemini-flash-latest": 1
   },
   "gemini_errors": [
-    "dp5LlIDilVE: gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.6-flash: The read operation timed out | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: The read operation timed out"
+    "7m5iKSXCvLY: gemini-3.6-flash: The read operation timed out | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
   ],
   "method": {
     "views_per_day": "views / days since upload (min 0.5 day)",
@@ -105,6 +101,6 @@
     "library": "data/library keeps every analysed video (a video is analysed once, ever) and each night's topic scores",
     "filters": "videos whose audio language is not Hindi/English, whose title is mostly in another script, or whose title has an excluded term are dropped before any metric"
   },
-  "gemini_library_videos": 23,
-  "topic_history_days": 1
+  "gemini_library_videos": 46,
+  "topic_history_days": 2
 }

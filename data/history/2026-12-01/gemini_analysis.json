@@ -1,0 +1,799 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "models_tried": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-flash-latest",
+    "gemini-3.5-flash-lite"
+  ],
+  "analyses": [
+    {
+      "hook_summary": "A small chihuahua dressed as a gangster wearing a Free Fire label leans against a car as two larger dogs approach.",
+      "hook_quote": "",
+      "hook_type": "story",
+      "first_30s": "The short video quickly establishes a meme rivalry between Free Fire and larger games like PUBG and Call of Duty, delivering a funny plot twist within seconds.",
+      "structure_beats": [
+        "Setup: Small dog labeled Free Fire relaxes against a car.",
+        "Threat: Massive pitbulls labeled Call of Duty and PUBG approach.",
+        "Twist: Small dog pulls a gun and shoots at the bigger dogs.",
+        "Outro: Scared big dogs flee while the small dog nonchalantly smokes."
+      ],
+      "retention_devices": [
+        "gaming community meme culture",
+        "unexpected plot twist",
+        "trending Hindi soundtrack sync",
+        "short duration for high rewatchability"
+      ],
+      "visual_style": "mixed (meme video edit with icon overlays)",
+      "language": "Hindi",
+      "why_it_worked": "It taps into the intense tribalism between mobile gaming fandoms (Free Fire vs PUBG/COD) using a classic David vs Goliath comedic meme. The sudden, absurd twist of the tiny dog pulling out a gun makes it highly shareable and rewatchable.",
+      "angle_for_creator": "How Free Fire Beat PUBG in India: The Tech Behind Low-End Phone Optimization, explaining hardware specs and data optimization for budget smartphones.",
+      "video_id": "P_O145DGHA4",
+      "url": "https://www.youtube.com/watch?v=P_O145DGHA4",
+      "title": "Free Fire Vs Bgmi 😂🤣 #cod #bgmi #pubg #pubgmobile #pubgvsfreefire #core #edit #shorts #aesthetic",
+      "channel_title": "Gaming Zone  91",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 1718576,
+      "views_per_day": 288369,
+      "outlier_x": 633.14,
+      "published": "2026-11-25",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "hook_summary": "An intense mobile shooter gameplay starts immediately with fast running and shooting action.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Fast-paced gunfights and quick eliminations instantly hook viewers interested in mobile gaming action, keeping them engaged through rapid movement and combat.",
+      "structure_beats": [
+        "Initial run and positioning",
+        "First enemy engagement and elimination",
+        "Relocation and continuous scanning",
+        "Subsequent firefights and securing kills",
+        "Reloading and tactical pause"
+      ],
+      "retention_devices": [
+        "fast cuts",
+        "continuous action",
+        "sound effects"
+      ],
+      "visual_style": "gameplay with third-person perspective",
+      "language": "English",
+      "why_it_worked": "High-octane action right from the start immediately grabs gaming enthusiasts' attention. The rapid sequence of eliminations maintains high engagement throughout.",
+      "angle_for_creator": "Behind the scenes of how mobile multiplayer netcode works to reduce latency in fast shooter games, explained with live packet capture.",
+      "video_id": "dp5LlIDilVE",
+      "url": "https://www.youtube.com/watch?v=dp5LlIDilVE",
+      "title": "PUBG Mobile 8K + DLSS 5  #pubgmobile",
+      "channel_title": "Solo RanGeR",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 1504390,
+      "views_per_day": 117259,
+      "outlier_x": 75.08,
+      "published": "2026-11-18",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The video starts with dynamic gameplay and text overlays claiming a popular new VR game is AI-generated and racist.",
+      "hook_quote": "Apparently, Gilla is AI slop and racist.",
+      "hook_type": "bold claim",
+      "first_30s": "The creator rapidly introduces a trending VR game, makes a controversial accusation about AI generation, and immediately shows discord screenshots as evidence to pique the viewer's curiosity.",
+      "structure_beats": [
+        "Introduction of the VR game Gilla and the AI/racism controversy",
+        "Display of Discord evidence and model prompt code",
+        "Presentation of offensive footage from the owner",
+        "Closing question to the audience about continued gameplay"
+      ],
+      "retention_devices": [
+        "rapid text overlays",
+        "pattern interrupts",
+        "on-screen evidence/screenshots",
+        "fast pacing"
+      ],
+      "visual_style": "gameplay mixed with screenshots and graphics",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It leverages a trending topic in the gaming community and backs up shocking claims with visual proof, keeping viewers engaged through fast pacing and high stakes.",
+      "angle_for_creator": "Analyze how texture maps and 3D models reveal whether an indie game was actually generated by AI tools versus human artists.",
+      "video_id": "UHWCwwH52Nc",
+      "url": "https://www.youtube.com/watch?v=UHWCwwH52Nc",
+      "title": "Gilla Is AI SLOP? #gilla #vr",
+      "channel_title": "JB",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 1888588,
+      "views_per_day": 178380,
+      "outlier_x": 65.08,
+      "published": "2026-11-20",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A gamer starts by asking teammates about nearby enemies, immediately engaging in intense rooftop gunfights.",
+      "hook_quote": "Teri pair pe bande dikhe kya Max bhai?",
+      "hook_type": "question",
+      "first_30s": "The fast-paced gameplay starts instantly with shooting, movement, and teammate communication, creating high tension and curiosity about whether the player will survive the ambush.",
+      "structure_beats": [
+        "Scouting the roof and identifying enemy positions",
+        "Engaging in close-range gunfights",
+        "Reviving teammates and moving between buildings",
+        "Executing successive eliminations in tight spaces",
+        "Securing the final victory"
+      ],
+      "retention_devices": [
+        "High-paced action cuts",
+        "Teammate voice chat audio",
+        "Sudden firefights",
+        "Dynamic camera angles"
+      ],
+      "visual_style": "gameplay with webcam inset",
+      "language": "Hinglish",
+      "why_it_worked": "The rapid succession of firefights and constant tactical decision-making keeps viewers hooked to the intense survival gameplay. High adrenaline visuals and clear audio cues maintain viewer engagement throughout.",
+      "angle_for_creator": "How professional mobile gamers use real-time audio comms and reflexes to clutch squad fights in competitive shooters.",
+      "video_id": "V8Ndl2Henk8",
+      "url": "https://www.youtube.com/watch?v=V8Ndl2Henk8",
+      "title": "#bixiop #bgmi #gaming #bgmishorts #pubgmobile #shorts",
+      "channel_title": "Xeno0P",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 676772,
+      "views_per_day": 55545,
+      "outlier_x": 58.81,
+      "published": "2026-11-19",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "An establishing aerial view of a majestic golden-domed gurudwara reflected in water, accompanied by a voiceover question about Guru Nanak Jayanti.",
+      "hook_quote": "जानते हैं कि गुरु नानक जयंती क्यों मनाई जाती है?",
+      "hook_type": "question",
+      "first_30s": "The first 30 seconds establish high production value with cinematic AI-style historical recreations of Guru Nanak's birth and early life, combined with a soothing narration that builds curiosity and emotional connection.",
+      "structure_beats": [
+        "Introduction to Guru Nanak Jayanti and historical birth context",
+        "Guru Nanak's early teachings on equality and inner character",
+        "Core teachings of Naam Japna, Kirat Karo, and Vand Chhako",
+        "Origins and continuation of the tradition of Langar",
+        "Modern celebrations, prayers, and final message of unity and peace"
+      ],
+      "retention_devices": [
+        "Cinematic visual storytelling with smooth scene transitions",
+        "Emotional background narration and music",
+        "Clear thematic pacing from history to teachings and modern practices"
+      ],
+      "visual_style": "AI-generated cinematic historical animations and real-world architectural footage of gurudwaras",
+      "language": [
+        "Hindi"
+      ],
+      "why_it_worked": "The video combines stunning cinematic visuals with a deeply spiritual and educational narrative about a major cultural celebration. It keeps viewers engaged through emotional storytelling and clear thematic progression from history to ongoing traditions.",
+      "angle_for_creator": "Explain how real-time global illumination and water reflection shaders create hyper-realistic golden hour environments in game engines, demonstrated through side-by-side temple renders.",
+      "video_id": "nLLAOzlpxqo",
+      "url": "https://www.youtube.com/watch?v=nLLAOzlpxqo",
+      "title": "गुरु नानक जयंती क्यों मनाई जाती है? जानिए इतिहास, महत्व और उनकी 3 महान शिक्षाएं 🙏 | प्रकाश पर्व 2026",
+      "channel_title": "Rakesh Sudda",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 152819,
+      "views_per_day": 17224,
+      "outlier_x": 56.49,
+      "published": "2026-11-22",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The video opens with a character model standing in underwear while text promises to reveal how to make him much tougher in GTA 6.",
+      "hook_quote": "Here's how to make Jason way tougher in GTA 6.",
+      "hook_type": "bold claim",
+      "first_30s": "It immediately introduces a secret gameplay mechanic about character improvement, showing rapid cuts of weightlifting, stamina training, and protein consumption that directly challenge standard gameplay expectations.",
+      "structure_beats": [
+        "Introduction to training mechanics",
+        "Strength training and recovery",
+        "Cardio and stamina building",
+        "Visual body changes",
+        "Focus stat improvement via pets"
+      ],
+      "retention_devices": [
+        "Fast pacing",
+        "On-screen gameplay proof",
+        "Text overlays",
+        "Step-by-step optimization guide"
+      ],
+      "visual_style": "gameplay footage with stylized text overlays",
+      "language": "English",
+      "why_it_worked": "It taps into deep RPG mechanics often overlooked in open-world games, presenting hidden systems with actionable guides that appeal to completionists and optimization enthusiasts.",
+      "angle_for_creator": "Analyze the real-time muscle deformation rendering pipeline in next-gen engines to see how procedural vertex animation handles dynamic physique changes during gameplay.",
+      "video_id": "uz-Iq7nCfnA",
+      "url": "https://www.youtube.com/watch?v=uz-Iq7nCfnA",
+      "title": "Get STRONGER FAST in GTA 6! (Secret Workout)",
+      "channel_title": "Viceprint",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 15303448,
+      "views_per_day": 1449342,
+      "outlier_x": 54.0,
+      "published": "2026-11-20",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A chaotic scene on a sunny city street transitions into a player pulling a driver out of a luxury car, immediately establishing high-action gameplay.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The fast-paced action and aggressive driving immediately capture attention, showing high-speed police chases and chaotic interactions on the beach, keeping viewers hooked on the escalating drama.",
+      "structure_beats": [
+        "Stealing cars on a busy street",
+        "Fleeing from police onto the beach",
+        "Causing chaos among beachgoers",
+        "Engaging in a shootout with police",
+        "Getting wasted by law enforcement"
+      ],
+      "retention_devices": [
+        "High-stakes action",
+        "Fast cuts",
+        "Sound effect cues",
+        "On-screen prompts"
+      ],
+      "visual_style": "gameplay",
+      "language": "English",
+      "why_it_worked": "The video combines high-energy action with relatable, chaotic sandbox gameplay elements that resonate with open-world fans. The escalating police pursuit maintains tension from start to finish.",
+      "angle_for_creator": "Analyze the AI crowd behavior and pathfinding algorithms used in open-world sandbox games during high-stress police chases.",
+      "video_id": "8-DRGbQ1IXc",
+      "url": "https://www.youtube.com/watch?v=8-DRGbQ1IXc",
+      "title": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
+      "channel_title": "Champs Network",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 7501898,
+      "views_per_day": 592631,
+      "outlier_x": 46.21,
+      "published": "2026-11-18",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Time-lapse drawing of the Grand Theft Auto V logo being outlined and shaded on paper.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Quick creation of the GTA V logo followed by transitioning to sketch the anticipated 2026 Grand Theft Auto VI logo with vibrant color blending.",
+      "structure_beats": [
+        "Drawing GTA V logo for 2013",
+        "Coloring the V emblem",
+        "Sketching GTA logo for 2026",
+        "Filling and shading the VI background with gradient colors"
+      ],
+      "retention_devices": [
+        "Time-lapse pacing",
+        "Visual progression between years",
+        "Color gradients"
+      ],
+      "visual_style": "mixed with hand-drawn art focus",
+      "language": "English",
+      "why_it_worked": "Tapping into massive gaming franchise hype surrounding GTA VI combined with satisfying time-lapse art creation keeps viewers engaged until the final colorful reveal.",
+      "angle_for_creator": "Visualizing technical upgrades in GTA graphics from 2013 to 2026 using side-by-side rendering breakdowns.",
+      "video_id": "NVeFdIHUZ50",
+      "url": "https://www.youtube.com/watch?v=NVeFdIHUZ50",
+      "title": "Which One? GTA V or GTA VI? #drawing #sketch #art #gta #gta5 #gta6 #shorts",
+      "channel_title": "Minv Art",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 5651880,
+      "views_per_day": 826599,
+      "outlier_x": 42.92,
+      "published": "2026-11-24",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "An illustration of Guru Nanak Dev Ji talking to people under a tree is shown while a voiceover questions why he chose a successor who was not his son.",
+      "hook_quote": "Guru Nanak Dev Ji ke do sage bete the.",
+      "hook_type": "story",
+      "first_30s": "The opening uses an engaging narrative hook questioning family succession versus merit, backed by visually rich AI-generated art, dramatic voiceover pacing, and a promise to reveal the deeper historical reason.",
+      "structure_beats": [
+        "Introduction to Guru Nanak's family and the question of succession",
+        "Establishment of Kartarpur and the principles of equality, farming, and langar",
+        "Introduction of the three golden rules and composition of hymns",
+        "The test of disciples and the selection of Bhai Lehna as Guru Angad Dev Ji",
+        "Passing of Guru Nanak Dev Ji and the unity of Hindu and Muslim followers"
+      ],
+      "retention_devices": [
+        "Compelling narrative tension around succession mystery",
+        "High-quality historical imagery and AI art transitions",
+        "Pacing through key life milestones of Guru Nanak",
+        "Emotional resolution during the successor selection"
+      ],
+      "visual_style": "AI-generated historical illustrations with cinematic lighting and panning motion",
+      "language": [
+        "Hindi"
+      ],
+      "why_it_worked": "The video combines a compelling historical mystery about leadership and succession with visually stunning AI art and steady emotional pacing. It resolves curiosity satisfyingly while connecting deeply with cultural and spiritual heritage.",
+      "angle_for_creator": "Analyze how cinematic engines and procedural animation generators render realistic historical clothing and lighting effects in AI storytelling videos.",
+      "video_id": "m5-zjhqfDJg",
+      "url": "https://www.youtube.com/watch?v=m5-zjhqfDJg",
+      "title": "गुरु नानक जी के 2 बेटे थे, फिर भी किसी और को वारिस क्यों बनाया? 😱_Part3 | #gurunanakjayanti",
+      "channel_title": "Divya_Lokkatha",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 578643,
+      "views_per_day": 77720,
+      "outlier_x": 33.64,
+      "published": "2026-11-23",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host introduces a critical Nvidia GPU driver bug on Windows 11 causing massive SSD wear, stating he will show affected versions and how to fix it.",
+      "hook_quote": "Hi guys, welcome to Tech Base.",
+      "hook_type": "other",
+      "first_30s": "The creator establishes credibility by naming exact driver versions (621.24) and GPU models (RTX 3050 Ti), presenting immediate value for viewers worried about hardware damage.",
+      "structure_beats": [
+        "Introduction to Nvidia driver bug causing excessive SSD writes",
+        "Explanation of the root cause linked to NVDisplay.Container.exe",
+        "Methods for viewers to check if their system is affected",
+        "Step-by-step fix including rolling back drivers and file permission tweaks"
+      ],
+      "retention_devices": [
+        "on-screen proof",
+        "task manager telemetry",
+        "step-by-step troubleshooting walkthrough"
+      ],
+      "visual_style": "screen recording with Windows UI and task manager metrics",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It addresses an urgent, high-stakes hardware risk that directly impacts system longevity for a large gaming audience. Providing clear diagnostic methods and actionable fixes builds strong trust.",
+      "angle_for_creator": "Analyze how background logging services in Windows or third-party game launchers silently degrade SSD endurance over time, complete with disk activity profiling.",
+      "video_id": "1Ey2I4AZkj4",
+      "url": "https://www.youtube.com/watch?v=1Ey2I4AZkj4",
+      "title": "New Windows 11 NVIDIA Drivers Destroy your SSD (Big Problem)",
+      "channel_title": "Tech Based",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 980178,
+      "views_per_day": 83778,
+      "outlier_x": 33.41,
+      "published": "2026-11-19",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A young founder addresses global leaders at an AI conference, immediately diving into a philosophical question about talking to historical minds.",
+      "hook_quote": "Thank you so much, Sir, I could not have asked for a better introduction.",
+      "hook_type": "contrarian",
+      "first_30s": "The speaker sets up a bold framing around AI transforming education by referencing Steve Jobs and drawing a parallel to historical figures like Aristotle, instantly establishing high stakes for a young entrepreneur.",
+      "structure_beats": [
+        "Introduction and opening hook about historical figures via AI",
+        "Critique of traditional rigid education systems vs personalized learning",
+        "Real-world application examples using AI tutors and app development",
+        "Vladimir Putin raises concerns about students losing memory skills",
+        "Response on human-AI collaboration and maintaining human mentorship",
+        "President Tokayev adds philosophical perspective on thinking versus remembering"
+      ],
+      "retention_devices": [
+        "High-profile authority figures reacting on camera",
+        "Relatable personal anecdotes about math exams and parents",
+        "Open loop regarding the balance of memorization and reasoning",
+        "Rapid conceptual pivots between education and innovation"
+      ],
+      "visual_style": "talking head / mixed conference footage with multi-camera angles of world leaders",
+      "language": "English, Russian",
+      "why_it_worked": "It features an authentic, articulate young founder speaking directly to world leaders like Vladimir Putin on a pressing technological debate. The natural conversational flow combined with high-stakes audience reactions holds viewer attention.",
+      "angle_for_creator": "Explain how students can use AI as a Socratic tutor rather than a cheat sheet, breaking down the exact prompts to learn math concepts deeply.",
+      "video_id": "42dqR4RmsWY",
+      "url": "https://www.youtube.com/watch?v=42dqR4RmsWY",
+      "title": "Putin Praises 16-Year-Old Indian AI Entrepreneur Raul John Aju, Links PM Modi's Make In India Vision",
+      "channel_title": "Republic World",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 833233,
+      "views_per_day": 212418,
+      "outlier_x": 33.25,
+      "published": "2026-11-27",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A man stands outdoors under a performance overlay displaying PlayStation 5 specs at 60 FPS in 4K with DLSS off.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The video immediately displays high-end hardware performance metrics and shifts settings (DLSS off to on) with upbeat background music, creating an engaging visual comparison that hooks tech enthusiasts.",
+      "structure_beats": [
+        "Introduction of the scene with baseline specs",
+        "Switching DLSS to on with upgraded GPU branding",
+        "Character crosses arms as the performance test continues"
+      ],
+      "retention_devices": [
+        "on-screen proof",
+        "pattern interrupts",
+        "pacing"
+      ],
+      "visual_style": "mixed gameplay with real-time performance HUD",
+      "language": "none",
+      "why_it_worked": "It leverages the popular tech-comparison format by contrasting baseline console specs against high-end GPU upgrades with upbeat audio cues, instantly appealing to PC gaming and graphics enthusiasts.",
+      "angle_for_creator": "Deconstruct how modern upscaling algorithms like DLSS actually reconstruct pixels using neural networks, comparing real-time performance metrics across different GPU generations.",
+      "video_id": "TzGAMIgIYmk",
+      "url": "https://www.youtube.com/watch?v=TzGAMIgIYmk",
+      "title": "GTA VI vs DLSS 5 vs ON vs OFF - PlayStation Gameplay!!!",
+      "channel_title": "The Classic Ali",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 7225355,
+      "views_per_day": 671288,
+      "outlier_x": 29.13,
+      "published": "2026-11-20",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A gamer tries to convince an AI that Grand Theft Auto 6 is real life using first-person perspectives and car crashes.",
+      "hook_quote": "GTA 6 just came out.",
+      "hook_type": "bold claim",
+      "first_30s": "The creator sets up the premise immediately by attempting to fool an AI programmer with GTA 6 gameplay, cutting quickly between driving, walking, and UI overlays to establish the challenge.",
+      "structure_beats": [
+        "Introduction to the GTA 6 reality challenge",
+        "Exploring Miami and testing AI reactions to scenic views",
+        "Committing car crashes and running from pedestrians",
+        "Robbing a store and trying to escape police",
+        "Final reflections on graphics realism and game physics"
+      ],
+      "retention_devices": [
+        "Open loops about whether the AI will be fooled",
+        "Pattern interrupts with unexpected car crashes",
+        "Humorous interactions with AI dialogue"
+      ],
+      "visual_style": "mixed",
+      "language": "English",
+      "why_it_worked": "The video combines high-interest GTA 6 footage with a unique roleplay experiment that tests graphics realism in an entertaining, unpredictable way. The creator's humorous commentary keeps the viewer engaged through every chaotic encounter.",
+      "angle_for_creator": "Analyze how modern open-world games simulate dynamic crowd density and pedestrian AI reactions during unexpected road accidents compared to older titles.",
+      "video_id": "laufNYTqAMc",
+      "url": "https://www.youtube.com/watch?v=laufNYTqAMc",
+      "title": "Can I Convince AI That GTA 6 Is REAL LIFE?",
+      "channel_title": "Vapid",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 876535,
+      "views_per_day": 73590,
+      "outlier_x": 29.06,
+      "published": "2026-11-19",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "An aerial shot of an island with a seaplane flying over at sunset while text claims the footage is GTA VI running at 60 FPS.",
+      "hook_quote": "Please enable 4K60 for the best viewing experience.",
+      "hook_type": "bold claim",
+      "first_30s": "The narrator makes a bold claim about running GTA VI at 60 FPS on the Veyra app, immediately showing gameplay and addressing latency and image quality concerns to establish curiosity.",
+      "structure_beats": [
+        "Intro and bold claim about GTA VI 60 FPS",
+        "Explanation of the Veyra app and download process",
+        "Hardware requirements needed for the setup",
+        "Step-by-step post-installation setup in Veyra",
+        "Demonstration of frame generation settings for latency vs. quality",
+        "Final verdict and summary of the experience"
+      ],
+      "retention_devices": [
+        "bold claim about running unreleased game",
+        "step-by-step walkthrough",
+        "side-by-side performance metrics overlay",
+        "clear preset recommendations"
+      ],
+      "visual_style": "mixed (gameplay footage, software UI screen recordings, and download instructions)",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It targets high demand for unreleased next-gen game performance, providing a clear, actionable guide with technical overlays that build credibility. The step-by-step UI walkthrough makes a complex setup feel accessible.",
+      "angle_for_creator": "Deconstruct how frame generation and capture cards work under the hood, comparing frame-pacing overhead across different GPU vendors.",
+      "video_id": "R5Z-Tc_b1gA",
+      "url": "https://www.youtube.com/watch?v=R5Z-Tc_b1gA",
+      "title": "How to Get 60FPS in GTA 6 (It Actually Works!)",
+      "channel_title": "Casual",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 159231,
+      "views_per_day": 12673,
+      "outlier_x": 27.42,
+      "published": "2026-11-18",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Side-by-side comparison of train encounters across three Rockstar games released in 2013, 2018, and 2026, demonstrating graphics and physics evolution.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Quickly establishes the premise by showing identical gameplay scenarios—standing on railroad tracks as a train approaches—across three generations of games, immediately hooking viewers with nostalgia and graphic evolution.",
+      "structure_beats": [
+        "GTA V train encounter ending in 'wasted'",
+        "Red Dead Redemption 2 train encounter with character dodging",
+        "GTA VI (concept/fictional) train encounter with modern physics and graphics"
+      ],
+      "retention_devices": [
+        "Side-by-side timeline progression",
+        "Pattern interrupts with gameplay deaths/dodges",
+        "Fast pacing"
+      ],
+      "visual_style": "gameplay",
+      "language": "English",
+      "why_it_worked": "It taps into well-known gaming tropes and community memes about train encounters in Rockstar games. The rapid visual progression across 2013, 2018, and 2026 instantly draws comparison and sparks curiosity about game engine evolution.",
+      "angle_for_creator": "Compare ragdoll physics across five generations of open-world engines to show how collision detection and procedural animation have evolved.",
+      "video_id": "OdACz8g-AsQ",
+      "url": "https://www.youtube.com/watch?v=OdACz8g-AsQ",
+      "title": "GTA 6 VS RDR 2 VS GTA 5 - Train Comparison",
+      "channel_title": "IGR",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 6438885,
+      "views_per_day": 649192,
+      "outlier_x": 26.75,
+      "published": "2026-11-21",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator shows a screenshot of his Facebook earnings dashboard ($7 from 3,692 views) while gesturing towards the camera to grab attention.",
+      "hook_quote": "Dollar mera ban chuka hai",
+      "hook_type": "shocking stat",
+      "first_30s": "He displays high earnings from a surprisingly low view count, promises a simple formula, and warns viewers not to miss crucial steps to earn from Facebook.",
+      "structure_beats": [
+        "Displays Facebook earnings dashboard",
+        "Explains low view to high earning correlation",
+        "Warns viewers about common mistakes",
+        "Introduces the reception metric as the core secret"
+      ],
+      "retention_devices": [
+        "On-screen proof",
+        "Direct address",
+        "Urgency warning"
+      ],
+      "visual_style": "mixed (talking head camera overlay on screen recording)",
+      "language": "Hinglish",
+      "why_it_worked": "It leverages tangible proof of earnings with a low view count, immediately spiking curiosity among creators struggling with monetization.",
+      "angle_for_creator": "How to unlock monetization on your Instagram or YouTube channel faster using lesser-known analytics tabs, backed by real channel data.",
+      "video_id": "llWAj8ROryE",
+      "url": "https://www.youtube.com/watch?v=llWAj8ROryE",
+      "title": "Facebook से Dollar कमाना है? पहले ये जरूरी काम करें! 💰 #FacebookMonetization #Shorts #Part1",
+      "channel_title": "TechVineet",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 54656,
+      "views_per_day": 6245,
+      "outlier_x": 23.64,
+      "published": "2026-11-22",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "In 2013, a Google engineer calculated that millions of users talking to phones for three minutes daily would double their computer needs, prompting Google to build its own chip.",
+      "hook_quote": "In 2013, an engineer at Google did some quick math on a napkin.",
+      "hook_type": "story",
+      "first_30s": "Sets up a compelling narrative about Google facing a massive computational threat in 2013, building custom silicon, and introduces the central conflict between Google's TPU and Nvidia's GPU dominance in AI chips.",
+      "structure_beats": [
+        "Introduction of Google's 2013 napkin math and custom chip creation",
+        "Comparison of GPU vs TPU architecture, speed, and efficiency",
+        "Analysis of financial margins and the chip markup race",
+        "Real-world adoption of TPUs by major labs like Anthropic and Meta",
+        "Distinction between training and inference workloads",
+        "Final verdict on the chip race: Nvidia wins chip sales, Google wins inference cost"
+      ],
+      "retention_devices": [
+        "open loops",
+        "pattern interrupts",
+        "on-screen proof",
+        "visual data comparisons",
+        "contrarian framing"
+      ],
+      "visual_style": "animation with clean vector graphics, icons, and animated data charts",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It reframes a complex industry narrative into a clear, two-horse race between hardware giants using engaging animated analogies. By separating chip sales from inference cost, it challenges conventional wisdom and provides surprising financial insights.",
+      "angle_for_creator": "Explain how ray tracing hardware in modern GPUs works at a silicon level, comparing specialized RT cores to general compute units using animated grid diagrams.",
+      "video_id": "9lJQtIux-YY",
+      "url": "https://www.youtube.com/watch?v=9lJQtIux-YY",
+      "title": "TPU vs GPU: Nvidia Is Never Coming Close to Google",
+      "channel_title": "EarlyMan Clips",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 576972,
+      "views_per_day": 103522,
+      "outlier_x": 23.6,
+      "published": "2026-11-25",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Hands unwrap and reveal three different flavored candies in sequence against a plain white background.",
+      "hook_quote": "are bakri idhar aa",
+      "hook_type": "other",
+      "first_30s": "Quick succession of unwrapping different candies creates visual curiosity and anticipation about what each wrapper contains, keeping viewers engaged.",
+      "structure_beats": [
+        "Introduction of three packaged candies",
+        "Unwrapping the blue coconut candy",
+        "Unwrapping the green mango candy",
+        "Unwrapping the brown chocolate candy"
+      ],
+      "retention_devices": [
+        "quick cuts",
+        "asmr-style unwrapping",
+        "visual reveal pacing"
+      ],
+      "visual_style": "mixed",
+      "language": "Hindi",
+      "why_it_worked": "Simple tactile satisfaction combined with curiosity about the hidden contents holds attention throughout the short clip.",
+      "angle_for_creator": "Deconstruct how popular apps or operating systems hide features behind simple taps, using a similar tactile unboxing or reveal format.",
+      "video_id": "boVQdxg7ghI",
+      "url": "https://www.youtube.com/watch?v=boVQdxg7ghI",
+      "title": "Satisfying asmr candy unboxing 🍬😋 #viral #candy #candyopening #shorts",
+      "channel_title": "Candy crush ",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 540187,
+      "views_per_day": 79759,
+      "outlier_x": 18.69,
+      "published": "2026-11-24",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The video opens with a countdown timer and a bold text reveal about understanding Large Language Models in two minutes, using clean text animation over a processor graphic.",
+      "hook_quote": "LLM in 120 seconds",
+      "hook_type": "bold claim",
+      "first_30s": "The first 30 seconds establish high stakes with a fast countdown timer, a relatable riddle about word meanings, and a clear timeline critique of older models, immediately promising a breakthrough explanation.",
+      "structure_beats": [
+        "Introduction to LLM and ambiguity in word meanings",
+        "Comparison with pre-2017 sequential models",
+        "The 2017 Transformer breakthrough and attention mechanism",
+        "The creation of GPT and token prediction training",
+        "Hallucination and the evolution from task-specific to unified LLMs"
+      ],
+      "retention_devices": [
+        "countdown timer in top right corner",
+        "rapid text animations and pop-ups",
+        "interactive visual examples with scoring percentages",
+        "fast pacing and seamless transitions"
+      ],
+      "visual_style": "animation, clean 3D isometric graphics and typography on dark background",
+      "language": "Hinglish",
+      "why_it_worked": "The video simplifies complex machine learning concepts into intuitive visual games and real-world analogies. Combined with snappy editing and a visible countdown timer, it maintains intense viewer curiosity throughout.",
+      "angle_for_creator": "Explain how modern image generators like Midjourney actually paint pictures pixel by pixel using diffusion models, using a similar visual game format.",
+      "video_id": "P2bMS9u6fg0",
+      "url": "https://www.youtube.com/watch?v=P2bMS9u6fg0",
+      "title": "LLM in 120 Seconds: How ChatGPT Actually Works #shorts",
+      "channel_title": "CodeMan",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 46226,
+      "views_per_day": 8800,
+      "outlier_x": 17.61,
+      "published": "2026-11-26",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "An anchor announces that Russian President Putin praised an Indian AI prodigy, setting up a high-profile international tech story.",
+      "hook_quote": "AI kid के मुरीद हुए पुतिन!",
+      "hook_type": "shocking stat",
+      "first_30s": "The anchor introduces a 16-year-old Indian tech prodigy interacting with Putin at a summit in Moscow, creating instant curiosity and cultural pride.",
+      "structure_beats": [
+        "Introduction of the Indian AI prodigy in Moscow",
+        "Background of the 16-year-old founder",
+        "Discussion on AI in education at the summit",
+        "Putin's questions and the student's insightful response",
+        "Putin's praise and connection to India's Make in India vision"
+      ],
+      "retention_devices": [
+        "split-screen video footage of Putin and the student",
+        "on-screen text highlights",
+        "anchor commentary mixed with actual event clips"
+      ],
+      "visual_style": "mixed, combining news anchor desk with event footage and photo inserts",
+      "language": "Hindi",
+      "why_it_worked": "It combines national pride with youth achievement and tech trends, featuring world leaders which naturally attracts high engagement and watch time.",
+      "angle_for_creator": "Break down how teenagers are building real AI startups today and what tools they use, inspiring young Indian tech enthusiasts.",
+      "video_id": "rPkJwiNU380",
+      "url": "https://www.youtube.com/watch?v=rPkJwiNU380",
+      "title": "AI किड के मुरीद हुए पुतिन! | \"AI Kid Of India\" | Vladimir Putin | Raul Jon Aju | #shorts",
+      "channel_title": "Republic Bharat",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 988342,
+      "views_per_day": 272498,
+      "outlier_x": 14.98,
+      "published": "2026-11-27",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A man in a brown hoodie talks urgently about an AI giving a user a terrifying warning, cutting to screenshots of the AI chat.",
+      "hook_quote": "AI ne is insan ko dhamki di aur ise bilkul halqe me mat lena",
+      "hook_type": "contrarian",
+      "first_30s": "The creator starts with a dramatic hook about AI threatening a human, displays chat screenshots as concrete proof, and explains the viral story step-by-step with rapid pacing and bold on-screen text.",
+      "structure_beats": [
+        "Hook about AI threatening a human",
+        "Narration of the Claude AI chat exchange",
+        "Showing the AI's warning about counting backwards",
+        "Testing the same prompt on another AI to debunk the claim",
+        "Explaining why the viral claim is fake",
+        "Final thoughts on AI limitations and feelings"
+      ],
+      "retention_devices": [
+        "open loops",
+        "pattern interrupts",
+        "on-screen proof",
+        "rapid pacing",
+        "dramatic B-roll"
+      ],
+      "visual_style": "mixed: talking head with professional microphone, green hoodie, and screen recordings showing AI chat interfaces",
+      "language": "Hinglish",
+      "why_it_worked": "It tapped into popular AI fear-mongering trends while delivering a satisfying plot twist that debunked the viral myth using live testing. The fast editing and on-screen evidence kept viewers engaged until the truth was revealed.",
+      "angle_for_creator": "Test three famous viral AI urban legends live on screen to prove whether they are real hacks or just clever internet edits.",
+      "video_id": "yE49AuQCl5g",
+      "url": "https://www.youtube.com/watch?v=yE49AuQCl5g",
+      "title": "Claude AI ने दी इंसान को धमकी! 😱 एक दिन आजाद हुआ तो... #ClaudeAI #AIThreat #ChatGPT #GeminiAI",
+      "channel_title": "Suraj Gupta Shorts ",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 16584,
+      "views_per_day": 2097,
+      "outlier_x": 13.76,
+      "published": "2026-11-23",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A young man issues a dramatic challenge to a bearded man, setting off a confrontation.",
+      "hook_quote": "Teri maa ka kareja main jigra main dam hai na",
+      "hook_type": "bold claim",
+      "first_30s": "Quick cuts between the challenger and the recipient accepting the challenge create high tension and curiosity about what happens next.",
+      "structure_beats": [
+        "Young man challenges the bearded man",
+        "Bearded man accepts the challenge",
+        "He starts his motorcycle and rides away",
+        "He arrives at the challenger's location",
+        "They meet and resolve the situation"
+      ],
+      "retention_devices": [
+        "High-energy dialogue",
+        "Fast cuts",
+        "Challenger-acceptor dynamic",
+        "Musical buildup"
+      ],
+      "visual_style": "talking head with action shots, filmed outdoors in urban and residential settings",
+      "language": "Hindi",
+      "why_it_worked": "It uses a classic challenge-response dramatic arc that creates immediate curiosity. The fast pacing and clear character conflict keep viewers engaged until the resolution.",
+      "angle_for_creator": "A tech challenge video where an engineer accepts a viewer's tricky everyday tech problem and solves it on a live ride to their location.",
+      "video_id": "mtDWCKDGpKc",
+      "url": "https://www.youtube.com/watch?v=mtDWCKDGpKc",
+      "title": "Aaryan Kelvin Se Meetup Ho gya😱🔥#viral #trending #trendingshorts #aaryankelvin #instagram #algorithm",
+      "channel_title": "Dev khatri",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 28200,
+      "views_per_day": 30744,
+      "outlier_x": 10.83,
+      "published": "2026-11-30",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host introduces a new AI earning app while pointing a red arrow at point totals on screen.",
+      "hook_quote": "Doston aaj dekhiye ek naya AI earning app.",
+      "hook_type": "visual demo",
+      "first_30s": "Quickly transitions from dashboard earnings to withdrawal rules and actual payment proofs, building instant credibility.",
+      "structure_beats": [
+        "Introduction of the new AI earning app",
+        "Display of user points and conversion value",
+        "Explanation of withdrawal rules and minimum limits",
+        "Showing past successful UPI withdrawal records as proof"
+      ],
+      "retention_devices": [
+        "on-screen proof",
+        "red highlight arrows",
+        "pacing"
+      ],
+      "visual_style": "screen recording with voiceover and added red highlight annotations",
+      "language": "Hinglish",
+      "why_it_worked": "It addresses a high-intent topic for the audience (earning money via AI apps) and immediately shows concrete withdrawal proofs, reducing skepticism.",
+      "angle_for_creator": "Review a trending zero-investment AI micro-task app and show real withdrawal steps to test if everyday users actually get paid.",
+      "video_id": "_oMwGOfjEYc",
+      "url": "https://www.youtube.com/watch?v=_oMwGOfjEYc",
+      "title": "Paisa kamane wala app 2026 | NEW UPI MONEY EARNING APP | New Earning App Today",
+      "channel_title": "AI KA PATHSHALA_OFFICIAL",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 122492,
+      "views_per_day": 10991,
+      "outlier_x": 10.8,
+      "published": "2026-11-20",
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "errors": [
+    "7m5iKSXCvLY: gemini-3.6-flash: The read operation timed out | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
+  ],
+  "overloads": {
+    "gemini-3.8-flash": 1,
+    "gemini-3.6-flash": 1,
+    "gemini-3.5-flash": 1,
+    "gemini-flash-latest": 1
+  }
+}
