@@ -1,60 +1,60 @@
 {
   "youtube_quota_units_estimate": 4939,
-  "videos": 888,
-  "channels": 862,
+  "videos": 889,
+  "channels": 854,
   "lookback_days": 14,
   "errors": [],
   "dropped_videos": {
-    "other_language": 131,
-    "off_topic": 9
+    "other_language": 137,
+    "off_topic": 8
   },
   "dropped_video_ids": {
     "other_language": [
       "R8NTkfuuZa0",
-      "BNh5S-WH8nQ",
       "goKqbcRhXuM",
       "ocJbAKe5d-g",
       "VHSMIQMWHUg",
+      "CuP_XMc5AR8",
       "DEmtLozwKFI",
-      "8yjdycpjmgA",
       "8HcbFAP9Q-E",
-      "FwpZrcMns8g",
+      "8yjdycpjmgA",
       "Fq5nuZDNLEM",
-      "NWseiG4d9E8",
+      "YO2GcARa_gE",
       "UQTyw4A5F6E",
+      "LIke9aqqLws",
       "Kre4Sjp_zzQ",
       "7hIxWneCSUw",
       "MKQ7GHAQOqQ",
       "k6DJtlexVcg",
       "WJ1bGaSh8Wg",
-      "9Sj7MVKT89A",
       "wj2S9wevLNY",
+      "9Sj7MVKT89A",
       "Om4W1MHkH2Q",
-      "79L1v-Q479A",
+      "DDXwTSbk-WQ",
+      "GD237MFbMUI",
+      "fz8HN6iY6z0",
       "2SRDVuWXhFU",
+      "HCGxnFX8cH4",
       "mpB0diYuMs8",
-      "phLjbYo0bYo",
       "pww0tSmfJrQ",
+      "phLjbYo0bYo",
       "5BAcguLI9GQ",
-      "KkN_I30pdIo",
       "BWA-MTVfuUA",
       "Q1zsw2Ikr-g",
-      "ewbieFp2Ocg",
       "HrBqlwnmlOU",
       "0Jb6zWylXrg",
+      "sTMM2lVVCkw",
+      "DQUIdpN3-fA",
       "3IpPTs04Ut4",
       "9GkAzt6AYqo",
-      "7UweNrU8NaI",
-      "f3anUWj8hMk",
       "V5sXNlhDVzM",
       "2T0OEQsmOek",
       "TquEoeiDnTc",
-      "K5WvOltZ_Ok",
       "knGNmYqYCds",
-      "s8sDWPpN_0g",
+      "Kvn-DYtwixI",
       "6_knXb3Vlys",
+      "XiCbmC6QF4k",
       "6B9AW94-xCQ",
-      "E_4zph4_rmo",
       "GSnff_BrqNk",
       "6c-3YAPAoZU",
       "wKSZfoSqxds",
@@ -62,36 +62,37 @@
       "xyIx9LsqWuk"
     ],
     "off_topic": [
-      "esQbOER5UkI",
-      "Bw1L6vzRCTk",
-      "8u5C26jLf9s",
       "VsTiG1xgM7M",
       "ncAVYyZpve8",
       "FRHr23NpoO8",
-      "WchS3_GAflU",
       "c3WNzOq-v3k",
-      "0EtAp3FCouE"
+      "9YCSBW0VwVk",
+      "eT3lFyHklEg",
+      "fnriS5eVa84",
+      "mAw4lds8scY"
     ]
   },
-  "run_at_utc": "2026-12-01T09:06:08Z",
-  "run_date_ist": "2026-12-01",
-  "gemini_model": "gemini-3.5-flash-lite",
+  "run_at_utc": "2026-12-02T13:52:27Z",
+  "run_date_ist": "2026-12-02",
+  "gemini_model": "gemini-flash-lite-latest",
   "gemini_analysed": 23,
   "gemini_models_tried": [
     "gemini-3.8-flash",
     "gemini-3.6-flash",
     "gemini-3.5-flash",
     "gemini-flash-latest",
-    "gemini-3.5-flash-lite"
+    "gemini-3.5-flash-lite",
+    "gemini-flash-lite-latest"
   ],
   "gemini_overloads": {
     "gemini-3.8-flash": 1,
     "gemini-3.6-flash": 1,
     "gemini-3.5-flash": 1,
-    "gemini-flash-latest": 1
+    "gemini-flash-latest": 1,
+    "gemini-3.5-flash-lite": 1
   },
   "gemini_errors": [
-    "7m5iKSXCvLY: gemini-3.6-flash: The read operation timed out | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
+    "7m5iKSXCvLY: gemini-3.8-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.8-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.6-flash: The read operation timed out | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
   ],
   "method": {
     "views_per_day": "views / days since upload (min 0.5 day)",
@@ -101,6 +102,6 @@
     "library": "data/library keeps every analysed video (a video is analysed once, ever) and each night's topic scores",
     "filters": "videos whose audio language is not Hindi/English, whose title is mostly in another script, or whose title has an excluded term are dropped before any metric"
   },
-  "gemini_library_videos": 46,
-  "topic_history_days": 2
+  "gemini_library_videos": 69,
+  "topic_history_days": 3
 }
