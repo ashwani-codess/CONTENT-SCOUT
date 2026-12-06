@@ -1,0 +1,839 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "models_tried": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-flash-latest",
+    "gemini-3.5-flash-lite"
+  ],
+  "analyses": [
+    {
+      "hook_summary": "An Indian streamer casually chats with viewers while drinking coffee before noticing something unexpected in the lower video clip.",
+      "hook_quote": "Chhedte bahut ho tum log",
+      "hook_type": "other",
+      "first_30s": "The streamer reads chat, then notices a team member performing prayer on stage in the lower clip, expressing wholesome respect and appreciation.",
+      "structure_beats": [
+        "Streamer casually interacts with chat while sipping coffee",
+        "Notices movement in the esports stage footage below",
+        "Realizes a Pakistani player is performing Namaz on stage",
+        "Reacts with genuine respect and admiration"
+      ],
+      "retention_devices": [
+        "Split-screen reaction layout",
+        "Emotional payoff / respect moment",
+        "Text overlay providing context",
+        "Fast-paced clip under 30 seconds"
+      ],
+      "visual_style": "mixed (reaction webcam overlay with tournament clip below)",
+      "language": "Hindi",
+      "why_it_worked": "The video captures an authentic, heartwarming cross-border moment of mutual respect between gaming communities. The quick emotional shift from casual chat to genuine respect keeps viewers hooked.",
+      "angle_for_creator": "An engineer reacts to crazy tech setups at global gaming tournaments, explaining the hidden network architecture that keeps live esports running smoothly.",
+      "video_id": "TaOImQj2zhk",
+      "url": "https://www.youtube.com/watch?v=TaOImQj2zhk",
+      "title": "pmgc Indian streamer rection on 4t pakistan player  pary namaz #4t #PUBG #esports #pmgc",
+      "channel_title": "FM NOOB YT",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 3243008,
+      "views_per_day": 313013,
+      "outlier_x": 238.9,
+      "published": "2026-11-26",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "hook_summary": "Two players in custom avatars run across a lava-themed obstacle course in a video game.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The fast-paced gameplay and dramatic sound effects draw viewers into the obstacle course challenge immediately.",
+      "structure_beats": [
+        "Navigate lava bridge obstacle",
+        "Cross water channel",
+        "Sprint through narrow corridor",
+        "Respawn countdown sequence"
+      ],
+      "retention_devices": [
+        "pacing",
+        "pattern interrupts",
+        "gameplay action"
+      ],
+      "visual_style": "gameplay with third-person character tracking",
+      "language": "Hindi and English background audio / sound effects",
+      "why_it_worked": "The high-stakes obstacle course format creates instant tension and visual curiosity. Quick pacing and sound effects maintain high engagement throughout.",
+      "angle_for_creator": "Show how popular game mechanics and custom maps are built behind the scenes using game engine code.",
+      "video_id": "RMmf87IPDO8",
+      "url": "https://www.youtube.com/watch?v=RMmf87IPDO8",
+      "title": "NEW PARKOUR MAP 💧🔥FUNNY MAP",
+      "channel_title": "FS alpha",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 1066780,
+      "views_per_day": 129754,
+      "outlier_x": 110.97,
+      "published": "2026-11-28",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host immediately addresses a compelling price point of under 20,000 rupees for a smartphone, introducing the Samsung Galaxy F570 5G as the main subject.",
+      "hook_quote": "20 हजार रुपये से कम के बजट में स्मार्टफोन",
+      "hook_type": "shocking stat",
+      "first_30s": "The first 30 seconds establish immediate curiosity by addressing a popular budget bracket and introducing a major smartphone launch price, using rapid text overlays and graphics to maintain viewer engagement.",
+      "structure_beats": [
+        "Introduction to the budget smartphone and Samsung's pricing strategy",
+        "Detailed pricing and variant breakdown including bank offers",
+        "Display and build quality specifications",
+        "Camera features and OIS performance demo",
+        "Processor, software, battery, and final verdict"
+      ],
+      "retention_devices": [
+        "open loops",
+        "pattern interrupts",
+        "on-screen price tags",
+        "visual proof"
+      ],
+      "visual_style": "mixed with studio presenter, graphic overlays, and phone b-roll footage",
+      "language": "Hindi",
+      "why_it_worked": "The video directly addresses a major consumer pain point of finding a reliable 5G phone under 20,000 rupees. Clear pricing breakdowns and balanced pros and cons build immediate trust with the viewer.",
+      "angle_for_creator": "Deconstruct real vs effective smartphone pricing in India: how festive sales, card offers, and exchange bonuses manipulate the actual amount you pay.",
+      "video_id": "C3q5mRvT7GE",
+      "url": "https://www.youtube.com/watch?v=C3q5mRvT7GE",
+      "title": "₹17,999 में 50MP OIS + Super AMOLED आते ही पागल हो रहे ग्राहक। Samsung Galaxy F70 5G",
+      "channel_title": "State Mirror Hindi",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 473117,
+      "views_per_day": 86333,
+      "outlier_x": 64.36,
+      "published": "2026-12-01",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A fast-paced montage of characters in sports cars waving goodbye on a road trip, instantly establishing high production value and cinematic tension.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The opening sequence rapidly cuts between high-end vehicles, scenic desert roads, and dramatic goodbyes. This high-octane montage grabs attention, setting an emotional and cinematic tone before any narration or dialogue begins.",
+      "structure_beats": [
+        "Introduction of characters in various vehicles saying goodbye",
+        "Driving montage across desert highways",
+        "Transition to an airport and passenger departure",
+        "Emotional realization inside an airplane",
+        "Concluding scene with cars racing an airplane"
+      ],
+      "retention_devices": [
+        "fast pacing",
+        "dynamic camera angles",
+        "emotional music sync",
+        "open loop regarding character destinations"
+      ],
+      "visual_style": "mixed",
+      "language": "English",
+      "why_it_worked": "The video successfully combines high-energy cinematic game edits with emotional storytelling and perfect music synchronization. This creates an immersive, highly relatable narrative arc that resonates strongly with viewers.",
+      "angle_for_creator": "Deconstruct the physics and rendering techniques behind realistic vehicle handling and particle dust effects in open-world driving games.",
+      "video_id": "ZW0F1MIP3a0",
+      "url": "https://www.youtube.com/watch?v=ZW0F1MIP3a0",
+      "title": "❤ We Grew Up With GTA 5... Now lt'sTime to Move On! #gta #shorts #gta6 #gta5",
+      "channel_title": "DPEX EDITZ",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 21365212,
+      "views_per_day": 8549540,
+      "outlier_x": 60.78,
+      "published": "2026-12-04",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The video opens directly with game settings menus and then instantly transitions to gameplay footage showcasing graphics performance metrics.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The first 30 seconds immediately display real-time FPS counters, CPU/GPU stats on-screen, and dynamic gameplay movement, instantly proving the technical performance focus of the video.",
+      "structure_beats": [
+        "Game graphics settings configuration",
+        "On-foot character exploration and car hijacking",
+        "Map navigation and high-speed driving",
+        "Vehicle crash test and physics demonstration",
+        "Seaplane takeoff and flight over city and water",
+        "Plane landing on water and beach exit"
+      ],
+      "retention_devices": [
+        "Real-time hardware performance overlay",
+        "Action-heavy gameplay sequences (carjacking, high-speed driving, flying)",
+        "Pacing shifts between driving and flight",
+        "Open world exploration"
+      ],
+      "visual_style": "gameplay with hardware overlay metrics",
+      "language": [
+        "Portuguese",
+        "English"
+      ],
+      "why_it_worked": "Combining high-demand open-world gameplay with live hardware telemetry appeals directly to tech enthusiasts who want to see how modern graphics hardware handles complex game engines.",
+      "angle_for_creator": "Break down how open-world game engines handle real-time physics calculations during high-speed vehicle crashes and water interactions, comparing performance across different GPU architectures.",
+      "video_id": "HGwOiXMtQSE",
+      "url": "https://www.youtube.com/watch?v=HGwOiXMtQSE",
+      "title": "GTA 6 PC CNF / Larp v1.1.6 playable? RTX 5060 Ti 8GB + 7800X3D (Series S, DLSS Quality, FG Off-4X)",
+      "channel_title": "LFPesadao",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 92292,
+      "views_per_day": 113621,
+      "outlier_x": 52.66,
+      "published": "2026-12-06",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator starts on a training app screen and explains that viewers will learn how to search for family heads by name.",
+      "hook_quote": "साथियों सबसे पहले हम सीखेंगे कि परिवार को मुखिया के नाम के हिसाब से किस तरीके से हम ढूंढ सकते हैं।",
+      "hook_type": "question",
+      "first_30s": "The creator immediately demonstrates the app interface, taps on family registration, and shows the search form, offering clear visual proof and setting expectations for the tutorial.",
+      "structure_beats": [
+        "Introduction to family head search",
+        "Navigating family registration menu",
+        "Searching by name and selecting record",
+        "Verifying and updating house and family details",
+        "Self-enumeration status selection"
+      ],
+      "retention_devices": [
+        "step-by-step screen demonstration",
+        "real-time typing and selection",
+        "clear audio guidance matching screen taps"
+      ],
+      "visual_style": "screen recording",
+      "language": "Hindi",
+      "why_it_worked": "The video provides a direct, step-by-step walkthrough of a government or census training app. Viewers get immediate visual proof and clear instructions for every form field, making complex data entry easy to follow.",
+      "angle_for_creator": "How to fill out digital government survey forms correctly without making errors on your phone.",
+      "video_id": "MDOSOBHxXNE",
+      "url": "https://www.youtube.com/watch?v=MDOSOBHxXNE",
+      "title": "PE एप पर परिवार कैसे खोजें? Census 2027 latest update | Census 2027 | PE app kaise use kare | PE app",
+      "channel_title": "बेसिक की खबरें",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 63480,
+      "views_per_day": 6448,
+      "outlier_x": 49.65,
+      "published": "2026-11-27",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A video presents GTA VI gameplay on a beach with a fast-paced voiceover highlighting incredible small details.",
+      "hook_quote": "Top 5 amazing details in GTA 6.",
+      "hook_type": "bold claim",
+      "first_30s": "The video opens with a numbered countdown and rapid-fire visual examples of advanced physics, keeping viewers hooked with high-end graphics and immediate, surprising details like birds colliding with cars.",
+      "structure_beats": [
+        "Introduction and hook about GTA VI tiny details",
+        "Bird physics and car collision detail",
+        "Water submersion physics in lakes",
+        "Physics of objects thrown into trees",
+        "Wind resistance effects during skydiving",
+        "Car door shattering on damaged vehicles"
+      ],
+      "retention_devices": [
+        "Numbered countdown list",
+        "Fast cuts",
+        "On-screen visual demonstrations",
+        "Rapid pacing",
+        "Curiosity hooks"
+      ],
+      "visual_style": "mixed, featuring hyper-realistic simulated gameplay footage with overlaid text",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It leverages massive anticipation for an unreleased game by showcasing hyper-specific, highly believable graphics and physics simulations that gamers obsess over. The fast pacing and continuous visual proof satisfy viewer curiosity instantly.",
+      "angle_for_creator": "Deconstruct how modern open-world games simulate fluid displacement and water pressure inside vehicle cabins, comparing simulated physics with real-world fluid dynamics.",
+      "video_id": "UUEP_5Iax8g",
+      "url": "https://www.youtube.com/watch?v=UUEP_5Iax8g",
+      "title": "Top 5 Amazing Details in GTA 6",
+      "channel_title": "GAMERANGE",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 3971908,
+      "views_per_day": 331258,
+      "outlier_x": 35.74,
+      "published": "2026-11-24",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Side-by-side gameplay clips of Grand Theft Auto VI and Grand Theft Auto V train crashes establish the comparison theme instantly.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Quick succession of train crash scenes across multiple GTA titles keeps attention high, showcasing graphical and physics evolution with zero fluff.",
+      "structure_beats": [
+        "GTA VI vs GTA V train crash comparison",
+        "GTA III train impact physics demonstration",
+        "GTA San Andreas train collision scene",
+        "GTA IV train bridge crash demonstration",
+        "GTA V train impact review",
+        "GTA VI modern train crash showcase"
+      ],
+      "retention_devices": [
+        "rapid side-by-side sequencing",
+        "nostalgia factor across older GTA versions",
+        "satisfying collision physics",
+        "fast pacing"
+      ],
+      "visual_style": "gameplay",
+      "language": "English",
+      "why_it_worked": "Taps into nostalgia and internet curiosity regarding how different GTA engines handle train collisions, presented without unnecessary delays or dialogue.",
+      "angle_for_creator": "Compare ragdoll physics across all GTA engines using the exact same stunt setup to reveal underlying engine changes.",
+      "video_id": "SDfplrm_oyM",
+      "url": "https://www.youtube.com/watch?v=SDfplrm_oyM",
+      "title": "CAR DOOR VS TRAIN IN EVERY GTA GAMES! #gta #gta6 #gtasanandreas #gta5 #gtavi #gtav #gaming #shorts",
+      "channel_title": "DRX Gaming",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 15024481,
+      "views_per_day": 2034706,
+      "outlier_x": 33.94,
+      "published": "2026-11-29",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A gameplay clip is shown while comments calling the game 'AI slop' appear on screen, leading to a discussion about AI use.",
+      "hook_quote": "The very first comments on my Defilade stream called it AI slop.",
+      "hook_type": "contrarian",
+      "first_30s": "The creator immediately addresses viewer backlash about AI usage, then investigates the Steam page disclosures to fact-check the claims, establishing a transparent investigative format.",
+      "structure_beats": [
+        "Address initial community backlash calling the game AI slop",
+        "Inspect the Steam page AI content disclosures",
+        "Analyze gameplay footage to verify developer claims about mocap and assets",
+        "Discuss whether minor AI assistance is a dealbreaker for indie games"
+      ],
+      "retention_devices": [
+        "on-screen proof",
+        "zoomed-in footage analysis",
+        "controversial topic hook",
+        "fast-paced text overlays"
+      ],
+      "visual_style": "gameplay with text overlays and Steam page screenshots",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It addresses a hot-button industry controversy directly by using evidence and close observation rather than emotional reactions. By fact-checking the developer's claims against actual gameplay, it builds trust and reframes the conversation around practical game development.",
+      "angle_for_creator": "Analyze how modern indie developers actually use AI tools for prototyping versus final assets, breaking down the performance and workflow cost in a graphics engine.",
+      "video_id": "Dik_24mtl8Y",
+      "url": "https://www.youtube.com/watch?v=Dik_24mtl8Y",
+      "title": "Is Defilade AI Slop?  #Defilade #rts #gaming",
+      "channel_title": "Mr Bunal Gaming",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 409370,
+      "views_per_day": 127966,
+      "outlier_x": 33.43,
+      "published": "2026-12-03",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator questions where paramedics take patients in GTA 6 and starts following an ambulance to investigate.",
+      "hook_quote": "Where do the paramedics in GTA 6 take their patients?",
+      "hook_type": "question",
+      "first_30s": "The narrator sets up a compelling mystery by following an in-game ambulance, showing concrete proof of a patient inside, and promising to reveal where the emergency vehicle ultimately heads after a random event.",
+      "structure_beats": [
+        "Introduction and setup of the ambulance tracking experiment",
+        "Following the ambulance through various city routes",
+        "Observing weird AI behavior at toll booths and intersections",
+        "Conclusion revealing the ambulance drives aimlessly without a hospital destination"
+      ],
+      "retention_devices": [
+        "Open loop tracking question",
+        "Map previews hinting at route logic",
+        "Fast-paced driving footage",
+        "Humorous voiceover commentary"
+      ],
+      "visual_style": "gameplay with third-person vehicle and character footage",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It leverages massive interest in GTA 6 mechanics by testing a mundane open-world detail with entertaining narration and clever editing, satisfying viewer curiosity about NPC AI limitations.",
+      "angle_for_creator": "Test NPC route-finding logic in other major open-world games to see if emergency services or delivery workers actually have destinations or just loop infinitely.",
+      "video_id": "YKtNEkzy6iw",
+      "url": "https://www.youtube.com/watch?v=YKtNEkzy6iw",
+      "title": "Where Do Ambulances Take Patients in GTA 6? #shorts",
+      "channel_title": "Rockstar World",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 3327220,
+      "views_per_day": 277330,
+      "outlier_x": 30.37,
+      "published": "2026-11-24",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Side-by-side comparison of GTA Vice City from 2002 and GTA 6, posing the question of how much of Vice City still stands.",
+      "hook_quote": "You walked this street in 1986.",
+      "hook_type": "question",
+      "first_30s": "The video immediately establishes the premise with striking side-by-side gameplay comparisons, poses intriguing questions from comments about iconic locations, outlines the 24-place investigation map, and teases a hidden portal discovery, hooking the viewer.",
+      "structure_beats": [
+        "Introduction to the comparison between 2002 Vice City and GTA 6",
+        "Methodology: 24 locations checked across both maps",
+        "Detailed walkthrough of specific landmarks and name changes",
+        "Sponsorship segment detailing in-game boosting and unlocks",
+        "Discovery of the hidden Malibu Club via power-line Easter egg route",
+        "Final tally of surviving, renamed, moved, and missing locations"
+      ],
+      "retention_devices": [
+        "Side-by-side visual comparisons",
+        "Progress counter tracking checked locations",
+        "Open loop regarding missing landmarks",
+        "Hidden portal Easter egg reveal"
+      ],
+      "visual_style": "gameplay with side-by-side video comparisons, maps, and graphic overlays",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It taps into immense nostalgia and massive current hype surrounding GTA 6 by rigorously testing community theories with concrete visual evidence. The structured investigation format paired with a hidden Easter egg payoff satisfies viewer curiosity from start to finish.",
+      "angle_for_creator": "Compare the physics engine raycasting of Grand Theft Auto San Andreas water reflections with modern ray-traced global illumination to see how fluid dynamics evolved over two decades.",
+      "video_id": "OsZHHIfqDI0",
+      "url": "https://www.youtube.com/watch?v=OsZHHIfqDI0",
+      "title": "GTA 6 vs Vice City: What's Left of Tommy's City?",
+      "channel_title": "Max Settings",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 1142278,
+      "views_per_day": 141477,
+      "outlier_x": 28.47,
+      "published": "2026-11-28",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "An elderly office attendant pours water, while the manager unexpectedly kneels to touch his feet, shocking onlookers and hinting at a deep hidden connection.",
+      "hook_quote": "जिस ऑफिस में एक बुजुर्ग आदमी को लोग सिर्फ पानी पिलाने वाला चपरासी समझते थे",
+      "hook_type": "story",
+      "first_30s": "The video establishes intrigue by showing a successful manager bowing before an elderly office helper, followed by emotional flashbacks and dramatic reactions from coworkers that create curiosity about their past.",
+      "structure_beats": [
+        "Manager kneels to touch the elderly water server's feet",
+        "Office staff is confused as the manager sends the employee away from serving water",
+        "Manager gives a bonus, sparking gossip and misunderstanding among coworkers",
+        "Manager explains the helper was his childhood teacher who funded his education",
+        "Manager promises to support the teacher's school, ending with a message of respect for mentors"
+      ],
+      "retention_devices": [
+        "Open loop created by the manager's unexpected respect",
+        "Emotional flashback sequences revealing past struggle",
+        "Pacing shifts from dramatic tension to heartfelt resolution"
+      ],
+      "visual_style": "cinematic narrative / dramatic short",
+      "language": "Hindi",
+      "why_it_worked": "It leverages emotional storytelling and a powerful moral reversal, surprising viewers by challenging initial assumptions about social status and respect.",
+      "angle_for_creator": "Explain how graphics pipelines handle deferred rendering by comparing it to an old engine quietly handling heavy workloads behind the scenes before showing its true power.",
+      "video_id": "MKc9bHSq8Oc",
+      "url": "https://www.youtube.com/watch?v=MKc9bHSq8Oc",
+      "title": "चपरासी निकला मैनेजर का गुरु 😢 | गुरु का सम्मान ❤️ | Emotional Hindi Story #shorts #guru #respect",
+      "channel_title": "Fella Script ",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 68612,
+      "views_per_day": 54777,
+      "outlier_x": 22.11,
+      "published": "2026-12-05",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The presenter challenges standard online advice about reducing input delay in MW4 by testing dozens of graphics and display settings.",
+      "hook_quote": "A lot of settings videos tell you to turn on Reflex...",
+      "hook_type": "contrarian",
+      "first_30s": "Establishes the channel's data-driven testing approach, introduces the high-end PC test rig, and previews the hundreds of benchmark runs behind the findings.",
+      "structure_beats": [
+        "Introduction and testing methodology overview",
+        "NVIDIA Reflex and Frame Generation analysis",
+        "DLSS modes and CNN vs Transformer comparison",
+        "V-Sync, G-Sync, and refresh rate benchmarks",
+        "Display modes and streaming/recording impact",
+        "Private vs public match latency tests",
+        "Recommended competitive settings and conclusion"
+      ],
+      "retention_devices": [
+        "on-screen proof",
+        "pattern interrupts",
+        "side-by-side benchmark comparisons",
+        "surprising data revelations"
+      ],
+      "visual_style": "gameplay footage overlaid with detailed benchmark charts and highlighted metrics",
+      "language": "English",
+      "why_it_worked": "Combines high-level gameplay with rigorous, empirical frame-timing data, debunking popular myths with hard numbers. The clear visual graphs and side-by-side comparisons make complex technical metrics easy to digest.",
+      "angle_for_creator": "Benchmark how memory timings and CPU cache size actually impact 1% lows in competitive shooters using frame-timing telemetry.",
+      "video_id": "AoBz_-CuhHk",
+      "url": "https://www.youtube.com/watch?v=AoBz_-CuhHk",
+      "title": "MW4 Input Lag Tested: Some Settings Are Lying to You",
+      "channel_title": "Meeknote",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 81705,
+      "views_per_day": 11758,
+      "outlier_x": 18.81,
+      "published": "2026-11-30",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A woman stands in a rainy garage holding a cigarette, immediately walking towards a stormy ocean dock, establishing an atmospheric, cinematic tone.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The opening uses striking weather aesthetics, atmospheric rain-slicked lighting, and immediate character movement toward the water. It cuts quickly to driving through stylized city streets, showcasing environmental reflections and lighting fidelity.",
+      "structure_beats": [
+        "Atmospheric garage walk and rainy dock approach",
+        "Stylish city driving sequence past murals",
+        "Car confrontation and comedic altercation on street",
+        "Explosive skydiving and aerial parachute drop",
+        "Jet-ski traversal and jungle compound combat sequence",
+        "Seaplane takeoff and aerial weather navigation"
+      ],
+      "retention_devices": [
+        "Fast action pacing",
+        "Dynamic camera angle shifts",
+        "On-screen combat encounters",
+        "High-contrast weather and lighting transitions"
+      ],
+      "visual_style": "gameplay with cinematic engine rendering and detailed physics simulations",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It leverages high-fidelity game engine visuals with seamless gameplay transitions across diverse environments like weather storms, urban driving, and combat. The rapid pacing and cinematic framing keep viewers visually engaged throughout.",
+      "angle_for_creator": "Analyze how open-world games render complex weather and water physics simultaneously without dropping frame rates, comparing GPU overhead across different rendering pipelines.",
+      "video_id": "OVnMNe4msRY",
+      "url": "https://www.youtube.com/watch?v=OVnMNe4msRY",
+      "title": "GTA 6 - The Biggest HURRICANE with DLSS 5 (4K PS5 Pro Gameplay)",
+      "channel_title": "Lehzan",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 713538,
+      "views_per_day": 98404,
+      "outlier_x": 18.14,
+      "published": "2026-11-29",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Putin stops to take a selfie with an Indian boy, revealing a surprising young tech prodigy behind him.",
+      "hook_quote": "Why did Vladimir Putin stop to take a selfie with a teenage boy from India?",
+      "hook_type": "question",
+      "first_30s": "The video hooks viewers instantly with a rare, unexpected meeting between Vladimir Putin and an Indian teenager, then quickly escalates curiosity by revealing the boy's incredible achievements at such a young age.",
+      "structure_beats": [
+        "Introduction of Putin and the teen selfie",
+        "Reveal of Raul John Aju's background and achievements",
+        "Showcasing his AI tools, platforms, and robot creation",
+        "Putin's praise and connection to Make in India",
+        "Broader reflection on AI empowering the next generation"
+      ],
+      "retention_devices": [
+        "open loops",
+        "pattern interrupts",
+        "on-screen proof",
+        "rapid pacing"
+      ],
+      "visual_style": "mixed, featuring talking head commentary alongside archival video clips, photos, and news footage",
+      "language": "English",
+      "why_it_worked": "It combines high-profile geopolitical figures with an inspiring grassroots success story of a young prodigy. The rapid visual cuts and clear narrative progression keep the viewer engaged throughout.",
+      "angle_for_creator": "How Indian teens are building global AI startups from their bedrooms and what school curriculums are missing.",
+      "video_id": "Dob8E1Jt034",
+      "url": "https://www.youtube.com/watch?v=Dob8E1Jt034",
+      "title": "Raul John Aju Is Putting Young Indian AI Builders on the Map",
+      "channel_title": "Wisdom Loom",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 501397,
+      "views_per_day": 60289,
+      "outlier_x": 17.27,
+      "published": "2026-11-28",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A woman stands outdoors in a pink dress, then suddenly she and her friend jump backward into a swimming pool.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The video starts with a comedic, surprising action sequence of people jumping into a swimming pool, immediately setting a fast, chaotic, and entertaining pace that hooks the viewer's curiosity.",
+      "structure_beats": [
+        "Two women jump backward into the pool",
+        "A man in a white suit dives into the pool in shock",
+        "Another man follows suit and dives in",
+        "A woman in a pink dress pushes another woman into the pool"
+      ],
+      "retention_devices": [
+        "rapid cuts",
+        "slapstick comedy",
+        "unexpected actions",
+        "fast pacing"
+      ],
+      "visual_style": "mixed, featuring dramatic scripted drama scenes with dynamic camera movement",
+      "language": "music only",
+      "why_it_worked": "The video relies on escalating comedic chaos and slapstick moments of people unexpectedly falling into a pool, creating immediate entertainment value and high replayability.",
+      "angle_for_creator": "Explain the physics and mechanics behind how dramatic movie stunts, like jumping into water from height, are safely performed on set.",
+      "video_id": "GlkA2ihkU5U",
+      "url": "https://www.youtube.com/watch?v=GlkA2ihkU5U",
+      "title": "#cdrama #koreandrama #love #bgmi #chinesedrama",
+      "channel_title": "HOT DRAMA 💞🥰",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 1562670,
+      "views_per_day": 467176,
+      "outlier_x": 16.59,
+      "published": "2026-12-03",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A video game character transitions seamlessly from game graphics into real-life human footage, presenting side-by-side visual comparisons.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Quick cuts between recognizable video game characters and their real-life counterparts create immediate visual intrigue and set up a compelling side-by-side comparison format.",
+      "structure_beats": [
+        "Introduction of game character Jimmy De Santa with real-life equivalent",
+        "Transition to Valentina character comparison",
+        "Display of Niko Bellic in-game and real-life model",
+        "Progressive side-by-side matchups of various characters"
+      ],
+      "retention_devices": [
+        "Pattern interrupts",
+        "Fast cuts",
+        "Visual comparison",
+        "High pacing"
+      ],
+      "visual_style": "mixed",
+      "language": "English",
+      "why_it_worked": "The side-by-side transformation captures attention through high fidelity and surprising accuracy between digital models and real-life counterparts. Fast pacing maintains high engagement throughout.",
+      "angle_for_creator": "Explain how modern game engines render realistic human facial animations and compare them directly to real-world footage using technical breakdown metrics.",
+      "video_id": "fnEQHz5Wl5I",
+      "url": "https://www.youtube.com/watch?v=fnEQHz5Wl5I",
+      "title": "Characters from Other GTA Games in GTA 6: Then & Now ❤️‍🩹",
+      "channel_title": "Bad Boys GTA",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 6130469,
+      "views_per_day": 451964,
+      "outlier_x": 16.59,
+      "published": "2026-11-23",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The video opens with a quick map overview before transitioning directly into the Candy Crush Saga gameplay screen.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The first 30 seconds immediately dive into the level selection and gameplay mechanics, utilizing colorful candy explosions, party boosters, and combo matches to capture the viewer's attention right away.",
+      "structure_beats": [
+        "Map navigation and level selection",
+        "Party booster activation",
+        "Matching candies to clear obstacles",
+        "Triggering special combo effects",
+        "Completing level objectives"
+      ],
+      "retention_devices": [
+        "Fast-paced visual effects",
+        "Combo explosions",
+        "On-screen achievement banners like 'Divine' and 'Delicious'"
+      ],
+      "visual_style": "gameplay screen recording with interface overlays",
+      "language": "English",
+      "why_it_worked": "The video maintains high engagement by showcasing continuous satisfying chain reactions, special boosters, and clear level progression goals without unnecessary filler.",
+      "angle_for_creator": "A breakdown of how match-three game algorithms manage candy drops and combo probabilities behind the scenes.",
+      "video_id": "WASA6ywkOBI",
+      "url": "https://www.youtube.com/watch?v=WASA6ywkOBI",
+      "title": "Candy crush Last level || candy crush saga last level 13430",
+      "channel_title": "Technical Raj Gaming ",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 678757,
+      "views_per_day": 484,
+      "outlier_x": 15.11,
+      "published": "2023-02-04",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A bearded man sitting in front of bookshelves introduces a story about a sacred river in Sultanpur Lodhi.",
+      "hook_quote": "Punjab ke Sultanpur Lodhi mein ek pavitra nadi behti thi.",
+      "hook_type": "story",
+      "first_30s": "Establishes a spiritual story with scenic aerial drone shots of a river village, paired with an engaging narrative voice and historical reenactments.",
+      "structure_beats": [
+        "Introduction of the sacred river and early morning rituals",
+        "Guru Nanak Dev Ji entering the river water",
+        "Days passing without the Guru emerging, causing anxiety",
+        "Villagers searching and losing hope",
+        "Guru Nanak Dev Ji reappearing with a profound message of unity"
+      ],
+      "retention_devices": [
+        "Open loop regarding the Guru's disappearance",
+        "Pacing through alternating talking head and cinematic reenactments",
+        "Emotional tension of village worry and unwavering faith"
+      ],
+      "visual_style": "mixed, featuring talking head segments and cinematic historical reenactments",
+      "language": "Hindi",
+      "why_it_worked": "The video combines a compelling historical narrative with cinematic storytelling, maintaining suspense through the protagonist's disappearance and ultimate divine return.",
+      "angle_for_creator": "Analyze how real-time fluid simulation and lighting rendering in modern game engines recreate historic water bodies and divine cinematic glows.",
+      "video_id": "RtOjxYHNEr8",
+      "url": "https://www.youtube.com/watch?v=RtOjxYHNEr8",
+      "title": "गुरु नानक देव जी की वो बात जिसने दुनिया को सोचने पर मजबूर कर दिया!#shorts",
+      "channel_title": "The History",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 116213,
+      "views_per_day": 13997,
+      "outlier_x": 13.89,
+      "published": "2026-11-28",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "People dancing on a stage with colorful lights, and a person recording themselves in the foreground.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The video starts with a lively stage performance featuring dancers, capturing the energetic party atmosphere instantly, accompanied by upbeat music.",
+      "structure_beats": [
+        "Dancers on stage performing",
+        "Foreground viewer selfie perspective",
+        "Stage lights shifting and panning"
+      ],
+      "retention_devices": [
+        "dynamic lighting",
+        "energetic music",
+        "party atmosphere"
+      ],
+      "visual_style": "mixed, featuring live stage recording and selfie perspective",
+      "language": "Hindi",
+      "why_it_worked": "The vibrant stage lights and engaging dance movements create an instant party vibe that captures and holds viewer attention.",
+      "angle_for_creator": "Explain how event lighting and stage effects work technically using live performance footage.",
+      "video_id": "Y8xbr7i5ZP0",
+      "url": "https://www.youtube.com/watch?v=Y8xbr7i5ZP0",
+      "title": "#bhojpuri #dance #love #socialmediatips #instagramalgorithm #instagramtutorial #howtoinstagram",
+      "channel_title": "Nepal Janata party ",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 20085,
+      "views_per_day": 1569,
+      "outlier_x": 13.88,
+      "published": "2026-11-24",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A creator challenges a guest to recreate specific game emotes as a fun punishment, setting up an entertaining performance.",
+      "hook_quote": "Aapko choose karna hai inko koi bhi BGMI ka emote.",
+      "hook_type": "question",
+      "first_30s": "The fast-paced setup features snappy dialogue, quick cuts between the host and guest, and previews of game emotes, immediately creating curiosity about how the guest will perform.",
+      "structure_beats": [
+        "Host explains the game emote challenge to the guest",
+        "Guest discusses and selects the emotes to recreate",
+        "Guest performs the chosen emotes with energy",
+        "Onlookers react and laugh at the performance"
+      ],
+      "retention_devices": [
+        "Quick cuts",
+        "Visual previews of emotes",
+        "Playful banter",
+        "Anticipation of the performance"
+      ],
+      "visual_style": "mixed",
+      "language": "Hinglish",
+      "why_it_worked": "The video combines gaming nostalgia with lighthearted celebrity interaction, using quick pacing and visual gags to maintain high engagement.",
+      "angle_for_creator": "Explain how game animations like emotes are actually coded and rendered in popular engines, backed by a quick technical breakdown.",
+      "video_id": "N2JiuDHmMsc",
+      "url": "https://www.youtube.com/watch?v=N2JiuDHmMsc",
+      "title": "Kaashvi recreating the BGMI emote 😭👀II ft: @officialscoutop @KaashPlays #scoutop #kaashplays",
+      "channel_title": "Scroll With Prince7 ",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 3407306,
+      "views_per_day": 634172,
+      "outlier_x": 8.88,
+      "published": "2026-12-01",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A delivery driver receives an order cancellation notification while holding a bag of biryani, reacting with surprise and excitement.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The quick transition from an order pickup to an unexpected cancellation creates immediate curiosity about what happens to the food, supported by relatable facial expressions and engaging background music.",
+      "structure_beats": [
+        "Delivery driver picks up a food parcel from a street stall",
+        "Driver checks phone and receives order cancellation notice",
+        "Driver reacts with exaggerated shock and joy",
+        "Driver questions who gets the biryani now with a humorous tone"
+      ],
+      "retention_devices": [
+        "Expressive facial reactions",
+        "Relatable everyday scenario",
+        "Quick cuts",
+        "On-screen text captions"
+      ],
+      "visual_style": "mixed",
+      "language": "Tamil",
+      "why_it_worked": "It leverages a universally relatable urban delivery situation and turns it into a comedic, lighthearted moment that viewers can easily share and empathize with.",
+      "angle_for_creator": "How delivery apps handle canceled orders algorithmically, explained from an engineer's perspective with real policy breakdowns.",
+      "video_id": "gCDGDotitJE",
+      "url": "https://www.youtube.com/watch?v=gCDGDotitJE",
+      "title": "Order Cancel… Biryani Enakku Thaan! 😂#Zomato #ZomatoDelivery #DeliveryBoy  #TamilComedy #TamilShorts",
+      "channel_title": "Zomato driver ",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 10858,
+      "views_per_day": 1157,
+      "outlier_x": 8.61,
+      "published": "2026-11-27",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A young Indian teen confidently addresses a panel including Vladimir Putin, sparking immediate viewer curiosity about how he got there.",
+      "hook_quote": "What if we could talk to the greatest mind in history",
+      "hook_type": "question",
+      "first_30s": "The video opens with a relatable premise about talking to historical figures through AI, then reveals a 16-year-old speaking directly to world leaders like Vladimir Putin, instantly establishing high stakes.",
+      "structure_beats": [
+        "Introduction by young AI founder Raul John Aju addressing world leaders.",
+        "Putin responds, linking the teen's work to national innovation goals.",
+        "Aju explains his perspective on AI and personalized education.",
+        "Putin raises a critical question about reliance on AI versus human thinking.",
+        "Aju answers with practical analogies about calculators and learning."
+      ],
+      "retention_devices": [
+        "High-status figures reacting to a young protagonist",
+        "Engaging conversational dialogue between a teen and a president",
+        "Real-time subtitles and professional event coverage"
+      ],
+      "visual_style": "mixed, featuring conference room footage with professional news graphics and subtitles",
+      "language": "English",
+      "why_it_worked": "The David-versus-Goliath dynamic of a 16-year-old entrepreneur addressing global leaders creates instant intrigue. Moreover, addressing a universally relatable topic like modern education keeps viewers hooked on the debate.",
+      "angle_for_creator": "How a 16-year-old coder built an AI tutor that actually works, and what big tech can learn from student-led startups.",
+      "video_id": "iUun3bSFa38",
+      "url": "https://www.youtube.com/watch?v=iUun3bSFa38",
+      "title": "Putin's Jaw-Dropping Reaction To Indian AI Prodigy Goes Viral; 'Clearly See Make In India Has...'",
+      "channel_title": "Firstpost",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 515668,
+      "views_per_day": 53803,
+      "outlier_x": 8.51,
+      "published": "2026-11-27",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator demonstrates a phone screen prompt asking for camera access, advising viewers never to select 'while using the app' or 'allow'.",
+      "hook_quote": "If you're using your phone and you come to a place where",
+      "hook_type": "contrarian",
+      "first_30s": "The creator immediately presents a common smartphone popup, takes a strong contrary stance on how to handle it, and explains why standard user habits create security risks.",
+      "structure_beats": [
+        "Demonstrating camera permission prompt in Google Lens",
+        "Navigating phone settings to privacy and permission usage",
+        "Reviewing which apps have camera access and changing them to ask every time",
+        "Explaining hidden app capabilities and disabling system settings permissions for camera"
+      ],
+      "retention_devices": [
+        "on-screen proof",
+        "open loops",
+        "pacing"
+      ],
+      "visual_style": "mixed (talking head in top-right corner with live smartphone screen recording)",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "The video taps into a universal privacy fear that all smartphone users face daily. By showing the actual settings menu and exposing hidden app permissions, it builds trust and drives immediate action.",
+      "angle_for_creator": "Expose the one hidden permission in popular UPI payment apps that lets them read your SMS notifications, and show how to disable it safely.",
+      "video_id": "zGoxWef-34k",
+      "url": "https://www.youtube.com/watch?v=zGoxWef-34k",
+      "title": "NEVER Tap \"Allow\" on this Camera Prompt - Do THIS Instead!",
+      "channel_title": "Bjorn's Android",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 5853,
+      "views_per_day": 4159,
+      "outlier_x": 8.43,
+      "published": "2026-12-05",
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "errors": [],
+  "overloads": {
+    "gemini-3.8-flash": 1,
+    "gemini-3.6-flash": 1,
+    "gemini-3.5-flash": 1,
+    "gemini-flash-latest": 1
+  }
+}
