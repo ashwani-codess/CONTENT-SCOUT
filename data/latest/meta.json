@@ -1,86 +1,85 @@
 {
   "youtube_quota_units_estimate": 4938,
-  "videos": 901,
-  "channels": 844,
+  "videos": 905,
+  "channels": 828,
   "lookback_days": 14,
   "errors": [],
   "dropped_videos": {
-    "other_language": 132,
-    "off_topic": 15
+    "other_language": 124,
+    "off_topic": 14
   },
   "dropped_video_ids": {
     "other_language": [
-      "R8NTkfuuZa0",
       "goKqbcRhXuM",
       "UY-es93DKSI",
       "b8v9CgfJelM",
       "VHSMIQMWHUg",
       "3GaUHjz1pYY",
+      "5uh8i-u7aYI",
       "DObIy1_QRR4",
       "pF6ZZhWNaDs",
       "Dju1hE06e0o",
       "8HcbFAP9Q-E",
-      "lb50gczLWz8",
+      "6OdPeeoXSS4",
       "Kre4Sjp_zzQ",
       "-hZliBe0niA",
+      "gooBRZACaKE",
+      "YBBgvm14Qi8",
+      "BHLPEJXEyCU",
       "1YG_CfB4XQY",
-      "Om4W1MHkH2Q",
       "xZxKB1B5MUg",
-      "zlHphLHBxe8",
+      "79L1v-Q479A",
+      "AVvefjjdbL4",
       "qNB69ihBdrg",
       "rP0qc4z9VRg",
       "y0LEphX5lPY",
       "De9Vs88Q8kA",
       "2SRDVuWXhFU",
       "oUUsCBO0UsQ",
-      "79L1v-Q479A",
-      "sZfs8kijaxk",
+      "mGEREnt5kKA",
+      "zyKGsIHYKSA",
       "aDEcsw_JvqA",
       "ndBPLcwyZVk",
+      "3bMJ8Fu0CtU",
       "udMY23Zj8Mo",
       "4J9zolPkYgw",
-      "fKBQPpvPIGM",
+      "Cal61JSeWt8",
       "sTMM2lVVCkw",
       "t0n7eQo8xUM",
+      "QQQy7o_joSs",
       "mIJyXgCLs-M",
-      "Rrn8P0lWshg",
-      "wBPc374EeyY",
       "7WDW8B00Mqc",
       "FX4qNyLmxQ0",
-      "-oIDoXw406w",
-      "CFvscayhzaA",
+      "_8zrAmowCL4",
       "OeB1H9cQlXE",
       "PHO2BKf2WNI",
       "s8sDWPpN_0g",
       "Kvn-DYtwixI",
       "IvTlq0gPQTU",
+      "c2nK0Hnu0ic",
       "XiCbmC6QF4k",
       "n2Szeb2Pra8",
-      "Us1QvPH6eYo",
-      "2U-oiDutGP8",
-      "04qp9JQ4-1A",
-      "Pumg2v5kSV4"
+      "Us1QvPH6eYo"
     ],
     "off_topic": [
-      "tNcCEkleCpw",
       "fnriS5eVa84",
       "ZL_QQnEeSQQ",
-      "mAw4lds8scY",
       "s769UKsfvdE",
+      "UA8sKv9LUBs",
+      "40Qzv23V-88",
       "0XBdX_rLMDs",
       "V5g1JN95aeQ",
+      "1oKzWngO0rg",
+      "SPBOtywZ_TM",
       "dS_7aUOrmOU",
       "eOqu2pnA0nE",
-      "1oKzWngO0rg",
       "g3rCJAMoLsU",
-      "2abQZfpnDfg",
-      "M4E4wKOT6cQ",
       "Z4pa8XksIbM",
       "oJO1z2yRoXM"
     ]
   },
-  "run_at_utc": "2026-12-11T08:04:25Z",
-  "run_date_ist": "2026-12-11",
+  "run_at_utc": "2026-12-12T08:12:51Z",
+  "run_date_ist": "2026-12-12",
   "gemini_model": "gemini-3.1-flash-lite-preview",
   "gemini_analysed": 22,
   "gemini_models_tried": [
@@ -94,10 +93,10 @@
     "gemini-3.1-flash-lite-preview"
   ],
   "gemini_overloads": {
-    "gemini-3.8-flash": 1
+    "gemini-flash-latest": 1
   },
   "gemini_errors": [
-    "2WhXYc74WtI: gemini-3.6-flash: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-3.5-flash: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-flash-latest: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "2WhXYc74WtI: gemini-3.8-flash: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-3.6-flash: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-3.5-flash: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
     "5iMrEOcYR-8: gemini-3.5-flash-lite: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-flash-lite-latest: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-3.7-flash: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   ],
   "method": {
@@ -108,6 +107,6 @@
     "library": "data/library keeps every analysed video (a video is analysed once, ever) and each night's topic scores",
     "filters": "videos whose audio language is not Hindi/English, whose title is mostly in another script, or whose title has an excluded term are dropped before any metric"
   },
-  "gemini_library_videos": 234,
-  "topic_history_days": 10
+  "gemini_library_videos": 256,
+  "topic_history_days": 11
 }
