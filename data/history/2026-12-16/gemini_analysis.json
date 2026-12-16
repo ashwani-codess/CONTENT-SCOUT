@@ -1,0 +1,803 @@
+{
+  "model": "gemini-3.7-flash",
+  "models_tried": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-flash-latest",
+    "gemini-3.5-flash-lite",
+    "gemini-flash-lite-latest",
+    "gemini-3.7-flash"
+  ],
+  "analyses": [
+    {
+      "hook_summary": "An elderly grandfather struggles down the stairs and accidentally wets himself, while his young grandson looks on in shock and embarrassment.",
+      "hook_quote": "",
+      "hook_type": "story",
+      "first_30s": "The clip establishes domestic tension between an elderly man and his grandson, cuts to the grandson leaving for duty, and then receiving urgent tragic news that prompts a frantic return home.",
+      "structure_beats": [
+        "Grandfather faces an embarrassing accident in front of grandson",
+        "Grandson leaves for military duty leaving the elderly man behind",
+        "Grandson receives sudden heartbreaking telegram/letter",
+        "Grandson rushes home to find his grandfather has passed away",
+        "Grandson remembers childhood moments of unconditional love and cries in regret"
+      ],
+      "retention_devices": [
+        "Emotional storytelling arc",
+        "Fast cuts and urgent pacing",
+        "Dramatic musical score",
+        "Flashback contrast between past warmth and present loss"
+      ],
+      "visual_style": "animation, stylized 3D animated narrative with emotional lighting and close-up character expressions",
+      "language": "None",
+      "why_it_worked": "The animation leverages universal emotional themes of family neglect, aging, and irreversible regret. The rapid pacing takes the viewer through an entire dramatic story arc within seconds, amplified by a poignant musical track.",
+      "angle_for_creator": "Hooking viewers with an emotional family dilemma, like losing precious family photos or grandparents' voice recordings, before explaining how cloud backup and local storage actually work.",
+      "video_id": "FDXTf71FhMg",
+      "url": "https://www.youtube.com/watch?v=FDXTf71FhMg",
+      "title": "#sad #edit #love #duet #broken #music #socialmediatips #instagramalgorithm #instagramtutorial",
+      "channel_title": "cartoonstory-g3s",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 27381,
+      "views_per_day": 34992,
+      "outlier_x": 227.41,
+      "published": "2026-12-15",
+      "model": "gemini-3.8-flash"
+    },
+    {
+      "hook_summary": "Bold text and voiceover accuse a Gorilla Tag clone of being racist AI-generated slop, immediately jumping to website source code inspection.",
+      "hook_quote": "Apparently Gilla is AI slop and racist",
+      "hook_type": "bold claim",
+      "first_30s": "The creator quickly dismantles an AI shovelware VR clone using inspect element and weird generative animations, then contrasts it against the handcrafted physics and vibrant community of Gorilla Tag.",
+      "structure_beats": [
+        "Bold accusation of an AI clone",
+        "Evidence inspection via browser code",
+        "Showcasing bizarre AI promotional clip",
+        "Transition to Gorilla Tag",
+        "Montage of genuine community gameplay"
+      ],
+      "retention_devices": [
+        "rapid pacing",
+        "stark visual contrast (AI junk vs. real game)",
+        "on-screen proof",
+        "evocative text overlays"
+      ],
+      "visual_style": "mixed: gameplay captures, AI animation, and developer inspect-element screen recording",
+      "language": "English",
+      "why_it_worked": "It leverages existing player frustration with low-effort AI copycats exploiting indie success stories. The juxtaposition between lifeless synthetic marketing and genuine, messy community gameplay instantly validates the viewer's bias.",
+      "angle_for_creator": "Deconstruct AI-generated 3D meshes and textures in Unity versus handcrafted assets, showing wireframes, abnormal UV maps, and rendering artifacts side-by-side.",
+      "video_id": "OONRymGLzAo",
+      "url": "https://www.youtube.com/watch?v=OONRymGLzAo",
+      "title": "This Game is AI 🥺🥺 #gorillatag #vr #gtag #gilla",
+      "channel_title": "RockyVR",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 2412009,
+      "views_per_day": 228459,
+      "outlier_x": 177.36,
+      "published": "2026-12-05",
+      "model": "gemini-3.8-flash"
+    },
+    {
+      "hook_summary": "A young man approaches an attractive girl on a crowded metro train, immediately setting up tension around whether he will flirt or face embarrassing rejection.",
+      "hook_quote": "",
+      "hook_type": "story",
+      "first_30s": "The video builds playful romantic tension as the interaction unfolds, interrupted when the friend flashes an iPhone screen, leading to a comedic tech-driven resolution where he responds with his own device.",
+      "structure_beats": [
+        "Initial approach and eye contact on metro",
+        "Protective friend intervenes displaying phone screen",
+        "Guy matches the move by presenting his own iPhone",
+        "Mutual smiles and successful contact exchange payoff"
+      ],
+      "retention_devices": [
+        "unspoken romantic tension",
+        "relatable public transit setting",
+        "curiosity loop over rejection vs success",
+        "trending audio sync"
+      ],
+      "visual_style": "mixed (candid handheld real-world footage framed with meme reaction overlay)",
+      "language": "None (Malayalam background music)",
+      "why_it_worked": "The clip leverages aspirational status symbols and relatable Gen-Z dating humor without needing dialogue. The natural facial reactions and smooth visual punchline keep viewers watching until the exchange resolves.",
+      "angle_for_creator": "Hinglish tech breakdown testing Apple NameDrop and AirDrop in public places, explaining how NFC protocols work and whether they actually pose security risks.",
+      "video_id": "s91saDtWrTg",
+      "url": "https://www.youtube.com/watch?v=s91saDtWrTg",
+      "title": "#song #love #socialmediatips #viralvideo #instagramalgorithm #instagramtutorial #business #nature",
+      "channel_title": "nimansh vlogs",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 189248,
+      "views_per_day": 37464,
+      "outlier_x": 71.7,
+      "published": "2026-12-11",
+      "model": "gemini-3.8-flash"
+    },
+    {
+      "hook_summary": "A car drives through deep mud while the narrator introduces an experiment to test whether a fire truck's water hose can wash off mud in GTA 6.",
+      "hook_quote": "I pushed realism to the limit in GTA 6.",
+      "hook_type": "bold claim",
+      "first_30s": "Sets up a clear myth-testing premise, shows the player stealing a fire truck, driving a white SUV into thick swamp mud to coat it completely, and preparing to blast it with water.",
+      "structure_beats": [
+        "Introduce experiment: Can a fire truck wash off car mud?",
+        "Setup: Acquire fire truck and cover SUV in mud",
+        "Execution: Spray vehicle with high-pressure hose",
+        "Comparison: Before-and-after close-up inspection",
+        "Verdict: Confirm mechanic works and praise realism"
+      ],
+      "retention_devices": [
+        "myth-busting open loop",
+        "before-and-after visual comparison",
+        "fast-paced camera cuts",
+        "highlighted dynamic captions",
+        "action-driven payoff delay"
+      ],
+      "visual_style": "gameplay with staged sandbox scenarios and tight close-up camera angles",
+      "language": "English",
+      "why_it_worked": "Taps into immense curiosity surrounding GTA physics and graphical realism. The simple, scientific setup creates an immediate question that demands watching until the before-and-after reveal.",
+      "angle_for_creator": "Deconstruct dynamic dirt and washing shaders: explain how games use multi-layered decal blending and mask textures to simulate mud removal in real-time.",
+      "video_id": "miTHphA-9Fw",
+      "url": "https://www.youtube.com/watch?v=miTHphA-9Fw",
+      "title": "Could we wash a vehicle in GTA 6 with a fire truck",
+      "channel_title": "SECOGTA USA",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 4862208,
+      "views_per_day": 386306,
+      "outlier_x": 49.17,
+      "published": "2026-12-03",
+      "model": "gemini-3.8-flash"
+    },
+    {
+      "hook_summary": "A meme graphic displays an $800 budget prompt alongside console options, leading to a humorous clip of a performer singing dramatically after exceeding budget on a PS5 Pro.",
+      "hook_quote": "",
+      "hook_type": "other",
+      "first_30s": "The 5-second meme short immediately engages gamers by highlighting the controversial PS5 Pro pricing using a relatable financial dilemma and a funny musical reaction beat.",
+      "structure_beats": [
+        "Display console pricing choices and $800 budget constraint meme",
+        "Cut to comical reaction clip of musician singing in financial despair after buying PS5 Pro"
+      ],
+      "retention_devices": [
+        "humor and meme visual",
+        "on-screen text challenge",
+        "relatable gamer price controversy",
+        "ultra-short format for high replayability"
+      ],
+      "visual_style": "mixed, combining a split-screen console price graphic with a viral video reaction clip",
+      "language": "English",
+      "why_it_worked": "It capitalizes on the massive community discourse surrounding the PS5 Pro's expensive price tag. The visual joke delivers a fast, funny punchline in under five seconds, encouraging high completion rates and immediate social sharing.",
+      "angle_for_creator": "Is the $700 PS5 Pro Worth It? A graphics programmer breaks down PSSR upscaling performance side-by-side against equivalent PC graphics cards.",
+      "video_id": "yvclwJ8ZImA",
+      "url": "https://www.youtube.com/watch?v=yvclwJ8ZImA",
+      "title": "PS5 Pro vs Xbox 😂 Who Wins? #shorts #memes",
+      "channel_title": "CATTO MEMES",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 4027788,
+      "views_per_day": 1476090,
+      "outlier_x": 37.43,
+      "published": "2026-12-13",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "hook_summary": "A Roblox avatar presents a challenge to the audience, asking them to guess which upcoming clip shows real gameplay versus AI generation.",
+      "hook_quote": "Which video is real and which video is AI??",
+      "hook_type": "question",
+      "first_30s": "The video presents two contrasting Roblox clips—one standard gameplay melee fight and one wildly dramatic space battle—keeping viewers hooked to evaluate which is real versus AI.",
+      "structure_beats": [
+        "Host introduces the 'Real vs AI' video quiz",
+        "Presents Option 1: Standard Roblox gameplay kill",
+        "Presents Option 2: Over-the-top cinematic space battle sequence",
+        "Returns to host asking viewers to comment their guess"
+      ],
+      "retention_devices": [
+        "open loop quiz format",
+        "visual escalation",
+        "interactive comment prompt",
+        "fast pacing"
+      ],
+      "visual_style": "gameplay / animation - Roblox character animations transitioning from basic gameplay to cinematic CGI scenes",
+      "language": "English",
+      "why_it_worked": "It uses a popular quiz format comparing realistic gameplay to exaggerated AI-style cinematic animation. The sharp contrast creates immediate curiosity and drives comment section engagement as viewers debate the answer.",
+      "angle_for_creator": "Which Physics Engine is Real vs AI Generated? Compare real-time GPU particle simulation with a video generated by AI prompts to test visual fidelity.",
+      "video_id": "cp5aiMTH2Mc",
+      "url": "https://www.youtube.com/watch?v=cp5aiMTH2Mc",
+      "title": "Which video is AI?? #ai #67 #murdermystery2 #shorts #gaming #roblox #funnymoments  #robloxmemes #FYP",
+      "channel_title": "The Roblox Boy",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 432224,
+      "views_per_day": 94120,
+      "outlier_x": 34.79,
+      "published": "2026-12-11",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "hook_summary": "Two characters stand atop a massive skyscraper in high-definition modded GTA, engaging in a dialogue overlooking the city.",
+      "hook_quote": "All right. We made it.",
+      "hook_type": "story",
+      "first_30s": "The video maintains engagement through comedic dialogue in a high-stakes location, building up to a surprising conversation about proposing before ending with an adrenaline-pumping base jump.",
+      "structure_beats": [
+        "Characters reach the top of a skyscraper overlooking the city",
+        "Humorous dialogue about safety and romance at extreme heights",
+        "Comedic response to a proposal question",
+        "Male character jumps off the tower and deploys a parachute"
+      ],
+      "retention_devices": [
+        "high-altitude visual tension",
+        "humorous dialogue",
+        "unexpected plot twist",
+        "action payoff (base jump)"
+      ],
+      "visual_style": "gameplay with modded 4K graphics and custom cinematic camera angles",
+      "language": "English",
+      "why_it_worked": "The clip blends photorealistic modded graphics with absurd comedic voice-over acting. The extreme height creates natural visual interest that pays off with a dramatic skydiving sequence.",
+      "angle_for_creator": "How GTA 4's Euphoria ragdoll physics engine handles high-altitude falls and parachute deployments compared to modern game engines.",
+      "video_id": "-Wjh3qHvYjI",
+      "url": "https://www.youtube.com/watch?v=-Wjh3qHvYjI",
+      "title": "GTA6 Did Jason Propose Lucia ?😍💍💘 #gta6 #grandtheftauto6 #gtavi #jason #lucia",
+      "channel_title": "GTA6 Crafts",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 1185828,
+      "views_per_day": 205450,
+      "outlier_x": 27.01,
+      "published": "2026-12-10",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "hook_summary": "A man frantically rushes around a bedroom trying to pull on his pants while a woman questions his panicked behavior.",
+      "hook_quote": "Kya hua? Kahan jaa rahe ho?",
+      "hook_type": "story",
+      "first_30s": "The clip maintains audience interest through fast-paced comedic chaos, sudden door entrances, escalating drama, and a high-stakes confrontation between three characters.",
+      "structure_beats": [
+        "Man frantically gets dressed while hiding from someone.",
+        "A second woman walks into the room unexpectedly.",
+        "Tense confrontation as the women question who the man is with.",
+        "Man hilariously attempts to explain his dual relationship."
+      ],
+      "retention_devices": [
+        "high-stakes narrative conflict",
+        "fast-paced dialogue editing",
+        "pattern interrupts via dramatic entrances",
+        "comedic open loop"
+      ],
+      "visual_style": "mixed (vertical reformat of cinematic drama/comedy clip with top caption banner)",
+      "language": "Hindi",
+      "why_it_worked": "The instant dramatic conflict and comedic chaos engage viewers immediately without requiring background context. Rapid pacing and funny actor expressions sustain high engagement throughout the short clip.",
+      "angle_for_creator": "Caught Red-Handed: Comparing how 3 major game engines handle physics collisions when character models accidentally clip into each other.",
+      "video_id": "3dXnbX5Dijs",
+      "url": "https://www.youtube.com/watch?v=3dXnbX5Dijs",
+      "title": "😂 आज तो फँस गए गुरु 🤣 | Funny Comedy Scene 😂🔥 #shorts",
+      "channel_title": "JANN IS LIVE ",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 36872,
+      "views_per_day": 20119,
+      "outlier_x": 25.23,
+      "published": "2026-12-14",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "hook_summary": "A character holding cash enters a yellow supercar in a luxurious courtyard and speeds away through gates.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Fast-paced driving action in an open-world simulation game accompanied by an energetic Hindi rap song, immediate car stunts, and dynamic camera angles keeping viewers engaged.",
+      "structure_beats": [
+        "Character enters supercar in mansion courtyard",
+        "Car exits gates and drives into city",
+        "High-speed stunts and jumps in open field",
+        "Drifting and racing through city streets"
+      ],
+      "retention_devices": [
+        "rapid cuts",
+        "car stunts and flips",
+        "syncing action to beat drop",
+        "vibrant visual colors"
+      ],
+      "visual_style": "gameplay with third-person character and car control",
+      "language": [
+        "Hindi"
+      ],
+      "why_it_worked": "The combination of rhythmic rap music synced with high-octane video game stunts creates a thrilling audio-visual experience that holds audience attention throughout.",
+      "angle_for_creator": "Explain how open-world physics engines calculate vehicle suspension compression during high-speed jumps and flips in mobile games.",
+      "video_id": "xfrvP94QTEg",
+      "url": "https://www.youtube.com/watch?v=xfrvP94QTEg",
+      "title": "Sheru Bhai Song DJ Remix | Tadban Tadban Gana | Lion Song 2026",
+      "channel_title": "JG Hard Bass",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 1012843,
+      "views_per_day": 146843,
+      "outlier_x": 18.5,
+      "published": "2026-12-09",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Displaying a lyric sheet of a devotional song in Hindi, setting a spiritual and reflective tone instantly.",
+      "hook_quote": "Guru bhajan kar prani",
+      "hook_type": "other",
+      "first_30s": "The video plays a continuous devotional song with scrolling lyrics on screen, keeping viewers engaged through devotional audio and rhythmic text reading.",
+      "structure_beats": [
+        "Introduction of Guru Bhajan lyrics",
+        "Verse emphasizing impermanence of the physical body",
+        "Imagery of burning body and smoke",
+        "Call to surrender to the true guru for liberation"
+      ],
+      "retention_devices": [
+        "Sing-along lyric display",
+        "Rhythmic audio pacing"
+      ],
+      "visual_style": "mixed, featuring static text image with devotional song audio",
+      "language": [
+        "Hindi"
+      ],
+      "why_it_worked": "The emotional resonance of the devotional song combined with clear on-screen lyrics allows viewers to easily follow and connect with the spiritual message.",
+      "angle_for_creator": "Deconstruct the real-time audio visualization algorithms used to render synchronized karaoke lyrics in game engines or music players.",
+      "video_id": "gs1vHB7fhp0",
+      "url": "https://www.youtube.com/watch?v=gs1vHB7fhp0",
+      "title": "चेतावनी भजन 💥 गुरु भजन कर प्राणी काया तेरी हो गई पुरानी #paperquilling #indianartist",
+      "channel_title": "Pappu Kumar",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 163911,
+      "views_per_day": 27141,
+      "outlier_x": 17.44,
+      "published": "2026-12-10",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Side-by-side comparison of a female character walking in a sunny park with $4020 DLSS 5 graphics vs $600 PS5 graphics.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The video instantly presents a high-contrast side-by-side graphical comparison between expensive PC hardware and a console, hooking viewers with close-up facial and texture details that highlight differences.",
+      "structure_beats": [
+        "Wide-shot walking comparison in a park",
+        "Close-up face comparison",
+        "Medium close-up profile shot",
+        "Hand and skin texture close-up"
+      ],
+      "retention_devices": [
+        "Side-by-side split screen",
+        "Extreme close-ups on fine details",
+        "High contrast price tags",
+        "Music beat synchronization"
+      ],
+      "visual_style": "gameplay comparison with split-screen game footage",
+      "language": "English",
+      "why_it_worked": "It leverages a relatable high-end PC versus console price debate combined with extreme micro-detail zoom-ins that viewers love to scrutinize for performance value.",
+      "angle_for_creator": "Compare DLSS ray reconstruction performance across three generations of GPUs at 4K to test if older hardware can genuinely mimic modern flagship fidelity.",
+      "video_id": "cIZ4L0lopno",
+      "url": "https://www.youtube.com/watch?v=cIZ4L0lopno",
+      "title": "GTA 6: DLSS 5 vs PS5 - Model Detail Comparison | PS5 vs PC | #ghostofyotei",
+      "channel_title": "Radha RTX Gaming GURU",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 302017,
+      "views_per_day": 25479,
+      "outlier_x": 14.47,
+      "published": "2026-12-04",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator talks directly to the camera about free AI video generation apps, teasing a powerful third option.",
+      "hook_quote": "Agar aap free mein AI video banana chahte ho",
+      "hook_type": "question",
+      "first_30s": "The creator starts with a direct question addressing user intent, creates curiosity by highlighting a special third app, and builds anticipation for the reveal.",
+      "structure_beats": [
+        "Hook about free AI video apps",
+        "Tease a high-capacity third app",
+        "Call to action for likes and subscriptions",
+        "List of three recommended AI tools"
+      ],
+      "retention_devices": [
+        "Curiosity gap about the third app",
+        "Fast pacing",
+        "Direct eye contact",
+        "Clear numbered list"
+      ],
+      "visual_style": "talking head with tech-themed background and channel logo overlay",
+      "language": "Hindi",
+      "why_it_worked": "It addresses a common high-demand topic (free AI video creation) and uses a cliffhanger structure (focusing on the third app) to retain viewers until the end.",
+      "angle_for_creator": "Top 3 secret AI tools that most creators miss, ranked by daily video output capacity and ease of use.",
+      "video_id": "csp9Tv9rx00",
+      "url": "https://www.youtube.com/watch?v=csp9Tv9rx00",
+      "title": "Free AI Video Banane Ke Liye 3 Best Apps 🤯 #shorts",
+      "channel_title": "Apni Kahaniyaan",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 47782,
+      "views_per_day": 14799,
+      "outlier_x": 13.64,
+      "published": "2026-12-13",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A woman in a police uniform warns WhatsApp users urgently about Meta AI collecting private chat data.",
+      "hook_quote": "जितने भी WhatsApp चलाने वाले हैं, सावधान हो जाएं",
+      "hook_type": "contrarian",
+      "first_30s": "She creates high stakes by warning viewers about a hidden privacy threat on WhatsApp, backed by on-screen phone visuals showing Meta AI data harvesting, which immediately builds curiosity and concern.",
+      "structure_beats": [
+        "Urgent warning to WhatsApp users regarding Meta AI",
+        "Explanation of privacy risks and data saving",
+        "Reassurance and simple reset solution",
+        "Call to action to share with family and friends"
+      ],
+      "retention_devices": [
+        "Authority figure in police uniform",
+        "On-screen screen-recording evidence",
+        "Clear actionable step-by-step fix",
+        "Fear of privacy loss"
+      ],
+      "visual_style": "mixed, talking head interspersed with phone screen recordings",
+      "language": "Hindi",
+      "why_it_worked": "Using an authority figure in uniform combined with a common app privacy fear creates instant urgency. Providing a concrete, simple fix prevents panic and drives shares.",
+      "angle_for_creator": "Expose hidden permission settings in popular UPI payment apps that might track your location, and show a quick way to disable them.",
+      "video_id": "URfW6HObvaQ",
+      "url": "https://www.youtube.com/watch?v=URfW6HObvaQ",
+      "title": "WhatsApp में दिख रहा Meta AI? तुरंत करें ये काम | WhatsApp Privacy & Meta AI Reset",
+      "channel_title": "SI Archna Tiwari",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 32759,
+      "views_per_day": 4214,
+      "outlier_x": 12.59,
+      "published": "2026-12-08",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "An AI agent cracks open Nvidia's closed Linux driver and rewrites it in Rust, revealing hidden limits on GeForce graphics cards.",
+      "hook_quote": "AI agents just cracked open Nvidia's closed Linux driver,",
+      "hook_type": "contrarian",
+      "first_30s": "The creator introduces an AI agent cracking open Nvidia's closed driver in Rust, revealing restrictions on standard GeForce cards. This sets up a compelling reverse-engineering mystery supported by high-impact visuals and graphics card comparisons.",
+      "structure_beats": [
+        "Introduction to AI agents cracking Nvidia drivers",
+        "Explanation of the two-part Nvidia driver architecture",
+        "Testing video encoding limits on an RTX 3070 Ti",
+        "Revealing rule-based hardware restrictions like P2P",
+        "How the AI decompiled and emulated the driver code",
+        "Conclusion and warning against using the custom driver"
+      ],
+      "retention_devices": [
+        "Pattern interrupts with 3D graphics",
+        "Side-by-side benchmark comparisons",
+        "On-screen tweets and code snippets",
+        "Fast pacing with clear graphical breakdowns"
+      ],
+      "visual_style": "mixed, featuring a talking head interspersed with clean 3D hardware animations and UI overlays",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It combines cutting-edge AI utility with hardware hacking and reverse engineering, tapping into tech enthusiast curiosity about artificially locked features. The narrative moves quickly from the problem to the test results and the underlying mechanics.",
+      "angle_for_creator": "Reverse-engineering game console GPU drivers using similar AI methods to unlock hidden hardware capabilities.",
+      "video_id": "_Zk6W7Wc8JA",
+      "url": "https://www.youtube.com/watch?v=_Zk6W7Wc8JA",
+      "title": "AI Just Cracked Open Nvidia's Linux Driver #nvidia #gpu #ai",
+      "channel_title": "Better Stack",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 597268,
+      "views_per_day": 137839,
+      "outlier_x": 11.63,
+      "published": "2026-12-12",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A character in a tropical shirt is spraying water, teasing a nostalgic gaming farewell before an explosion occurs.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Quick cuts and nostalgic timeline markers (2004, 2013) combined with dramatic music hook viewers into a cinematic gaming journey, blending live-action actor portrayals with character farewells.",
+      "structure_beats": [
+        "Introduction and nostalgic timeline markers",
+        "Live-action character interactions and dramatic tension",
+        "Giant wave approaching the pier with emotional goodbye",
+        "Helicopter rescue and transition into gaming nostalgia",
+        "Flashbacks of gameplay characters and final farewell"
+      ],
+      "retention_devices": [
+        "pattern interrupts",
+        "emotional escalation",
+        "cinematic visual effects",
+        "fast pacing"
+      ],
+      "visual_style": "mixed, featuring cinematic live-action roleplay scenes and brief video game footage inserts",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "The video successfully triggers strong gamer nostalgia by casting real-life actors resembling iconic Grand Theft Auto protagonists in cinematic scenarios. High production value and dramatic storytelling keep viewers emotionally invested until the final goodbye.",
+      "angle_for_creator": "Analyze the rendering and physics behind massive wave simulations in open-world games compared to real-world ocean dynamics.",
+      "video_id": "W2PNPB3AZGc",
+      "url": "https://www.youtube.com/watch?v=W2PNPB3AZGc",
+      "title": "\"13 Years Of Peak Era Comes To An End\" | Gta 6 Edit | Love Me Not (Slowed) | #gtavi #edit",
+      "channel_title": "Moment Editz",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 16751741,
+      "views_per_day": 4430991,
+      "outlier_x": 10.41,
+      "published": "2026-12-12",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A person hugging another person on stage with emojis and text overlays asking viewers to subscribe.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Quick succession of hugs with fans, emotional background music, and text overlay highlighting the celebrity's polite behavior keeps viewers hooked to see each interaction.",
+      "structure_beats": [
+        "Introduction with text asking viewers to subscribe",
+        "Celebrity hugging multiple fans on stage",
+        "Highlighting one special hug",
+        "Closing emotional moment"
+      ],
+      "retention_devices": [
+        "rapid sequence of hugs",
+        "emotional background music",
+        "text callouts highlighting special moments"
+      ],
+      "visual_style": "mixed, featuring celebrity footage with overlay graphics and a creator reaction video at the bottom",
+      "language": "Hindi song in background",
+      "why_it_worked": "It leverages celebrity appeal, emotional music, and fan-interaction moments that resonate strongly with a loyal fanbase.",
+      "angle_for_creator": "How AI tools curate viral fan clips and analyze celebrity trends automatically.",
+      "video_id": "nfileQn98Mg",
+      "url": "https://www.youtube.com/watch?v=nfileQn98Mg",
+      "title": "#kpop #bgmi #kdrama #love #cdrama #koreandrama #chinesedrama",
+      "channel_title": "HOT DRAMA 💞🥰",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 961448,
+      "views_per_day": 771669,
+      "outlier_x": 9.26,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator shows an iPhone screen displaying App Privacy Report, pointing out how apps access private data without permission.",
+      "hook_quote": "Apple finally released a tool that allows us to track what apps are doing on our phone.",
+      "hook_type": "bold claim",
+      "first_30s": "The creator immediately demonstrates a real iPhone feature exposing privacy leaks, hooking viewers by revealing hidden app activity like camera access without permission.",
+      "structure_beats": [
+        "Introduction of Apple's App Privacy Report tool",
+        "Showing suspicious Instagram activity accessing camera and network",
+        "Step-by-step tutorial on how to enable App Privacy Report in settings",
+        "Checking app network and data access history",
+        "Managing individual app permissions like photos and camera",
+        "Call to action and conclusion"
+      ],
+      "retention_devices": [
+        "screen recording demonstrations",
+        "pointing gestures",
+        "revealing hidden tracking data",
+        "step-by-step guidance"
+      ],
+      "visual_style": "mixed (talking head with iPhone screen recording)",
+      "language": "English",
+      "why_it_worked": "It addresses a universal privacy fear by showing undeniable proof on-screen. The clear, step-by-step tutorial gives viewers immediate actionable value to fix the issue on their own phones.",
+      "angle_for_creator": "Expose which popular Indian UPI or shopping apps track your location in the background and show how to cut off their permissions instantly.",
+      "video_id": "3H-O7FKan3k",
+      "url": "https://www.youtube.com/watch?v=3H-O7FKan3k",
+      "title": "Apple leaves this SPY DETECTOR Off by Default — Turn it on Right Away!",
+      "channel_title": "LaunchTimeMedia - Apple Tech",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 20529,
+      "views_per_day": 11200,
+      "outlier_x": 8.56,
+      "published": "2026-12-14",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Hands interacting with colourful chocolate wrappers, establishing playful curiosity right at the start.",
+      "hook_quote": "Are Bakri idhar aa",
+      "hook_type": "other",
+      "first_30s": "The fast unwrapping sequence and dialogue between voices create instant curiosity and keep viewers engaged through quick reveals and physical transformation of the candy.",
+      "structure_beats": [
+        "Two wrapped candies shown on surface",
+        "Pink wrapper picked up and peeled open",
+        "Chocolate revealed inside with detailed pattern",
+        "Chocolate broken into pieces",
+        "Second candy wrapper shown"
+      ],
+      "retention_devices": [
+        "Rapid pacing",
+        "Voiceover dialogue",
+        "Tactile ASMR-like unwrap",
+        "Surprise transformation"
+      ],
+      "visual_style": "mixed",
+      "language": "Hindi",
+      "why_it_worked": "It combined tactile ASMR unboxing with relatable storytelling dialogue, capturing attention through rapid visual transformations and curiosity about what is inside.",
+      "angle_for_creator": "Explain how everyday food packaging uses psychology to make unboxing addictive, breaking down tamper-proof seals and material science with live demonstrations.",
+      "video_id": "ZNL9gae6pC8",
+      "url": "https://www.youtube.com/watch?v=ZNL9gae6pC8",
+      "title": "Satisfying asmr candy unboxing 🍬😋 #viral #candy #candyopening #shorts",
+      "channel_title": "Candy crush ",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 275293,
+      "views_per_day": 100157,
+      "outlier_x": 8.48,
+      "published": "2026-12-13",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host introduces the topic of technological singularity while showing Elon Musk's tweet and charts about AI capability.",
+      "hook_quote": "Elon Musk ne bola hai ki hum singularity pe pahunch gaye hain.",
+      "hook_type": "bold claim",
+      "first_30s": "The creator immediately introduces Elon Musk's tweet, defines technological singularity simply, and displays complex math problem charts to hook viewers with high-level AI capabilities.",
+      "structure_beats": [
+        "Introduction to technological singularity via Elon Musk's tweet",
+        "Explanation of AI solving complex math problems",
+        "Discussion of Riemann Hypothesis and AI acceleration",
+        "Analysis of autonomous cyber incidents chart",
+        "Closing thoughts and viewer engagement question"
+      ],
+      "retention_devices": [
+        "on-screen proof",
+        "open loops",
+        "pattern interrupts",
+        "visual charts"
+      ],
+      "visual_style": "mixed, talking head combined with screenshots of tweets and graphs",
+      "language": "Hinglish",
+      "why_it_worked": "It combined a viral Elon Musk tweet with easy-to-understand data visualization, breaking down complex AI milestones into relatable concepts for the Indian tech audience.",
+      "angle_for_creator": "Explaining how everyday smartphone users will be affected if AI achieves human-level reasoning by 2026, using simple analogies.",
+      "video_id": "e2uHgGGqwkA",
+      "url": "https://www.youtube.com/watch?v=e2uHgGGqwkA",
+      "title": "ARE WE READY FOR THE AI SINGULARITY?",
+      "channel_title": "Bitinning",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 409738,
+      "views_per_day": 34817,
+      "outlier_x": 7.72,
+      "published": "2026-12-04",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The video opens with a screen recording of a delivery app showing order details and distance, immediately followed by the host talking to the camera.",
+      "hook_quote": "Yeh order aapne dekh liya.",
+      "hook_type": "visual demo",
+      "first_30s": "The creator starts with a quick visual proof of delivery app orders, then speaks directly to the camera on a street at night, explaining low payouts for long distances, creating instant relatability and curiosity.",
+      "structure_beats": [
+        "Show delivery app order on phone with distance and payout",
+        "Switch to host talking directly to camera on a street at night",
+        "Scroll through multiple delivery orders on screen pointing out low earnings",
+        "Analyze specific long-distance low-pay orders"
+      ],
+      "retention_devices": [
+        "screen recording proof",
+        "talking head commentary",
+        "scrolling through multiple examples",
+        "fast pacing"
+      ],
+      "visual_style": "mixed, combining screen recordings of a delivery app and mobile phone camera footage of the host outdoors",
+      "language": [
+        "Hinglish"
+      ],
+      "why_it_worked": "It combines undeniable visual proof with personal, street-level commentary that speaks directly to gig workers and curious urban viewers. The rapid scrolling of real app data maintains high engagement and credibility.",
+      "angle_for_creator": "Expose the hidden math behind food delivery apps by calculating actual hourly earnings after expenses using live screen recordings of an active delivery shift.",
+      "video_id": "nUgOJMeHS4g",
+      "url": "https://www.youtube.com/watch?v=nUgOJMeHS4g",
+      "title": "Rapido parcel delivery #rapido #mumbai",
+      "channel_title": "Abdul Khalik Vlogs",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 27328,
+      "views_per_day": 3759,
+      "outlier_x": 7.36,
+      "published": "2026-12-09",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A man in a suit sits inside a moving vehicle while digital visual effects flash around him, teasing a new announcement.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Rapid transitions between live-action reactions and fast-paced mobile gaming gameplay clips establish the core value proposition of a lighter game version, keeping viewers hooked through high energy and visual variety.",
+      "structure_beats": [
+        "Introduction by presenter in a vehicle",
+        "Transition into gameplay footage showing fast action",
+        "On-screen text highlights features like device compatibility and account sync",
+        "Final call to action for downloading the app"
+      ],
+      "retention_devices": [
+        "Pattern interrupts",
+        "On-screen proof",
+        "Fast pacing",
+        "Dynamic text overlays"
+      ],
+      "visual_style": "mixed, combining live-action presenter footage with mobile gameplay screen recordings",
+      "language": "Hinglish",
+      "why_it_worked": "It addresses a major audience pain point of game file sizes and device lag directly, presenting a streamlined alternative with clear social proof and seamless account transfer.",
+      "angle_for_creator": "Explain how major gaming companies compress multi-gigabyte titles into lightweight versions without losing core multiplayer mechanics, using technical architecture breakdowns.",
+      "video_id": "3nmC6Q2N1pc",
+      "url": "https://www.youtube.com/watch?v=3nmC6Q2N1pc",
+      "title": "BGMI Air Download Karne Ka Samay Aa Gaya Hain!",
+      "channel_title": "BGMI Air",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 6900105,
+      "views_per_day": 1330647,
+      "outlier_x": 7.04,
+      "published": "2026-12-11",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator announces how she turned zero into 60,000 rupees using specific platforms, promising step-by-step guidance for earning over 50,000 rupees without registration fees.",
+      "hook_quote": "In the earnings, I earned ₹60,000.",
+      "hook_type": "shocking stat",
+      "first_30s": "The creator establishes credibility by stating her concrete earnings and immediately outlines the video's core value: free platforms available to everyone from 12th-grade students to professionals.",
+      "structure_beats": [
+        "Introduction and earnings proof",
+        "Superprof platform walkthrough and pricing strategy",
+        "UrbanPro platform walkthrough and teacher requirements",
+        "TeacherOn platform review for assignment jobs",
+        "Comparison of Indian vs international tutoring platforms",
+        "PlanetSpark and Ziyyara overview for international students",
+        "Final earnings advice and call to action"
+      ],
+      "retention_devices": [
+        "on-screen proof",
+        "concrete pricing numbers",
+        "structured numbered points",
+        "actionable beginner advice"
+      ],
+      "visual_style": "mixed talking head and screen recording with app interface highlights",
+      "language": "Malayalam",
+      "why_it_worked": "The video provides realistic, step-by-step instructions with transparent pricing strategies for popular Indian tutoring platforms. Addressing common beginner pitfalls like overpricing keeps viewers engaged and builds trust.",
+      "angle_for_creator": "How to earn 30k monthly reviewing homework for international students using little-known micro-task websites without prior experience.",
+      "video_id": "Ol9eiD3j8IE",
+      "url": "https://www.youtube.com/watch?v=Ol9eiD3j8IE",
+      "title": "How to Earn ₹50,000 Per Month Online | Complete Guide",
+      "channel_title": "A cup of calmness",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 53358,
+      "views_per_day": 6758,
+      "outlier_x": 6.98,
+      "published": "2026-12-08",
+      "model": "gemini-flash-lite-latest"
+    },
+    {
+      "hook_summary": "The presenter points directly at his phone's camera, claiming the device isn't private until silent camera tracking permissions are disabled.",
+      "hook_quote": "Your phone is not truly private until you block",
+      "hook_type": "bold claim",
+      "first_30s": "Taps into paranoia by explaining how background apps and malware capture photos, audio, and upload data without user notification, immediately promising a protective setting fix.",
+      "structure_beats": [
+        "Hook: Silent camera trackers and malware exposure",
+        "Navigating to hidden Camera App permissions",
+        "Revealing hidden background permissions (network, running apps)",
+        "Revoking 'Change system settings' permission",
+        "Auditing 7-day camera usage history",
+        "Restricting individual app camera permissions to 'Ask every time' or 'Don't allow'",
+        "Final recap of optimal privacy configuration"
+      ],
+      "retention_devices": [
+        "Privacy threat trigger (fear/curiosity)",
+        "Live physical on-screen mobile demonstration",
+        "Uncovering hidden multi-layered settings menus as proof",
+        "Clear actionable rules of thumb for viewer setup"
+      ],
+      "visual_style": "mixed (top-down view of physical phone on desk with circular talking-head webcam overlay)",
+      "language": "English",
+      "why_it_worked": "It addresses a universal privacy fear with direct, non-clickbait proof inside standard Android settings. Showing obscure permission lists—like the camera having full network access—validates viewer paranoia and rewards them with clear, actionable solutions.",
+      "angle_for_creator": "Hinglish breakdown inspecting hidden Android microphone and clipboard permissions to prove whether popular social apps are actually spying on conversations.",
+      "video_id": "Nke8s0KWLao",
+      "url": "https://www.youtube.com/watch?v=Nke8s0KWLao",
+      "title": "Your Samsung Phone IS NOT Private Until You BLOCK Silent Camera TRACKERS",
+      "channel_title": "Bjorn's Android",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 17799,
+      "views_per_day": 1504,
+      "outlier_x": 6.65,
+      "published": "2026-12-04",
+      "model": "gemini-3.7-flash"
+    }
+  ],
+  "errors": [
+    "5iMrEOcYR-8: gemini-3.6-flash: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-3.5-flash: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-flash-latest: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
+  ],
+  "overloads": {
+    "gemini-3.8-flash": 1,
+    "gemini-3.5-flash-lite": 1,
+    "gemini-flash-lite-latest": 1
+  }
+}
