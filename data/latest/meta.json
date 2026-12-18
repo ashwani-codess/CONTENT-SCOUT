@@ -1,27 +1,25 @@
 {
-  "youtube_quota_units_estimate": 4736,
-  "videos": 859,
-  "channels": 787,
+  "youtube_quota_units_estimate": 4938,
+  "videos": 888,
+  "channels": 829,
   "lookback_days": 14,
-  "errors": [
-    "search 'vulkan vs directx': HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:14592036627'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_n",
-    "search 'ai in games': HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:14592036627'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_n"
-  ],
+  "errors": [],
   "dropped_videos": {
-    "other_language": 112,
-    "off_topic": 16
+    "other_language": 126,
+    "off_topic": 18
   },
   "dropped_video_ids": {
     "other_language": [
       "bj4xPiPZsTU",
+      "OouRau_BQGo",
       "b8v9CgfJelM",
-      "BvfDcBsVwoo",
       "C4kRZVJgZos",
       "bxFYUSrDmZg",
       "jZIsOYXuHd4",
       "6OdPeeoXSS4",
       "Dff8Rh4laMc",
       "ij3_JQKgSWE",
+      "NQibjQ2iNVU",
       "-hZliBe0niA",
       "TufaPtLP70k",
       "gooBRZACaKE",
@@ -29,73 +27,71 @@
       "pF6ZZhWNaDs",
       "e5NDnRLTPjU",
       "qu8okJRSzjY",
-      "SymwDXg9IdQ",
       "xZxKB1B5MUg",
+      "49_4qbFuidA",
       "CuBEHOtTIRM",
       "3Uu_dw2DPDE",
+      "qT8c2j_1tuY",
+      "6NtjjNbyY4U",
       "p0AKNDM4dxY",
-      "EFXTLPbebRs",
+      "1yvEv9RzD1g",
       "qNB69ihBdrg",
       "Y4nY3gSSvHg",
-      "oUUsCBO0UsQ",
+      "R3gDwf9LWHM",
+      "Sx8cYviZH9M",
       "jrNH4YRjwS8",
       "2LKTZ6Z1RY4",
-      "M4KzpHGxuO8",
+      "2k6avP5zUyg",
+      "4fm9_WBfBq0",
       "AVxx5MTpick",
       "nDyo3p3Wjxs",
       "_8zrAmowCL4",
-      "9IpuscGTeyI",
       "ZZMwQiZ52nE",
       "QQQy7o_joSs",
-      "FX4qNyLmxQ0",
+      "DDTJPQ2DSr8",
+      "QEn9Pts9qNQ",
       "A8p59X_m0Ic",
       "GtnRLYFjBKY",
       "bf2g7WEBm2A",
+      "vzAz4FKUAgY",
       "LRiF9-Ltju4",
       "PHO2BKf2WNI",
       "mtUtI7jU2fI",
       "9Kq1BP4S1oA",
       "lSlGnwS40pA",
-      "ALUe6qCXU50",
-      "n2Szeb2Pra8",
-      "Z7D2YGD4DTY",
-      "2U-oiDutGP8",
-      "-ahxiwZAO0g",
-      "04qp9JQ4-1A",
-      "Pumg2v5kSV4"
+      "ALUe6qCXU50"
     ],
     "off_topic": [
       "1oKzWngO0rg",
-      "ikgeHPlmxNY",
       "s769UKsfvdE",
+      "CvCQd-D1w3M",
       "og-4zYF4rrs",
       "u6PfouD3vg0",
       "W0J_2YsZeRY",
+      "V5g1JN95aeQ",
+      "zoQR5RTixFM",
       "HvTNDxcI1r4",
       "NM0UG49gyo4",
+      "TM6QyZ6V3qY",
       "xfUGgXvr3E0",
-      "zoQR5RTixFM",
       "ru2Sb0MRV9U",
-      "oboeMH2xMnE",
+      "Z4pa8XksIbM",
       "D1qHk3uhhrQ",
       "bCKW9JQLNi8",
       "BdU2ch2y3bA",
       "b4fKW2Y4VDE"
     ]
   },
-  "run_at_utc": "2026-12-17T23:07:01Z",
-  "run_date_ist": "2026-12-18",
-  "gemini_model": "gemini-3.1-flash-lite-preview",
-  "gemini_analysed": 22,
+  "run_at_utc": "2026-12-18T20:30:36Z",
+  "run_date_ist": "2026-12-19",
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_analysed": 23,
   "gemini_models_tried": [
     "gemini-3.8-flash",
     "gemini-3.6-flash",
     "gemini-3.5-flash",
     "gemini-flash-latest",
-    "gemini-3.5-flash-lite",
-    "gemini-flash-lite-latest",
-    "gemini-3.7-flash",
-    "gemini-3.1-flash-lite-preview"
+    "gemini-3.5-flash-lite"
   ],
   "gemini_overloads": {
     "gemini-3.8-flash": 1,
@@ -104,8 +100,7 @@
     "gemini-flash-latest": 1
   },
   "gemini_errors": [
-    "jYiBZd8dM-0: gemini-3.8-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.8-flash: The read operation timed out | gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.6-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-3.5-flash: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
-    "5iMrEOcYR-8: gemini-3.5-flash-lite: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-flash-lite-latest: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n | gemini-3.7-flash: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
+    "fOtB5IKU-48: gemini-3.6-flash: The read operation timed out | gemini-3.5-flash: The read operation timed out | gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: The read operation timed out"
   ],
   "method": {
     "views_per_day": "views / days since upload (min 0.5 day)",
@@ -115,6 +110,6 @@
     "library": "data/library keeps every analysed video (a video is analysed once, ever) and each night's topic scores",
     "filters": "videos whose audio language is not Hindi/English, whose title is mostly in another script, or whose title has an excluded term are dropped before any metric"
   },
-  "gemini_library_videos": 391,
-  "topic_history_days": 17
+  "gemini_library_videos": 414,
+  "topic_history_days": 18
 }

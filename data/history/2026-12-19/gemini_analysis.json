@@ -1,0 +1,816 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "models_tried": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-flash-latest",
+    "gemini-3.5-flash-lite"
+  ],
+  "analyses": [
+    {
+      "hook_summary": "A streamer reacts in stunned disbelief as a tech keynote seemingly unveils a dystopian biometric device surgically implanted into a human hand.",
+      "hook_quote": "A real time molecular map of the human body.",
+      "hook_type": "visual demo",
+      "first_30s": "Tension builds as a presenter introduces a seemingly real cybernetic implant on stage, while the creator's horrified expressions keep viewers hooked waiting to discover whether humanity has actually crossed into a dystopian future.",
+      "structure_beats": [
+        "Dystopian keynote presentation pitch for a surgical implant",
+        "Presenter displays the implant embedded directly in her hand",
+        "Creator reacts with visceral shock and disbelief",
+        "Abrupt transition reveal into sci-fi video game cinematic",
+        "Title card drop and creator laughing in relief at the fakeout"
+      ],
+      "retention_devices": [
+        "narrative misdirection",
+        "expressive reaction cam",
+        "open curiosity loop",
+        "abrupt reveal pattern interrupt"
+      ],
+      "visual_style": "mixed, split-screen live reaction above stage presentation footage transitioning into game trailer",
+      "language": "English",
+      "why_it_worked": "The clip leverages intense viewer anxiety about dystopian technology by framing the game announcement as a genuine real-world tech keynote. The creator's authentic panic amplifies the tension until the hilarious relief of the video game reveal pays off.",
+      "angle_for_creator": "Deconstruct how modern real-time rendering tricks human perception, comparing fake-out game reveal trailers against actual GPU lighting and subsurface scattering techniques.",
+      "video_id": "K1CvjFRGSlM",
+      "url": "https://www.youtube.com/watch?v=K1CvjFRGSlM",
+      "title": "I thought humanity was cooked (The Game Awards 2026)😂💔#gaming #thegameawards #skybfly #bioshock",
+      "channel_title": "SkybFly",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 16566099,
+      "views_per_day": 2361402,
+      "outlier_x": 605.11,
+      "published": "2026-12-11",
+      "model": "gemini-3.8-flash"
+    },
+    {
+      "hook_summary": "The creator asks why she claims to only need time, promising to reveal three side hustles that pay high hourly rates for minimal effort.",
+      "hook_quote": "So main hamesha aisa kyu bolti hu ki mujhe sirf time chahiye",
+      "hook_type": "question",
+      "first_30s": "She builds curiosity by claiming three platforms pay $4–$5 per hour for simple time investment, calculating the impressive conversion to Indian Rupees to hook aspiring online earners.",
+      "structure_beats": [
+        "Introduction & high-earning premise",
+        "Platform 1: RWS trainAI breakdown & sign-up demo",
+        "Platform 2: Welo Data features & application guide",
+        "Platform 3: Dataforce voice/data collection tutorial",
+        "Safety warnings and privacy advice"
+      ],
+      "retention_devices": [
+        "On-screen graphic titles",
+        "Hourly pay rate conversion into local currency",
+        "Screen recording walkthroughs",
+        "Actionable step-by-step guidance",
+        "Personal income claim proofs"
+      ],
+      "visual_style": "Mixed (talking head interspersed with mobile screen recordings)",
+      "language": "Hinglish",
+      "why_it_worked": "The video targets students and freelancers looking for legitimate online work by presenting high hourly pay rates in local currency. Providing clear screen recordings of the registration process makes the methods feel easy, reliable, and immediately actionable.",
+      "angle_for_creator": "I Tested 3 AI Data Annotation Websites for 7 Days: Here Is the Code and Real Payout Proof.",
+      "video_id": "CgZZUjlvlYc",
+      "url": "https://www.youtube.com/watch?v=CgZZUjlvlYc",
+      "title": "3 Genuine Work From Home for everyone Using Your Phone | Online Earning in $ ",
+      "channel_title": "ITEP DUDE!!💗",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 234231,
+      "views_per_day": 27692,
+      "outlier_x": 79.38,
+      "published": "2026-12-10",
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "hook_summary": "The creator warns viewers about a blue WhatsApp AI icon threatening their data privacy and promises a quick fix.",
+      "hook_quote": "अगर आप भी व्हाट्सएप का यूज़ करते हैं",
+      "hook_type": "question",
+      "first_30s": "The creator introduces an urgent security concern regarding a prominent app feature, establishes immediate personal relevance, and promises a step-by-step resolution while encouraging audience engagement and sharing.",
+      "structure_beats": [
+        "Identifies the Meta AI icon on WhatsApp as a privacy risk",
+        "Explains why users need to be cautious about personal data",
+        "Transitions to screen recording tutorial to reset the AI",
+        "Demonstrates typing the reset command inside the chat",
+        "Confirms successful data reset and offers follow request"
+      ],
+      "retention_devices": [
+        "urgent problem framing",
+        "on-screen graphic pointer",
+        "step-by-step tutorial screen recording",
+        "call to action for video saving"
+      ],
+      "visual_style": "mixed talking head and screen recording with on-screen WhatsApp interface demonstrations",
+      "language": "Hinglish",
+      "why_it_worked": "It taps into widespread user anxiety about AI data privacy on the most popular messaging app in India. The clear, actionable screen recording demo provides instant value and reassurance.",
+      "angle_for_creator": "Show how to completely disable hidden data-sharing permissions in Instagram and Facebook that most Indian users leave turned on by default.",
+      "video_id": "NnjBfiqxZz8",
+      "url": "https://www.youtube.com/watch?v=NnjBfiqxZz8",
+      "title": "अगर आपके whatsapp में meta ai का option दिखाई देता है तो सावधान हो जाओ नहीं तो whatsapp हैक हो जाएगा",
+      "channel_title": "Sadhana Sahu",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 78637,
+      "views_per_day": 23995,
+      "outlier_x": 63.11,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Creator reveals how a girl cracked civil services using ChatGPT without coaching, prompting curiosity about AI exam hacks.",
+      "hook_quote": "Bhai, is ladki ne chatgpt ki help se",
+      "hook_type": "shocking stat",
+      "first_30s": "The video starts with a news snippet about an AI success story, transitions to a personal address by the host, and introduces an actionable method.",
+      "structure_beats": [
+        "Introduce viral news about ChatGPT civil services success",
+        "Explain problem of exam question leaks and preparation",
+        "Demonstrate uploading past papers to ChatGPT",
+        "Show AI analyzing question setter psychology and topics",
+        "Conclude with call to action for the secret prompt"
+      ],
+      "retention_devices": [
+        "Open loop about the prompt",
+        "Screen recording proof of ChatGPT workflow",
+        "On-screen UI animations",
+        "Fast pacing"
+      ],
+      "visual_style": "mixed, featuring a talking head in hoodie with screen recordings of ChatGPT UI",
+      "language": "Hinglish",
+      "why_it_worked": "It leverages a trending news hook about AI success, instantly provides high practical value through a clear step-by-step tutorial, and uses curiosity loops with a call to action.",
+      "angle_for_creator": "How students can use Claude or Gemini to build personalized study schedules from past papers instantly.",
+      "video_id": "aNNEVkHqzfI",
+      "url": "https://www.youtube.com/watch?v=aNNEVkHqzfI",
+      "title": "ChatGPT Can Predict Your Exam Questions? (7 Years of PYQs Test)",
+      "channel_title": "Chandan Yadav",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 1417825,
+      "views_per_day": 1088661,
+      "outlier_x": 62.87,
+      "published": "2026-12-17",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The video opens with a quick montage comparing the hair physics of characters across different GTA titles, instantly raising curiosity.",
+      "hook_quote": "How hair physics have evolved for each GTA character?",
+      "hook_type": "question",
+      "first_30s": "The first 30 seconds immediately hook viewers by showcasing a side-by-side comparison of GTA III and Vice City characters' rigid hair, establishing a funny and relatable premise about early video game limitations.",
+      "structure_beats": [
+        "Introduction to hair physics evolution in GTA III",
+        "Analysis of Vice City character hair rigidity",
+        "San Andreas barber shop and hair movement test",
+        "GTA IV hair and character restlessness",
+        "GTA V wind and skydive hair mechanics",
+        "GTA VI realistic strand-by-strand hair physics"
+      ],
+      "retention_devices": [
+        "Side-by-side graphical comparisons",
+        "Humorous voiceover commentary",
+        "Rapid progression through chronological game releases",
+        "Visual proof of game physics in action"
+      ],
+      "visual_style": "mixed, gameplay footage paired with character close-ups and custom on-screen text overlays",
+      "language": "English",
+      "why_it_worked": "It takes a seemingly trivial detail—hair physics—and turns it into a fascinating chronological study of game engine evolution. The humorous narration combined with direct visual proof keeps the viewer engaged from game to game.",
+      "angle_for_creator": "Compare how water physics evolved across every Grand Theft Auto release, breaking down the technical rendering differences and graphical milestones.",
+      "video_id": "ORtO8tsVtac",
+      "url": "https://www.youtube.com/watch?v=ORtO8tsVtac",
+      "title": "How Hair Physics Evolved for Every GTA Character 💇‍♂️ #gta #gtasanandreas #gta6 #shorts",
+      "channel_title": "JOKI GTA",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 1493885,
+      "views_per_day": 788659,
+      "outlier_x": 61.02,
+      "published": "2026-12-16",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A man stands up enthusiastically in an audience to applaud a woman walking to a stage, setting off a standing ovation.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The fast-paced edit quickly establishes the emotional highlight of the event with enthusiastic crowd reactions, a walk to the stage, and celebratory gestures, building anticipation and emotional resonance.",
+      "structure_beats": [
+        "Man stands and initiates standing ovation",
+        "Woman walks up to the stage to receive an award",
+        "Recipient sends kisses and winks to a colleague in the audience",
+        "Colleague beams proudly while applauding",
+        "Recipient laughs happily on stage"
+      ],
+      "retention_devices": [
+        "Fast cuts",
+        "On-screen text captions",
+        "Emotional peak moment",
+        "Character close-ups"
+      ],
+      "visual_style": "mixed",
+      "language": "English",
+      "why_it_worked": "It captures a genuinely wholesome, high-energy emotional moment from a major industry event, tapping into shared human empathy and celebration. The swift pacing and clear captions keep viewers engaged from start to finish.",
+      "angle_for_creator": "Analyze how real-time crowd rendering and facial animation capture systems accurately replicated these genuine emotional reactions during live awards ceremonies.",
+      "video_id": "bpnYENCJT1w",
+      "url": "https://www.youtube.com/watch?v=bpnYENCJT1w",
+      "title": "This is why they are Jason and Lucia #gta6",
+      "channel_title": "gakidx",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 10020031,
+      "views_per_day": 1409630,
+      "outlier_x": 44.75,
+      "published": "2026-12-11",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A celebrity reads a game award winner from an envelope with comedic excitement.",
+      "hook_quote": "And the game award goes to...",
+      "hook_type": "other",
+      "first_30s": "Quick cuts between the presenter reading, dramatic pauses, holding up the award, and the audience cheering keep energy high and payoff immediate.",
+      "structure_beats": [
+        "Presenter announces award category",
+        "Dramatic pause and comedy reactions",
+        "Winner announcement with vocal enthusiasm",
+        "Audience cheering and clapping"
+      ],
+      "retention_devices": [
+        "dramatic pause",
+        "facial expressions",
+        "rapid editing to audience reaction"
+      ],
+      "visual_style": "mixed",
+      "language": "English",
+      "why_it_worked": "High production value and genuine personality engagement create strong anticipation. The quick transition to audience reactions validates the excitement.",
+      "angle_for_creator": "Analyze the real-time ray tracing performance and lighting complexity in Grand Theft Auto VI trailers compared to previous titles.",
+      "video_id": "03-dTkhenTE",
+      "url": "https://www.youtube.com/watch?v=03-dTkhenTE",
+      "title": "GTA 6 Wins Best Score & Music Awards! 🏆 #gta #gameawards",
+      "channel_title": "Vice Verse",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 7814645,
+      "views_per_day": 1006987,
+      "outlier_x": 36.4,
+      "published": "2026-12-11",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A creature flying over a detailed forest landscape with a man's face in the corner, immediately revealing a custom world engine.",
+      "hook_quote": "Would you looking at on the screen here",
+      "hook_type": "question",
+      "first_30s": "The creator cuts rapidly between cinematic views of a custom game engine, space simulation, and a talking head, establishing high production value and showing the final result within the first three seconds.",
+      "structure_beats": [
+        "Introduction to the 3-day custom world engine",
+        "Explaining the 24/7 software factory and automated workflow",
+        "Detailed breakdown of creature design and Tripo 3D integration",
+        "Planet building methodology and reference screenshots",
+        "Daily graphics scout pipeline and reverse-engineering tips"
+      ],
+      "retention_devices": [
+        "rapid visual cuts between game engines",
+        "split-screen references versus in-engine results",
+        "on-screen metrics and build progress logs",
+        "progressive complexity from creatures to whole planets"
+      ],
+      "visual_style": "mixed, featuring screen recordings of procedural generation code and game engines combined with a talking head inset",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "The video combines an unbelievable premise—building a game engine in three days—with concrete visual evidence and behind-the-scenes code workflows. It bridges high-level game dev theory with practical AI-assisted engineering.",
+      "angle_for_creator": "Building a custom ray tracer in 48 hours using AI agents: side-by-side performance benchmarks against industry standards.",
+      "video_id": "K3CDnKSd594",
+      "url": "https://www.youtube.com/watch?v=K3CDnKSd594",
+      "title": "I Gave AI Agents 3 Days to Build a Game Engine",
+      "channel_title": "Tal",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 10595,
+      "views_per_day": 3556,
+      "outlier_x": 34.07,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A car hits a person in the street, seemingly attempting an insurance scam, setting up a compilation of funny GTA gameplay moments.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The fast-paced sequence of humorous, high-action GTA moments keeps viewers engaged by immediately showcasing absurd stunts and physics glitches, maintaining high curiosity about what ranks higher.",
+      "structure_beats": [
+        "Insurance scam clip ranked number one",
+        "Scooter and pedestrian near-misses",
+        "Motorcycle crash into a shopping cart",
+        "Toll evasion and foot chase",
+        "Aura farming car stunt",
+        "Motorcycle accident aftermath"
+      ],
+      "retention_devices": [
+        "numbered ranking list",
+        "rapid cuts",
+        "comedic sound effects",
+        "text overlays"
+      ],
+      "visual_style": "gameplay with text overlays",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "The video combines relatable gaming mishaps with a ranked list format that creates anticipation. Humorous physics interactions and fast editing maintain high viewer engagement.",
+      "angle_for_creator": "Analyze the physics engine behind GTA's ragdoll collisions and vehicle handling, explaining how developers code these humorous edge cases compared to realistic simulations.",
+      "video_id": "BYlHr4kJvGM",
+      "url": "https://www.youtube.com/watch?v=BYlHr4kJvGM",
+      "title": "Ranking The Most Bizarre GTA 6 Moments ☠️ #gta6 #gaming #shorts",
+      "channel_title": "Rankity",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 2197327,
+      "views_per_day": 717544,
+      "outlier_x": 30.71,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator demonstrates a 2D animated video of mythological characters, claiming it was made entirely on a phone in just 4 steps.",
+      "hook_quote": "Yeh 2D animation maine sirf phone se banaya hai!",
+      "hook_type": "bold claim",
+      "first_30s": "The creator establishes credibility by showcasing the animated result immediately, then lays out a simple 4-step framework using accessible tools, appealing directly to mobile creators and AI enthusiasts.",
+      "structure_beats": [
+        "Hook showing the final animation",
+        "Overview of the four AI steps",
+        "Step 1: Script generation in ChatGPT",
+        "Step 2: Voiceover creation in ElevenLabs",
+        "Step 3: Scene breakdown structure",
+        "Step 4: Assembling in Claude and final result"
+      ],
+      "retention_devices": [
+        "rapid step-by-step numbered breakdown",
+        "screen recordings of phone interface",
+        "fast-paced jump cuts",
+        "open loop promising the master prompt at the end"
+      ],
+      "visual_style": "mixed",
+      "language": "Hinglish",
+      "why_it_worked": "It targets a high-demand niche of AI video creation with actionable, zero-cost smartphone methods. The fast pacing and clear visual proofs of each app interaction make complex workflows look achievable.",
+      "angle_for_creator": "Show how to use free mobile AI tools to generate professional YouTube thumbnails in under two minutes without any design skills.",
+      "video_id": "JdiQQUXNANc",
+      "url": "https://www.youtube.com/watch?v=JdiQQUXNANc",
+      "title": "2D Animation Video Kaise Banaye | ChatGPT + Claude #2DAnimation #AIVideo #CartoonVideo #ChatGPT",
+      "channel_title": "itsVeerOfficial",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 79983,
+      "views_per_day": 9144,
+      "outlier_x": 22.05,
+      "published": "2026-12-10",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Side-by-side comparison of a muscular and an overweight character model on a beach, introducing bulk and cut mechanics.",
+      "hook_quote": "Rockstar actually gave Jason a bulk and a cut.",
+      "hook_type": "bold claim",
+      "first_30s": "Establishes in-game body tracking stats through menu overlays and side-by-side visual comparisons, proving deep character transformation mechanics before explaining how the systems work.",
+      "structure_beats": [
+        "Introduce bulk and cut body stats",
+        "Explain separation of muscle and body fat",
+        "Show health and stamina stat impacts from exercise",
+        "Highlight free home gym and recovery mechanics",
+        "Demonstrate cardio training and ask viewer's build preference"
+      ],
+      "retention_devices": [
+        "Side-by-side visual contrasts",
+        "On-screen menu overlays",
+        "Fast pacing",
+        "Direct question engagement at the end"
+      ],
+      "visual_style": "mixed, featuring game engine footage and in-game menu screen recordings",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It leverages massive anticipation for an unreleased game by breaking down technical simulation systems in a highly visual, easy-to-digest format. The side-by-side comparisons provide instant visual proof of complex in-game mechanics.",
+      "angle_for_creator": "Analyze how modern game engines dynamically simulate muscle deformation and fat distribution in real-time physics.",
+      "video_id": "FUkQTa2RrSA",
+      "url": "https://www.youtube.com/watch?v=FUkQTa2RrSA",
+      "title": "GTA 6's Muscle and Weight System Is Actually Insane",
+      "channel_title": "TechUnhidden",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 125120,
+      "views_per_day": 9189,
+      "outlier_x": 19.81,
+      "published": "2026-12-05",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The streamer is shown setting up an AI motion capture test by performing a physical roll on camera, setting high expectations.",
+      "hook_quote": "I'm going to send you a video of what the roll should look like",
+      "hook_type": "visual demo",
+      "first_30s": "The video immediately jumps between the creator acting out a game move and the AI processing code, creating instant curiosity about how well the artificial intelligence will translate physical action into game animation.",
+      "structure_beats": [
+        "Creator gives instructions and acts out a roll.",
+        "AI processes the video and inserts the animation.",
+        "Creator reacts excitedly to the final in-game result.",
+        "Creator performs a full set of physical movements.",
+        "AI applies all movements into gameplay with humorous success."
+      ],
+      "retention_devices": [
+        "side-by-side split screen",
+        "comedic physical demonstration",
+        "rapid progression from input to output",
+        "extreme emotional reaction"
+      ],
+      "visual_style": "mixed, featuring webcam talking head, screen recording of code and gameplay, and IRL camera footage",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "The clip pairs hilarious, low-fi physical acting with advanced AI capabilities, resulting in an absurdly accurate game character animation. The stark contrast between the creator rolling around on a rug and the smooth medieval knight combat maintains high engagement.",
+      "angle_for_creator": "Train a custom neural network on raw GPU performance metrics versus software rendering bottlenecks using physical household objects to demonstrate real-time pipeline execution.",
+      "video_id": "wGuTwE8A7Co",
+      "url": "https://www.youtube.com/watch?v=wGuTwE8A7Co",
+      "title": "xQc GETS OpenAI To RECREATE His MOVES 🤯 #xqc #openai #astra",
+      "channel_title": "starzy",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 1110570,
+      "views_per_day": 241278,
+      "outlier_x": 19.24,
+      "published": "2026-12-14",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator announces a college BGMI duo tournament, introducing the premise that nobody in his college knows he is a gaming YouTuber.",
+      "hook_quote": "Aaj mere college mein ek BGMI ka duo championship tournament tha.",
+      "hook_type": "story",
+      "first_30s": "Quick cuts showing the college campus, friends laughing, a gameplay match displayed on a large classroom screen, and the creator showing his YouTube channel branding, immediately setting up the secret identity and tournament storyline.",
+      "structure_beats": [
+        "College BGMI tournament announcement and secret identity setup",
+        "Match start and early duo fights",
+        "Looting air drop and engaging campers",
+        "Aggressive pushes and close-range combat",
+        "Final showdown and tournament results",
+        "Trophy and certificate presentation ceremony"
+      ],
+      "retention_devices": [
+        "Open loops",
+        "Fast-paced gameplay editing",
+        "On-screen proof of YouTube channel and tournament certificates",
+        "Humorous student reactions",
+        "Sound effects and visual alerts"
+      ],
+      "visual_style": "mixed, combining talking head college vlogs with gameplay screen recordings",
+      "language": "Hinglish",
+      "why_it_worked": "It combined a relatable college vlogging style with high-stakes mobile gaming action and a satisfying personal payoff. Revealing his secret gaming identity to college peers created strong emotional engagement and curiosity.",
+      "angle_for_creator": "Show how popular AI tools can secretly pass college exams or assignments, testing them live to see if professors notice the difference.",
+      "video_id": "4gQt1yOxEdw",
+      "url": "https://www.youtube.com/watch?v=4gQt1yOxEdw",
+      "title": "BGMI Tournament in My College👑",
+      "channel_title": "Kicks",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 1097603,
+      "views_per_day": 341590,
+      "outlier_x": 18.41,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The video starts with a stark contrast between the launch price of the RTX 5090 and its current aftermarket retail price.",
+      "hook_quote": "$1,999 at launch.",
+      "hook_type": "shocking stat",
+      "first_30s": "Rapid price inflation stats and stock market graphics establish extreme scarcity, hooking tech enthusiasts instantly with looming questions about the unannounced RTX 6090 release date.",
+      "structure_beats": [
+        "RTX 5090 price inflation reveal",
+        "Nvidia revenue shift from gaming to data centers",
+        "Memory price impact on upcoming hardware",
+        "Release timeline leaks and production delays",
+        "Final outlook and purchase recommendation"
+      ],
+      "retention_devices": [
+        "Open loops",
+        "Pattern interrupts",
+        "On-screen proof",
+        "Rapid-fire text overlays"
+      ],
+      "visual_style": "mixed, featuring financial stock market overlay aesthetics and hardware spec sheets",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It connects corporate financial shifts directly to consumer pain points using clean stock market visualizations. The pacing remains relentless, addressing a high-interest topic with insider leaks.",
+      "angle_for_creator": "Break down how server-grade memory demand physically starves gaming GPUs of VRAM, using pipeline diagrams to show why next-gen cards are delayed.",
+      "video_id": "2Ib4_zuhYzM",
+      "url": "https://www.youtube.com/watch?v=2Ib4_zuhYzM",
+      "title": "Nvidia RTX 6090: When Is It Coming Out?",
+      "channel_title": "TECH MAYHEM",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 248419,
+      "views_per_day": 43242,
+      "outlier_x": 16.32,
+      "published": "2026-12-13",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "An old man sitting on a snowy street in distress before a young hooded person approaches him.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Rapid montage of an old man receiving kindness from a hooded youth, establishing a heartwarming narrative arc with quick cuts, rhythmic music, and emotional close-ups that immediately draw the viewer in.",
+      "structure_beats": [
+        "Old man sitting on the street in winter",
+        "Hooded youth approaches and leaves a gift",
+        "Old man transforms his fortunes and goes shopping",
+        "Reunion and heartwarming embrace in the snow"
+      ],
+      "retention_devices": [
+        "rapid cuts",
+        "emotional narrative arc",
+        "background music rhythm",
+        "visual transformation"
+      ],
+      "visual_style": "animation, highly edited cinematic storytelling style",
+      "language": "Hindi song in background",
+      "why_it_worked": "The video taps into universal emotions of empathy and kindness with high-contrast AI-generated visuals and an upbeat musical rhythm, making it highly shareable and emotionally engaging.",
+      "angle_for_creator": "Explain how AI video generation tools are used to create emotional storytelling videos like this, breaking down the exact workflow step-by-step for creators.",
+      "video_id": "DKZOYlnXki4",
+      "url": "https://www.youtube.com/watch?v=DKZOYlnXki4",
+      "title": "#socialmedi #love #business #instagramalgorithm atips",
+      "channel_title": "MAYANK SAHU 8900",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 29171,
+      "views_per_day": 22112,
+      "outlier_x": 16.23,
+      "published": "2026-12-17",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A giant eye looms over a snow-covered battlefield next to a burning vehicle, establishing a cinematic sci-fi atmosphere.",
+      "hook_quote": "GPT-6.3 Astra is becoming one of my favorite AI models.",
+      "hook_type": "bold claim",
+      "first_30s": "The creator establishes credibility by showing cinematic AI-generated visuals, introduces Blender and Three.js as traditional workflows, and teases a faster, cheaper C++ workflow comparison.",
+      "structure_beats": [
+        "Introduction to AI video generation workflows",
+        "Comparing Blender, Three.js, and C++ performance metrics",
+        "Step-by-step walkthrough of C++ motion guide creation",
+        "Preparing reference images and text prompts for AI generation",
+        "Reviewing iteration, drafting, and upscaling options"
+      ],
+      "retention_devices": [
+        "Side-by-side performance comparison charts",
+        "Visual progression from wireframe guides to final films",
+        "Iterative revision examples with cost and time metrics"
+      ],
+      "visual_style": "mixed with talking head and screen recording",
+      "language": "English",
+      "why_it_worked": "The video combines technical graphics programming with practical AI video generation, supported by concrete benchmark data and clear visual comparisons.",
+      "angle_for_creator": "Build a custom C++ raytracer live to benchmark rendering speed against GPU shaders, proving how low-level math beats engine overhead.",
+      "video_id": "ezoixH2YtUQ",
+      "url": "https://www.youtube.com/watch?v=ezoixH2YtUQ",
+      "title": "GPT 6.3 Astra + C++ = Disgustingly Good AI Videos",
+      "channel_title": "Chase AI",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 394290,
+      "views_per_day": 82842,
+      "outlier_x": 13.92,
+      "published": "2026-12-14",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A video split-screen shows a woman outside a car applying makeup, a man reacting inside, and a man in a mask watching below with an animated skull graphic.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Rapid cuts between the exterior and interior of the car set up a playful prank dynamic, while the superimposed skull graphic and reacting viewer in the bottom panel add a layer of engagement.",
+      "structure_beats": [
+        "Woman applies makeup next to a car window",
+        "Men inside the car look at her through the glass",
+        "Man points to his cheek as a joke",
+        "Woman applies lipstick to the car window matching his cheek",
+        "Both react with surprise and amusement"
+      ],
+      "retention_devices": [
+        "Pattern interrupts through rapid panel switching",
+        "Visual split-screen format combining the main prank and live reaction",
+        "Expressive reaction graphic to amplify comedic timing"
+      ],
+      "visual_style": "mixed, featuring a black-and-white skit video in the top half and a live reaction video with a glowing blue skull overlay in the bottom half",
+      "language": "None",
+      "why_it_worked": "The split-screen format pairs a relatable, funny prank skit with an expressive reaction video, instantly engaging viewers and creating a layered viewing experience. The clean black-and-white aesthetic of the skit contrasts well with the vibrant blue skull graphic.",
+      "angle_for_creator": "Show how smartphone face filters and AR makeup effects are tracked in real-time by demonstrating how apps map facial features using live camera feeds.",
+      "video_id": "KrRaYlWIPvM",
+      "url": "https://www.youtube.com/watch?v=KrRaYlWIPvM",
+      "title": "#trollface #instagramalgorithm #usa #funny",
+      "channel_title": "MUZANOV-A",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 108724,
+      "views_per_day": 29764,
+      "outlier_x": 11.16,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A small chihuahua in orange shorts punches a boxing arcade game machine, setting off a comedic snow explosion in a winter setting.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Rapid succession of humorous visual clips featuring anthropomorphic chihuahuas and a bull terrier engaging in winter activities, maintaining high visual novelty and fast pacing.",
+      "structure_beats": [
+        "Chihuahua punches boxing machine in snow",
+        "Chihuahuas and bull terrier on snowmobiles and sleds",
+        "Chihuahuas playing in snow and riding carousel"
+      ],
+      "retention_devices": [
+        "pattern interrupts",
+        "visual humor",
+        "rapid pacing"
+      ],
+      "visual_style": "mixed, AI-enhanced animal comedy clips with reaction inset",
+      "language": "Hindi/English mixed music and sound effects",
+      "why_it_worked": "The video combines highly viral, amusing AI-generated animal visuals with fast-paced winter action and relatable physical comedy reactions, keeping viewers entertained.",
+      "angle_for_creator": "Show how AI image and video generation tools can create viral pet comedy clips effortlessly, breaking down the exact workflow step-by-step.",
+      "video_id": "yblKirEWJGY",
+      "url": "https://www.youtube.com/watch?v=yblKirEWJGY",
+      "title": "#funny 🤣 #ekmotahathighumechala #bgmi #viral",
+      "channel_title": "Masti With Monis",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 1442526,
+      "views_per_day": 1065171,
+      "outlier_x": 10.7,
+      "published": "2026-12-17",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A man intensely shouts directly at another person in a dramatic, cinematic scene near the ocean.",
+      "hook_quote": "You did not. You never listened to.",
+      "hook_type": "story",
+      "first_30s": "It builds immediate dramatic tension with an intense argument, reveals a massive tsunami approaching a pier, and shows characters reacting emotionally, creating high stakes and narrative curiosity.",
+      "structure_beats": [
+        "Intense argument by the beach",
+        "Group watches an incoming colossal wave",
+        "Emotional farewell before the disaster",
+        "Escape attempt by helicopter",
+        "Flashback to happier moments with a birthday cake"
+      ],
+      "retention_devices": [
+        "Dramatic dialogue",
+        "Sudden natural disaster scale escalation",
+        "High-stakes emotional farewells",
+        "Action-packed helicopter escape"
+      ],
+      "visual_style": "mixed, cinematic movie footage with high contrast graphics and dramatic lighting",
+      "language": "English",
+      "why_it_worked": "The video combines extreme emotional stakes with a visually stunning, apocalyptic disaster scenario. Rapid pacing and high production value keep the viewer engaged throughout.",
+      "angle_for_creator": "Explain how cinematic water simulations and tsunami rendering work in modern game engines, comparing physics approximations with real-world fluid dynamics.",
+      "video_id": "31WIgzx6E9k",
+      "url": "https://www.youtube.com/watch?v=31WIgzx6E9k",
+      "title": "13 years memories with sad ending, Goodbye Gta 5 💔🥀 #shorts #gta5 #gta #gta6",
+      "channel_title": "제노 에딛",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 5150343,
+      "views_per_day": 1564801,
+      "outlier_x": 10.69,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host welcomes viewers to a tech segment and introduces a surprising upcoming shift in smartphone prices, offering relief for hesitant buyers.",
+      "hook_quote": "नमस्ते दोस्तों, स्वागत है आपका हमारे खास टेक और गैजेट सेगमेंट",
+      "hook_type": "question",
+      "first_30s": "The host introduces the painful problem of rising smartphone prices, immediately teases a hopeful report about declining memory chip costs, and establishes personal relevance for anyone planning a purchase.",
+      "structure_beats": [
+        "Introduction to expensive smartphones and the relief report",
+        "Explanation of why phones became expensive due to memory chips",
+        "Data analysis of memory chip and flash storage price drops",
+        "Retail survey insights on consumer demand and old stock pressure",
+        "Actionable advice for buyers on waiting vs buying now"
+      ],
+      "retention_devices": [
+        "open loops",
+        "on-screen proof",
+        "pacing",
+        "b-roll transitions"
+      ],
+      "visual_style": "mixed, studio talking head paired with b-roll and graphics",
+      "language": "Hinglish",
+      "why_it_worked": "It addresses a universal consumer pain point with concrete data from financial reports, moving beyond speculation to give practical financial advice.",
+      "angle_for_creator": "Why your next laptop or tablet might actually get cheaper: breaking down component cost trends and the best months to time your tech purchases in India.",
+      "video_id": "FqVFBQ6EzuY",
+      "url": "https://www.youtube.com/watch?v=FqVFBQ6EzuY",
+      "title": "Smartphone Prices May Fall in India: मेमोरी चिप की कीमतों में नरमी, अब सस्ते हो सकते हैं मोबाइल फोन!",
+      "channel_title": "TV9 Bharatvarsh",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 360812,
+      "views_per_day": 110307,
+      "outlier_x": 9.7,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host stands outdoors in Noida, introducing a discussion about buying a new WagonR for taxi work and whether it makes financial sense.",
+      "hook_quote": "Namaskar bhaiyo, bhaiyo main is time pe filhal Noida mein hu.",
+      "hook_type": "question",
+      "first_30s": "The host immediately addresses viewers with a relatable dilemma about entering the taxi business with a new car, showing a quick walkaround of the vehicle to build credibility and anticipation.",
+      "structure_beats": [
+        "Introduction of the new WagonR taxi in Noida",
+        "Exterior walkaround of the white car",
+        "Shifting inside the car to interview the owner",
+        "Detailed discussion on financing, down payment, and EMI costs",
+        "Comparison of taxi earnings versus regular employment",
+        "Advice for newcomers considering the taxi line"
+      ],
+      "retention_devices": [
+        "Conversational interview format",
+        "Real financial numbers and EMI breakdown",
+        "Relatable discussion on job struggles vs driving"
+      ],
+      "visual_style": "mixed, combining outdoor handheld talking head segments with inside-the-car interview shots.",
+      "language": [
+        "Hinglish"
+      ],
+      "why_it_worked": "The video tackles a highly practical and financially stressful topic for aspiring cab drivers with unfiltered honesty. By bringing in a real car owner who shares exact down payments and monthly EMIs, it delivers high practical value.",
+      "angle_for_creator": "Break down the exact monthly earnings and expenses of driving for Ola vs Uber in Delhi-NCR using actual driver logs.",
+      "video_id": "tziXRrk1R0o",
+      "url": "https://www.youtube.com/watch?v=tziXRrk1R0o",
+      "title": "नई WagonR लेकर Ola, Uber, Rapido में आना सही है? | Down Payment, EMI और कमाई की पूरी सच्चाई\\!",
+      "channel_title": "DRIVER KI PATHSHALA ",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 13337,
+      "views_per_day": 7451,
+      "outlier_x": 6.65,
+      "published": "2026-12-17",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Two players crawling across open terrain while under fire, instantly creating high-stakes tension.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Rapid crosshair targeting, intense gunfights, and constant movement hook viewers by thrusting them straight into chaotic battle action.",
+      "structure_beats": [
+        "Opening crawl under enemy fire",
+        "Rooftop sniper engagements",
+        "House-to-house tactical combat",
+        "Desperate team revives",
+        "Final defensive showdown"
+      ],
+      "retention_devices": [
+        "Constant action",
+        "Fast cuts",
+        "Auditory gunfire cues",
+        "High-stakes survival moments"
+      ],
+      "visual_style": "gameplay with mobile battle royale interface",
+      "language": "Hindi / Hinglish",
+      "why_it_worked": "The relentless pacing and high-skill gameplay clips appeal directly to competitive mobile gamers. It triggers immediate adrenaline response through continuous combat.",
+      "angle_for_creator": "How pro mobile gamers use gyroscope settings to track targets faster in competitive shooters, explained with visual touch overlays.",
+      "video_id": "qMgzZDWsxw4",
+      "url": "https://www.youtube.com/watch?v=qMgzZDWsxw4",
+      "title": "Ambush On Pro Duo ..#pubgmobile #pubgmnextstarprogram #PUBGMS33 #pubgmwow come and try wow maps",
+      "channel_title": "FIST PLAYS YT",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 760605,
+      "views_per_day": 61276,
+      "outlier_x": 6.2,
+      "published": "2026-12-06",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host asks if the new Rigi TV app actually pays users money or if it is a scam, introducing a mobile app review.",
+      "hook_quote": "Dosto aaj ki is video ke andar mein aapko bataunga.",
+      "hook_type": "question",
+      "first_30s": "The creator starts with a direct question about a trending app, shows relatable app advertisements and currency visuals, and promises a complete, honest review with a clear verdict, keeping viewers engaged.",
+      "structure_beats": [
+        "Introduction and posing the core question about Rigi TV",
+        "Screen recording showing Play Store listing and app interface",
+        "Explaining the reward and diamond system with live app navigation",
+        "Detailed analysis of whether the app is real or fake",
+        "Discussion on data privacy and hidden app risks",
+        "Final conclusion and advice for viewers"
+      ],
+      "retention_devices": [
+        "Open loop regarding app legitimacy",
+        "Screen recordings of the app interface",
+        "Direct address to audience",
+        "Clear chapter progression from review to warning"
+      ],
+      "visual_style": "mixed - talking head with a fireplace backdrop and screen recordings of the mobile app",
+      "language": [
+        "Hinglish"
+      ],
+      "why_it_worked": "It addresses a widespread online claim that many users are curious about and debunks it with logical evidence and screen demonstrations. The structured navigation of the app builds credibility before delivering the definitive warning.",
+      "angle_for_creator": "Review another popular 'watch and earn' short drama app to expose hidden data risks and fake reward systems before your audience loses money or privacy.",
+      "video_id": "cjI6sOYBLMA",
+      "url": "https://www.youtube.com/watch?v=cjI6sOYBLMA",
+      "title": "Rigi Tv Se Paise Kaise Kamaye | Rigi Tv Real Or Fake | Rigi Tv Withdrawal | Rigi Tv App Review",
+      "channel_title": "Huraira Earn Logy",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 33342,
+      "views_per_day": 3838,
+      "outlier_x": 6.14,
+      "published": "2026-12-10",
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "errors": [
+    "fOtB5IKU-48: gemini-3.6-flash: The read operation timed out | gemini-3.5-flash: The read operation timed out | gemini-flash-latest: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a | gemini-flash-latest: The read operation timed out"
+  ],
+  "overloads": {
+    "gemini-3.8-flash": 1,
+    "gemini-3.6-flash": 1,
+    "gemini-3.5-flash": 1,
+    "gemini-flash-latest": 1
+  }
+}
