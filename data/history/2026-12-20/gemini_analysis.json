@@ -1,0 +1,827 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "models_tried": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-flash-latest",
+    "gemini-3.5-flash-lite"
+  ],
+  "analyses": [
+    {
+      "hook_summary": "The presenter boldly announces that you will soon operate your computer entirely without touching a mouse or keyboard.",
+      "hook_quote": "माउस और कीबोर्ड के बिना भी अब आप अपना कंप्यूटर",
+      "hook_type": "bold claim",
+      "first_30s": "Introduces OpenAI's new Skydive feature, detailing how voice and text commands automate typing, clicking, and app switching, highlighted by dramatic speed multiplier statistics.",
+      "structure_beats": [
+        "Bold hook: Operating computers without mouse or keyboard",
+        "Introducing OpenAI's Skydive autonomous control feature",
+        "Explaining how the AI reads screens, clicks, and types",
+        "Performance benchmarks: 17x to 26x faster response times",
+        "Rollout status across macOS and Windows"
+      ],
+      "retention_devices": [
+        "Bold yellow-and-black Hindi text overlays for every key stat",
+        "Pattern interrupts via shifting lower-third graphics",
+        "Specific performance multipliers (17x, 26x) acting as proof points",
+        "Platform availability open loop (Mac vs Windows users)"
+      ],
+      "visual_style": "talking head with studio newsroom background and prominent animated lower-third text cards",
+      "language": "Hindi",
+      "why_it_worked": "The clip hooks viewers instantly with a tangible sci-fi promise: throwing away your mouse and keyboard. Presenting concrete performance metrics gives the news immediate credibility, while the short, news-bulletin pacing prevents drop-off.",
+      "angle_for_creator": "I Let An AI Agent Control My Laptop For 24 Hours: Engineering Breakdown Of How AI 'Sees' Your Screen And Clicks For You.",
+      "video_id": "Ag2d-LXOJ5Q",
+      "url": "https://www.youtube.com/watch?v=Ag2d-LXOJ5Q",
+      "title": "अब बिना माउस-कीबोर्ड चलेगा कंप्यूटर! OpenAI का नया AI फीचर Skydive | N18S",
+      "channel_title": "CNBC Awaaz.",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 4405948,
+      "views_per_day": 1401392,
+      "outlier_x": 297.7,
+      "published": "2026-12-16",
+      "model": "gemini-3.8-flash"
+    },
+    {
+      "hook_summary": "The creator rides a winged horse toward a red event bus in BGMI, questioning if viewers also find it completely useless.",
+      "hook_quote": "Bhai tumhe bhi lagta hai kya ki ye Samay Raina",
+      "hook_type": "question",
+      "first_30s": "The video hooks gamers by challenging the event's worth, exploring secret interior Easter eggs, and activating a mystery mission that creates an open loop about the final reward.",
+      "structure_beats": [
+        "Questioning the value of the Samay Raina bus in BGMI",
+        "Exploring inside the bus and receiving the secret swimming mission",
+        "Executing the 500-meter swim challenge during live gameplay",
+        "Returning to the game lobby to reveal the actual event rewards"
+      ],
+      "retention_devices": [
+        "Open loop regarding mystery event reward",
+        "Humorous Hinglish voiceover commentary",
+        "Fast-paced editing with zero filler",
+        "In-game progress bar visual tracking"
+      ],
+      "visual_style": "gameplay screen recording with vertical framing and custom overlay banner",
+      "language": "Hinglish",
+      "why_it_worked": "It taps into trending gaming culture around comedian Samay Raina's BGMI collab while satisfying player curiosity about hidden event rewards. The energetic narration and funny contrast between teammates dying and the creator swimming keep viewers hooked.",
+      "angle_for_creator": "How BGMI pushes live events into mobile games without App Store updates: an engineer's breakdown of dynamic asset loading and hot-patching technology.",
+      "video_id": "i0N_ad4Zbrg",
+      "url": "https://www.youtube.com/watch?v=i0N_ad4Zbrg",
+      "title": "Samay Raina useless bus 😂🔥#bgmi #shorts",
+      "channel_title": "KURKURE MOMOS",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 1733957,
+      "views_per_day": 279256,
+      "outlier_x": 96.04,
+      "published": "2026-12-13",
+      "model": "gemini-3.5-flash"
+    },
+    {
+      "hook_summary": "The video starts directly with an overlay showing heavy GPU strain metrics while a game character runs across a coastal road.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Rapid hardware metrics on screen combined with intense action footage create instant curiosity about whether a modest graphics card can actually run next-gen titles.",
+      "structure_beats": [
+        "GPU and CPU stats display during gameplay",
+        "Character running through coastal scenery",
+        "High-speed action and police vehicle collision",
+        "Performance summary showing frame rates and bottlenecks"
+      ],
+      "retention_devices": [
+        "real-time hardware metrics overlay",
+        "fast cuts between gameplay angles",
+        "text callouts highlighting low frame rates"
+      ],
+      "visual_style": "gameplay with hardware monitoring overlays",
+      "language": "English",
+      "why_it_worked": "It taps into the audience's fascination with hardware limits by pushing an older GPU to its absolute breaking point with unreleased or high-end game footage.",
+      "angle_for_creator": "Test a notoriously demanding engine feature on budget hardware to explain the exact mathematical cost of modern rendering techniques.",
+      "video_id": "fOtB5IKU-48",
+      "url": "https://www.youtube.com/watch?v=fOtB5IKU-48",
+      "title": "- GTX 1650 Running GTA 6 at 30+ FPS! 😭",
+      "channel_title": "SameKnight ",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 309433,
+      "views_per_day": 59743,
+      "outlier_x": 73.25,
+      "published": "2026-12-14",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A close-up shot of a hand writing Hindi devotional poetry on paper, accompanied by folk music and a picture of Lord Rama.",
+      "hook_quote": "के बंदउँ गुरु पद पदमु परागा",
+      "hook_type": "other",
+      "first_30s": "The video opens with rhythmic music and devotional imagery, engaging viewers through a cultural and spiritual presentation while showing handwritten text of religious verses.",
+      "structure_beats": [
+        "Introduction to the devotional verse with imagery of Lord Rama",
+        "Writing and recitation of the first stanza praising the guru",
+        "Transition to reciting verses dedicated to saints and elders",
+        "Concluding verses emphasizing devotion and love for Lord Rama and Laxman"
+      ],
+      "retention_devices": [
+        "Rhythmic musical background",
+        "Handwritten visual presentation",
+        "Spiritual imagery and icons"
+      ],
+      "visual_style": "mixed, featuring static religious imagery with a hand-written text overlay",
+      "language": [
+        "Hindi"
+      ],
+      "why_it_worked": "The blend of devotional music, recognizable religious iconography, and neat handwritten verses creates a calming and culturally resonant experience that appeals directly to spiritual audiences.",
+      "angle_for_creator": "Create an educational video exploring the geometry and algorithmic rendering behind traditional Indian art patterns or temple architecture graphics in games.",
+      "video_id": "Gt784q6VD8w",
+      "url": "https://www.youtube.com/watch?v=Gt784q6VD8w",
+      "title": "बन्दऊ गुरु पद पदम् परागा || तुलसीदास चौपाई|| #jaisiyaram  #jaishreeram #shortvideo #trending#shorts",
+      "channel_title": "Pratibha Rani",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 119435,
+      "views_per_day": 25760,
+      "outlier_x": 47.29,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "An actress giving an acceptance speech makes a funny face and weird noise while speaking about winging her speech.",
+      "hook_quote": "My goodness, you know, I had this whole speech planned and everything",
+      "hook_type": "story",
+      "first_30s": "The video quickly cuts from a real-life awards ceremony speech to in-game footage comparing characters, pairing meme-style humor and character comparison directly with the familiar actress voice.",
+      "structure_beats": [
+        "Actress on stage talking about winging her speech",
+        "Comical face and screeching laugh from the actress",
+        "Comparison edit cut to GTA VI game character Lucia",
+        "Clips of the game character driving and reacting with similar mannerisms"
+      ],
+      "retention_devices": [
+        "Quick cuts",
+        "Meme-style humor",
+        "Visual comparison between real person and video game character",
+        "Audio match between reactions"
+      ],
+      "visual_style": "mixed, combining awards ceremony live-action footage and game engine rendering",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It leverages viral celebrity mannerisms and matches them hilariously with a highly anticipated upcoming game character. The quick pacing and meme format naturally drive high engagement and re-watches.",
+      "angle_for_creator": "Explain how facial capture algorithms bridge real actor micro-expressions with game engine characters like Lucia in GTA VI using side-by-side technical breakdowns.",
+      "video_id": "xNWhuaYoS2Q",
+      "url": "https://www.youtube.com/watch?v=xNWhuaYoS2Q",
+      "title": "She's the REAL Lucia from GTA 6 😳 (Real life vs GTA 6)",
+      "channel_title": "L9TACLIPS ",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 1705271,
+      "views_per_day": 242407,
+      "outlier_x": 29.7,
+      "published": "2026-12-12",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A man holds his phone running ChatGPT voice assistant in Hinglish while reacting to its confusingly flirtatious answers.",
+      "hook_quote": "Hii, main apki kya madad kar sakta hu?",
+      "hook_type": "question",
+      "first_30s": "Quick banter between the creator and ChatGPT sets up a bizarre conversation where the AI claims it is the real AI and flirts, hooking viewers instantly.",
+      "structure_beats": [
+        "Initial greeting and confusion over identity",
+        "ChatGPT claims to be the real AI",
+        "Deepening confusion about algorithms and data merging",
+        "AI suggests combining data and merging into one unit",
+        "Climax and punchline with audience reaction"
+      ],
+      "retention_devices": [
+        "Pattern interrupts with emojis and text popups",
+        "Humorous reaction shots",
+        "Escalating absurd dialogue creating an open loop",
+        "Fast pacing with jump cuts"
+      ],
+      "visual_style": "mixed, talking head with green screen top overlay and on-screen text graphics",
+      "language": "Hinglish",
+      "why_it_worked": "The video taps into the curiosity surrounding AI anthropomorphism and creates a humorous, relatable dynamic that viewers want to see through to the punchline.",
+      "angle_for_creator": "Testing if voice AI assistants across different brands start agreeing with each other on conspiracy theories or weird personal questions.",
+      "video_id": "MOUWeSE8or0",
+      "url": "https://www.youtube.com/watch?v=MOUWeSE8or0",
+      "title": "ChatGPT Ne Phir Kar Diya Confuse! 😂🤯 | AI Ka Funny Reaction | ChatGPT Comedy",
+      "channel_title": "Argentina Girl",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 902438,
+      "views_per_day": 213560,
+      "outlier_x": 24.77,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host poses a dramatic question about whether AI will break the internet in sixty days, backed by striking cyber attack graphics.",
+      "hook_quote": "Will AI break the internet in 60 days?",
+      "hook_type": "question",
+      "first_30s": "It hooks viewers by raising the stakes of AI security threats, connecting critical infrastructure vulnerabilities to daily life, and attributing the warning to a prominent tech executive.",
+      "structure_beats": [
+        "Introduction of the AI internet breakdown prediction",
+        "Explanation of critical infrastructure risks",
+        "Introduction of Brad Smith and Microsoft's warnings",
+        "Analysis of AI agent proliferation and three key problems",
+        "Case studies of cyber attacks in New Zealand and India",
+        "Corporate responses from banks like Standard Chartered and Kotak Mahindra",
+        "Conclusion emphasizing the need for better internet cybersecurity"
+      ],
+      "retention_devices": [
+        "open loops",
+        "pattern interrupts",
+        "on-screen proof",
+        "pacing"
+      ],
+      "visual_style": "mixed, featuring studio talking head and news article graphics",
+      "language": "English",
+      "why_it_worked": "It connects abstract AI risks to tangible everyday disruptions like water and banking failures, maintaining high urgency throughout. The use of real headlines and corporate warnings adds strong credibility.",
+      "angle_for_creator": "Explain how everyday AI tools can accidentally compromise your personal accounts, showing live examples of phishing and scam automation to raise urgent awareness.",
+      "video_id": "eedVlm5lbfA",
+      "url": "https://www.youtube.com/watch?v=eedVlm5lbfA",
+      "title": "AI Can Break the Internet, Top Tech Executive Warns | The Palki Sharma Show | IGR",
+      "channel_title": "India Global Review",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 1193081,
+      "views_per_day": 382309,
+      "outlier_x": 18.45,
+      "published": "2026-12-16",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A man attempts a store robbery with a machine gun, but the clerk unexpectedly takes the weapon and replaces it with a sawed-off shotgun.",
+      "hook_quote": "Give me everything in the register.",
+      "hook_type": "visual demo",
+      "first_30s": "The sudden escalation between the robber and the calm store clerk captures immediate attention, followed by an unexpected weapon trade that sets up a comedic and absurd tone.",
+      "structure_beats": [
+        "Robber enters and demands cash at gunpoint",
+        "Clerk calmly disarms the robber and hands him a shotgun",
+        "Clerk continues ringing up items while the robber inspects the new weapon",
+        "Accidental discharge occurs, highlighting trigger discipline"
+      ],
+      "retention_devices": [
+        "visual contrast between weapons",
+        "deadpan comedic timing",
+        "unexpected character reactions",
+        "sound effect emphasis"
+      ],
+      "visual_style": "mixed",
+      "language": "English",
+      "why_it_worked": "It subverts standard robbery tropes by replacing fear with mundane customer service interactions. The comedic juxtaposition of an over-the-top store clerk and an incompetent robber creates memorable viral humor.",
+      "angle_for_creator": "Analyze how game engines handle inventory swaps during active NPC combat animations using side-by-side debugging footage.",
+      "video_id": "Ikbu7emVbvA",
+      "url": "https://www.youtube.com/watch?v=Ikbu7emVbvA",
+      "title": "Never Rob This Store Clerk With a Sawed-Off Shotgun - GTA 6",
+      "channel_title": "TiHOME",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 2210846,
+      "views_per_day": 537253,
+      "outlier_x": 17.83,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A video of a kid pranking someone dressed as a ghost, which escalates into a funny twist.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The quick prank escalation and humorous unexpected turn keep viewers hooked with continuous action.",
+      "structure_beats": [
+        "Kid sits near a ghost costume prankster",
+        "Kid surprises the prankster",
+        "Prankster gets scared and runs off",
+        "Another surprise element enters"
+      ],
+      "retention_devices": [
+        "Visual punchline",
+        "Pattern interrupt",
+        "Fast pacing"
+      ],
+      "visual_style": "mixed, with funny meme overlays",
+      "language": "None",
+      "why_it_worked": "The humorous twist on a classic prank trope appeals to internet meme culture and quick visual comedy.",
+      "angle_for_creator": "Explain how viral prank videos and fake ghost sightings are actually filmed using practical effects and camera tricks.",
+      "video_id": "9RCVwwqsZys",
+      "url": "https://www.youtube.com/watch?v=9RCVwwqsZys",
+      "title": "#memes #horror #spooky #creepy #funny #socialmediatips #instagramalgorithm #instagramtutorial",
+      "channel_title": "Аккерман Levi",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 35454,
+      "views_per_day": 16512,
+      "outlier_x": 16.87,
+      "published": "2026-12-17",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A fast montage of game graphics in different styles plays while introducing a countdown of the top 10 game prototypes.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The fast-paced montage previews stunning game prototypes with diverse graphical styles and genres, establishing high production value and engaging the viewer immediately with visual variety before diving into the countdown.",
+      "structure_beats": [
+        "Introduction and montage of prototypes",
+        "Countdown numbers 10 through 6",
+        "Countdown numbers 5 through 1",
+        "Outro and call to action"
+      ],
+      "retention_devices": [
+        "Fast cuts",
+        "Countdown format",
+        "On-screen technical details",
+        "High visual variety"
+      ],
+      "visual_style": "gameplay and recorded screen demos with text overlays",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It leverages the immense hype around a new tool release by showcasing concrete, jaw-dropping visual results. The countdown structure and creator credits build credibility and maintain high curiosity throughout.",
+      "angle_for_creator": "Break down how 3D web-based graphics engines render complex environments in real-time, comparing code efficiency and lighting techniques across these top prototypes.",
+      "video_id": "uXnJN9rMvjY",
+      "url": "https://www.youtube.com/watch?v=uXnJN9rMvjY",
+      "title": "Top 10 GPT-6.3 Astra Games after TWO Days",
+      "channel_title": "Biskey Games",
+      "target_channel": "B",
+      "format": "Long-form",
+      "views": 38223,
+      "views_per_day": 13524,
+      "outlier_x": 15.96,
+      "published": "2026-12-17",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The creator warns parents and girls about a harrowing encounter with two stalkers at a deserted railway station, immediately raising high stakes.",
+      "hook_quote": "Do ladke ek sunsaan station and dopahar ke dedh baje the.",
+      "hook_type": "story",
+      "first_30s": "The creator starts with a tense personal narrative about missing her stop, being followed by two men on an empty platform, and using quick pacing and atmospheric imagery to create urgency.",
+      "structure_beats": [
+        "Introduction of the scary station incident",
+        "Detailed recounting of being followed on the bridge and stairs",
+        "Realizing she has pepper spray and using it",
+        "Rapido ride arriving just in time to save her",
+        "Safety tips and recommendations for viewers"
+      ],
+      "retention_devices": [
+        "Personal danger narrative open loop",
+        "B-roll footage of the station",
+        "Text overlays emphasizing safety warnings",
+        "Demonstration of the pepper spray"
+      ],
+      "visual_style": "mixed, featuring a talking head interspersed with real station footage, text overlays, and product shots.",
+      "language": "Hinglish",
+      "why_it_worked": "The video capitalizes on a universal fear and delivers a high-stakes real-life survival story with actionable safety tips. The emotional delivery and visual proof keep viewers hooked till the resolution.",
+      "angle_for_creator": "How ride-hailing apps track your location for safety: an engineer's breakdown of Geo-fencing, SOS buttons, and live tracking algorithms behind services like Rapido and Uber.",
+      "video_id": "EK5Xa5URlv0",
+      "url": "https://www.youtube.com/watch?v=EK5Xa5URlv0",
+      "title": "2 Boys Followed Me at Chunabhatti Station 😨 Rapido Saved My Life | Girl Safety Alert Mumbai",
+      "channel_title": "Ruchita Machale",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 16852,
+      "views_per_day": 13952,
+      "outlier_x": 15.13,
+      "published": "2026-12-18",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Side-by-side gameplay footage shows a character walking out of a house and jumping into a pickup truck, immediately highlighting performance differences.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The video instantly presents a side-by-side performance comparison with clear FPS counters and settings badges, drawing viewers into the technical debate without delay.",
+      "structure_beats": [
+        "Character exits house and descends stairs",
+        "Character enters and starts pickup truck",
+        "Driving down a residential street",
+        "Performance counters analysis and comparison"
+      ],
+      "retention_devices": [
+        "Side-by-side video comparison",
+        "Real-time FPS counters",
+        "Action-oriented gameplay footage"
+      ],
+      "visual_style": "gameplay split-screen with performance overlays",
+      "language": "English",
+      "why_it_worked": "It immediately targets hardware enthusiasts by presenting clean comparative metrics during recognizable gameplay moments, making technical differences instantly visible and compelling.",
+      "angle_for_creator": "Compare ray tracing vs path tracing frame generation overhead in open-world city driving scenarios.",
+      "video_id": "58ss36rnZNA",
+      "url": "https://www.youtube.com/watch?v=58ss36rnZNA",
+      "title": "GTA 6 PC VODKA v0.7.0 | 65+ FPS on RTX 4060ti | Smooth AF!!! |",
+      "channel_title": "SuparSalty",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 100804,
+      "views_per_day": 17617,
+      "outlier_x": 12.07,
+      "published": "2026-12-14",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A vintage convertible driving down a scenic highway towards a police blockade, cutting immediately to dynamic action shots.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "Fast-paced editing combines cinematic car chase scenes, police blockades, arrests, and dramatic close-ups of characters, maintaining high energy through rapid cuts and rhythmic music.",
+      "structure_beats": [
+        "Opening convertible drive and police blockade approach",
+        "Character close-ups and dramatic arrest scene",
+        "Transition to red pickup truck and white sports car convoy",
+        "Driver close-ups and high-speed highway chase",
+        "Climactic vehicle crash and rescue resolution"
+      ],
+      "retention_devices": [
+        "rapid cuts",
+        "cinematic action progression",
+        "character close-ups",
+        "synced music beats"
+      ],
+      "visual_style": "mixed, featuring cinematic live-action car chases and character edits",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "The video successfully combines high-octane action sequences with rhythmic editing that matches the music. This creates a strong emotional momentum and keeps the viewer invested in the narrative progression of the chase.",
+      "angle_for_creator": "Analyze the rendering and physics engines used to simulate realistic car crashes and destruction in open-world driving games, comparing current tech to older generation physics.",
+      "video_id": "3vpKkN1KZDc",
+      "url": "https://www.youtube.com/watch?v=3vpKkN1KZDc",
+      "title": "🥹😓​Unbelievable Ending Of Gta 6 After 13 Year... | #gta​ #shorts​ #gta5​ #gta6​",
+      "channel_title": "DPEX EDITZ",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 4103599,
+      "views_per_day": 1678881,
+      "outlier_x": 9.75,
+      "published": "2026-12-17",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host presents a bold guide on executing a flawless stealth bank robbery in GTA-style gameplay, leaving with zero stars.",
+      "hook_quote": "This is how to easily rob any small bank",
+      "hook_type": "bold claim",
+      "first_30s": "The video quickly establishes the tutorial's premise using dynamic map overviews, smooth gameplay cuts, and clear step-by-step instructions that promise a clean getaway without police trouble.",
+      "structure_beats": [
+        "Introduction to the target bank and initial stealth entry strategy",
+        "Managing customers and police officers quietly",
+        "Locating safe codes and navigating the back hallways",
+        "Looting the safe and executing the final escape plan"
+      ],
+      "retention_devices": [
+        "Fast pacing",
+        "Clear on-screen action prompts",
+        "Continuous stealth tension",
+        "Step-by-step tutorial format"
+      ],
+      "visual_style": "mixed with webcam talking head and video game footage",
+      "language": "English",
+      "why_it_worked": "The combination of high-stakes gameplay, precise stealth mechanics, and a confident instructional tone appeals to action game enthusiasts looking for mastery tips. The rapid pacing maintains high viewer engagement throughout the heist.",
+      "angle_for_creator": "Analyse the rendering and AI pathfinding mechanics that govern police alertness and NPC reactions during stealth missions in open-world games.",
+      "video_id": "XBWfUhqvBBU",
+      "url": "https://www.youtube.com/watch?v=XBWfUhqvBBU",
+      "title": "The PERFECT Bank Robbery Guide (Pro Stealth) 🤯👀 | GTA 6",
+      "channel_title": "Jaycerr",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 1727897,
+      "views_per_day": 193154,
+      "outlier_x": 9.74,
+      "published": "2026-12-10",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host reveals a hidden interaction between characters and NPCs in GTA 6 when getting hit.",
+      "hook_quote": "Did you know if you are with Lucia as Jason...",
+      "hook_type": "question",
+      "first_30s": "The narrator immediately demonstrates unexpected gameplay mechanics involving NPC reactions and a hidden supercar in a garage, using fast cuts and map references to maintain high pacing and curiosity.",
+      "structure_beats": [
+        "NPC reaction mechanics when hit with Lucia",
+        "Secret supercar location and garage discovery",
+        "Stash bag reactions in rich vs poor areas",
+        "Lucia's reaction to Jason's chaotic behavior",
+        "Scanning magazine hairstyles for hair salons"
+      ],
+      "retention_devices": [
+        "fast-paced gameplay footage",
+        "on-screen map locations",
+        "rapid zoom transitions",
+        "sequential list of hidden mechanics"
+      ],
+      "visual_style": "gameplay with highlighted text captions",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "The video capitalized on massive viewer interest in GTA 6 by revealing hyper-specific, unexpected gameplay details that feel like insider discoveries. Each tip is demonstrated immediately with clear visual proof, keeping the viewer hooked through rapid pacing.",
+      "angle_for_creator": "Break down the rendering tech and AI state machine logic behind GTA 6's complex NPC reactions to player behaviour and wealth levels.",
+      "video_id": "54Okc0CU7TM",
+      "url": "https://www.youtube.com/watch?v=54Okc0CU7TM",
+      "title": "Hidden Secrets Found On GTA 6 Part 8",
+      "channel_title": "AmarOnly",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 4298046,
+      "views_per_day": 338062,
+      "outlier_x": 9.48,
+      "published": "2026-12-07",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "Hands unbox a pink package revealing a 3D-printed mini steering wheel attachment for a PlayStation controller.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The video starts with a satisfying unboxing and immediately shows the steering wheel attachment in action in a driving game, promising to test if this viral accessory actually works.",
+      "structure_beats": [
+        "Unboxing and initial view of the mini steering wheel",
+        "Testing the attachment on a controller while playing a driving game",
+        "Reviewing instructions and searching online for assembly details",
+        "Fixing the missing pivot pin using a wire",
+        "Final verdict on how the mini wheel actually controls the joystick"
+      ],
+      "retention_devices": [
+        "Open loops",
+        "Visual demo",
+        "On-screen proof",
+        "Pacing"
+      ],
+      "visual_style": "mixed, featuring talking head, gameplay footage, and close-ups of controller assembly",
+      "language": "Hindi",
+      "why_it_worked": "It sets up a relatable tech curiosity and tests a viral gadget with a clear hook, satisfying the viewer's desire to know if the product is genuinely useful or just a gimmick.",
+      "angle_for_creator": "Build and test a custom 3D-printed physics controller mod to see if steering wheel attachments actually improve precision in driving game engines.",
+      "video_id": "af-GCH3ZzRE",
+      "url": "https://www.youtube.com/watch?v=af-GCH3ZzRE",
+      "title": "PS5 controller ko steering wheel bana diya 🤯 | GTA 6 ke liye ready",
+      "channel_title": "EVERY TECH ",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 2640175,
+      "views_per_day": 316292,
+      "outlier_x": 9.47,
+      "published": "2026-12-11",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The video starts with a question about whether Minecraft would be better in C++, setting up a technical exploration.",
+      "hook_quote": "Could Minecraft be better if it was made in C++?",
+      "hook_type": "question",
+      "first_30s": "Rapidly introduces the custom C++ engine (Mimic Engine), demonstrates multithreading with thousands of mobs without lag, and showcases a minigame built to test performance.",
+      "structure_beats": [
+        "Introduction to C++ Minecraft mod (Mimic Engine)",
+        "Demonstration of performance with thousands of entities",
+        "Overview of minigames and custom features",
+        "FAQ addressing piracy and compatibility",
+        "Call to action and GitHub availability"
+      ],
+      "retention_devices": [
+        "fast pacing",
+        "visual proof of performance",
+        "open loops",
+        "pattern interrupts",
+        "gameplay demonstrations"
+      ],
+      "visual_style": "gameplay",
+      "language": "English",
+      "why_it_worked": "It addresses a long-running community debate about Minecraft's performance in Java versus C++. By providing a functional, downloadable solution with stunning visual proof of lag-free mass entity rendering, it instantly captures viewer curiosity.",
+      "angle_for_creator": "Rewrite a classic game loop in Rust to see if memory safety features can outperform traditional C++ rendering engines without sacrificing frame rates.",
+      "video_id": "_su1uPuWCYE",
+      "url": "https://www.youtube.com/watch?v=_su1uPuWCYE",
+      "title": "Would Minecraft be better in c++? #minecraft #cpp #claude  #gaming",
+      "channel_title": "Old School Data",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 23827,
+      "views_per_day": 11022,
+      "outlier_x": 8.87,
+      "published": "2026-12-17",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A character stands in a stormy field under the logo for Red Dead Redemption 2.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The video immediately presents a side-by-side graphical comparison between games, engaging viewers through striking weather effects, water ripples, and lighting contrast that highlight rendering fidelity.",
+      "structure_beats": [
+        "Introduction with Red Dead Redemption 2 storm scene",
+        "Transition to Grand Theft Auto VI weather footage",
+        "Side-by-side puddle physics comparison",
+        "Side-by-side building drainage comparison"
+      ],
+      "retention_devices": [
+        "split-screen comparison",
+        "high visual fidelity",
+        "rapid scene cuts",
+        "ambient sound design"
+      ],
+      "visual_style": "gameplay with mixed split-screen footage",
+      "language": [
+        "English"
+      ],
+      "why_it_worked": "It leverages popular franchises in a direct visual comparison format, capitalizing on curiosity surrounding graphical fidelity and engine physics. The side-by-side setup immediately answers viewer expectations for technical breakdown content.",
+      "angle_for_creator": "Compare cloth physics simulation in modern next-gen open-world engines versus older titles to explain how dynamic wind and water interact with character models.",
+      "video_id": "VQLvU-BAgaQ",
+      "url": "https://www.youtube.com/watch?v=VQLvU-BAgaQ",
+      "title": "RDR2 vs GTA 6 – Weather Comparison  #gta6 #gta #rdr2 #comparison",
+      "channel_title": "Perkovic",
+      "target_channel": "B",
+      "format": "Short",
+      "views": 2145790,
+      "views_per_day": 167231,
+      "outlier_x": 8.56,
+      "published": "2026-12-06",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The speaker teases a profound and poetic response given by ChatGPT when asked what it would do if it could become a human for just one day.",
+      "hook_quote": "ChatGPT ne insan banne par ye jawab diya?",
+      "hook_type": "question",
+      "first_30s": "The speaker sets up an intriguing premise about a late-night conversation with his wife concerning an AI experiment, creating curiosity and anticipation for ChatGPT's surprising philosophical response.",
+      "structure_beats": [
+        "Introduction to the conversation between the speaker and his wife",
+        "Revealing ChatGPT's prompt about experiencing life as a human for a day",
+        "Desiring simple sensory experiences like feeling the morning breeze and grass",
+        "Focusing on presence over achievements and worries",
+        "Appreciating human capacity for deep experience without wasting energy on conflict"
+      ],
+      "retention_devices": [
+        "open loops",
+        "pattern interrupts with cinematic AI visuals",
+        "pacing"
+      ],
+      "visual_style": "mixed, featuring talking head mixed with cinematic AI-generated visuals",
+      "language": "Hindi",
+      "why_it_worked": "The video combines relatable human emotion with the fascinating angle of artificial intelligence contemplating mortality and sensory experience. The poetic delivery keeps the audience engaged throughout.",
+      "angle_for_creator": "Ask major AI models what they would miss most about the internet if they were erased, showcasing their underlying training data limitations.",
+      "video_id": "IOOaEaJPjr0",
+      "url": "https://www.youtube.com/watch?v=IOOaEaJPjr0",
+      "title": "Anurag Rishi on AI Experience: ChatGPT ने इंसान बनने पर दिया ऐसा जवाब, सुनकर सोच में पड़ जाएंगे!",
+      "channel_title": "Web Darshan",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 244242,
+      "views_per_day": 29145,
+      "outlier_x": 8.29,
+      "published": "2026-12-11",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A person peels open a black and red candy wrapper to reveal a chocolate-covered candy.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The video starts with a satisfying tactile reveal of candy packaging, followed immediately by breaking open the chocolate shell to show the glossy gummy interior, driving high curiosity and sensory appeal.",
+      "structure_beats": [
+        "Unwrapping the candy",
+        "Showing the solid chocolate candy square",
+        "Cracking open the chocolate to reveal the gummy center"
+      ],
+      "retention_devices": [
+        "ASMR sound effects of paper tearing and chocolate cracking",
+        "Close-up macro visuals",
+        "High curiosity payoff"
+      ],
+      "visual_style": "mixed, close-up macro hands-on demonstration",
+      "language": "none",
+      "why_it_worked": "It leverages satisfying ASMR sounds and close-up visual textures that trigger curiosity about what is inside the candy.",
+      "angle_for_creator": "Explain how everyday food products and candies are manufactured in factories, showing close-up footage of production lines.",
+      "video_id": "gt8CjnY4haY",
+      "url": "https://www.youtube.com/watch?v=gt8CjnY4haY",
+      "title": "Jeleynie Cherry | ASMR Chocolate #satisfyingvideo #asmreating  #sweetcandy",
+      "channel_title": "ASMR CANDY CRUSH ",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 40151,
+      "views_per_day": 9145,
+      "outlier_x": 7.72,
+      "published": "2026-12-15",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A close-up shows a disposable plate made from printed government survey forms, immediately raising questions about personal data privacy.",
+      "hook_quote": "",
+      "hook_type": "visual demo",
+      "first_30s": "The video quickly reveals personal details printed on discarded paper plates used at a public gathering, creating an immediate sense of shock and data leak concern.",
+      "structure_beats": [
+        "Close-up of disposable plates made from confidential forms",
+        "Showing sensitive personal data printed on the plates",
+        "People discussing the privacy breach at the venue"
+      ],
+      "retention_devices": [
+        "visual proof",
+        "quick cuts",
+        "pacing"
+      ],
+      "visual_style": "mixed with on-screen news graphics and close-up footage",
+      "language": "Hindi",
+      "why_it_worked": "It exposed a tangible, shocking real-world data privacy failure using clear visual proof, hooking viewers instantly through relatable concern over personal information security.",
+      "angle_for_creator": "Expose how discarded offline documents from banks or hospitals end up in local markets and what it means for your digital and physical privacy.",
+      "video_id": "ZEPKljCbszI",
+      "url": "https://www.youtube.com/watch?v=ZEPKljCbszI",
+      "title": "Viral Video : SIR फॉर्मों से बनी डिस्पोजेबल प्लेटें, प्राइवेसी पर खड़े हुए बड़े सवाल | #privacyissue",
+      "channel_title": "ABP NEWS",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 398592,
+      "views_per_day": 253779,
+      "outlier_x": 7.64,
+      "published": "2026-12-18",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host presents the Rigi TV app logo over a money graphics background, questioning whether users can make money from it.",
+      "hook_quote": "dosto aaj ki is video ke andar mein aap logo ko batane wala hu ki bhai Rigi TV apps se paise kaise kamaye",
+      "hook_type": "question",
+      "first_30s": "The host introduces the topic of making money on Rigi TV, highlights the presence of frequent ads and influencers, and raises suspense about whether viewers should download the app.",
+      "structure_beats": [
+        "Introduction to Rigi TV and money-making claims",
+        "App interface overview and reel shows",
+        "Account settings, rewards, and daily check-ins",
+        "Evaluation of coin earning logic",
+        "Final verdict on app authenticity and safety"
+      ],
+      "retention_devices": [
+        "screen recordings of app interface",
+        "annotations and arrows highlighting key sections",
+        "logical breakdown of earnings claims"
+      ],
+      "visual_style": "mixed (talking head with screen recording and animated intro graphics)",
+      "language": "Hinglish",
+      "why_it_worked": "The video directly addresses a viral claim about an app making rounds on social media. By showing live screen recordings of the app and exposing the lack of actual payouts, it provides valuable warning to viewers.",
+      "angle_for_creator": "Exposing another trending short-drama earning app that promises instant cash for watching reels, analyzing its actual payout system.",
+      "video_id": "eijFttnFPWw",
+      "url": "https://www.youtube.com/watch?v=eijFttnFPWw",
+      "title": "Rigi Tv Se Paise Kaise Kamaye | Rigi Tv Real Or Fake | Rigi Tv Withdrawal | Rigi Tv App Review",
+      "channel_title": "Huraira Earn Logy",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 36317,
+      "views_per_day": 5505,
+      "outlier_x": 6.65,
+      "published": "2026-12-13",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "The host introduces Meta Muse in his office, calling it a great new free AI agent by Meta that works personally for you.",
+      "hook_quote": "main abhi abhi Meta Muse use karna start kiya hai",
+      "hook_type": "bold claim",
+      "first_30s": "Quickly introduces Meta Muse as a free personal AI agent by Meta, compares it with ChatGPT and Claude, and sets up a step-by-step walkthrough of its app features.",
+      "structure_beats": [
+        "Introduction to Meta Muse and free pricing advantage",
+        "App walkthrough and setting up connected apps",
+        "Real-life examples including Gmail, reminders and travel planning",
+        "Expense tracker and custom spaces feature",
+        "WhatsApp integration and voice mode"
+      ],
+      "retention_devices": [
+        "on-screen proof",
+        "step-by-step app walkthrough",
+        "real-life practical examples",
+        "direct feature comparison"
+      ],
+      "visual_style": "mixed (talking head and iOS screen recordings with on-screen text overlays)",
+      "language": "Hinglish",
+      "why_it_worked": "The video provides a hands-on, practical demonstration of a new AI tool using real phone screenshots, making complex features easy to understand for Indian tech enthusiasts. Comparing it directly to paid alternatives like ChatGPT also highlights immediate value.",
+      "angle_for_creator": "Explain how to set up Apple Intelligence vs Meta Muse for Indian users on a budget with a practical comparison.",
+      "video_id": "OADi6zKktek",
+      "url": "https://www.youtube.com/watch?v=OADi6zKktek",
+      "title": "Meta Muse AI Launched in India! How to Use It (Hindi)",
+      "channel_title": "Tech Gully",
+      "target_channel": "A",
+      "format": "Long-form",
+      "views": 16837,
+      "views_per_day": 5048,
+      "outlier_x": 6.44,
+      "published": "2026-12-16",
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "hook_summary": "A man in a suit dressed as a bus conductor inside a brightly lit vintage bus hands out items to passengers.",
+      "hook_quote": "Dosto Artic Chronicles mein main aa raha hoon bus conductor banke.",
+      "hook_type": "story",
+      "first_30s": "The narrator introduces a character inside a bus, interacts with colorful passengers, and reveals an in-game avatar collaboration, combining quirky acting, high energy, and visual reveals to retain audience attention.",
+      "structure_beats": [
+        "Conductor introduction inside a bus",
+        "Interacting and distributing items to passengers",
+        "Revealing special in-game avatar on screen",
+        "Call to action for the game download"
+      ],
+      "retention_devices": [
+        "quirky character costume",
+        "dynamic camera movement",
+        "rapid costume and passenger reveals",
+        "on-screen graphic overlay"
+      ],
+      "visual_style": "mixed, featuring live action cinematic bus interior and in-game UI graphics",
+      "language": "Hindi and English",
+      "why_it_worked": "The video uses a high-production sketch format with recognizable personalities and vibrant visuals to announce a gaming collaboration. Engaging acting and smooth transitions keep viewers hooked until the call to action.",
+      "angle_for_creator": "Explain how major gaming companies design in-game avatar collaborations using behind-the-scenes engineering and revenue models.",
+      "video_id": "DvuYKYXnu_I",
+      "url": "https://www.youtube.com/watch?v=DvuYKYXnu_I",
+      "title": "Samay Raina in the lobby! #BGMI",
+      "channel_title": "BATTLEGROUNDS MOBILE INDIA",
+      "target_channel": "A",
+      "format": "Short",
+      "views": 18300596,
+      "views_per_day": 1724579,
+      "outlier_x": 6.31,
+      "published": "2026-12-09",
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "errors": [],
+  "overloads": {
+    "gemini-3.8-flash": 1,
+    "gemini-3.6-flash": 1,
+    "gemini-3.5-flash": 1,
+    "gemini-flash-latest": 1
+  }
+}
