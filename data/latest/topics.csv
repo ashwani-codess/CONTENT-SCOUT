@@ -1,50 +1,50 @@
 topic,target_channel,videos_found,median_views_per_day,median_channel_subs,small_channel_pct,best_outlier_x,shorts_pct,opportunity_score
-pubg mobile,A,18,217958,52000,80,89.48,70,82
-candy crush,A,25,31664,14735,100,39.83,50,80
-gta 6 physics,B,25,294512,24300,70,89.03,90,80
-gta 6 vs gta 5,B,23,914506,71100,50,44.86,80,80
-instagram algorithm,A,24,21052,2875,90,99.14,90,74
-bgmi,A,25,469100,336500,40,77.85,50,71
-gta 6 graphics breakdown,B,23,73048,21000,70,27.56,70,70
-gta 6 ps5 pro,B,15,174938,794250,50,166.85,60,68
-gpu hindi,B,24,734486,67800000,20,5.88,20,67
-ai in games,B,25,654726,4120000,20,178.99,40,66
-chatgpt hindi,A,24,114246,71600,50,51.25,50,65
-ola uber driver earnings,A,21,6924,3320,90,89.58,70,64
-gta 6 hindi,B,25,654318,16868000,20,161.92,50,64
-game engine c++,B,24,17682,40500,70,14.87,30,63
-app reverse engineering,A,21,19913,53500,60,28.72,20,60
-game physics explained,B,25,3286,108,100,8.22,100,60
-how this app works hindi,A,25,24052,152900,50,199.25,40,59
-rapido app,A,12,9672,12555,70,89.58,80,59
-AI kaise kaam karta hai,A,25,227635,7405000,20,330.47,30,59
-blinkit zepto 10 minute delivery,A,25,7574,13380,70,14.17,20,57
-tech news hindi,A,25,201017,10285000,20,21.39,10,57
-game development hindi,B,25,56462,196000,40,26.13,30,57
-nvidia gpu news,B,23,96190,867000,30,42.82,30,56
-ai news hindi,A,25,424636,11665000,0,330.47,60,54
-dlss frame generation,B,21,15802,68900,50,8.81,30,54
-how gpus work,B,24,2302,922,80,42.63,50,51
-app kaise paise kamata hai,A,12,4334,21300,70,7.98,0,50
-zomato app,A,21,6654,77600,60,15.83,100,50
-gta 6 pc,B,14,147578,1505000,10,135.26,80,50
-apps tracking your data,A,24,3354,36250,70,1.62,30,49
-vulkan vs directx,B,14,393,1530,100,2.59,30,49
-graphics programming,B,19,4860,45700,60,10.15,70,48
-android permissions privacy,A,15,1121,43850,80,9.0,70,47
-upi kaise kaam karta hai,A,25,568,181,90,6.63,90,47
-uber surge pricing,A,18,1066,48,80,13.88,80,46
-reverse engineering android app,A,20,1520,18300,70,25.35,40,44
-how apps make money,A,22,11596,372500,30,28.93,50,44
-rapido uber algorithm,A,1,142,53,100,1.36,100,44
-ray tracing explained,B,22,849,1132,80,9.47,70,44
-unreal engine 5 nanite lumen,B,18,142,44,100,13.0,90,44
-shader compilation stutter,B,23,252,3416,90,2.44,50,44
-astrotalk,A,12,9052,159000,30,11.57,70,42
-jioastro,A,4,5,11,100,4.52,50,42
-directx 12 graphics programming,B,5,4,20,100,0.14,20,41
-candy crush psychology,A,6,2,28,100,0.13,67,40
-astrology app india,A,22,530,16550,70,3.53,80,38
-astrotalk app,A,11,1635,133000,40,3.28,80,34
-zomato swiggy delivery algorithm,A,21,212,1070,70,5.63,90,34
-data privacy india,A,23,5834,641500,20,92.83,40,33
+pubg mobile,A,18,278856,52900,80,90.23,70,84
+candy crush,A,25,35294,21800,100,27.76,60,81
+gta 6 physics,B,24,264872,30200,70,51.91,90,79
+instagram algorithm,A,24,29764,5470,90,105.67,90,75
+gta 6 vs gta 5,B,24,826956,137000,40,44.78,90,75
+gta 6 graphics breakdown,B,24,33416,13050,80,169.56,70,72
+bgmi,A,25,399226,339500,40,77.42,60,70
+chatgpt hindi,A,25,131427,24800,60,52.93,40,69
+gta 6 ps5 pro,B,17,207070,121300,50,173.84,70,69
+gpu hindi,B,24,856702,67800000,20,20.94,10,68
+gta 6 hindi,B,24,555215,4586000,20,57.5,60,66
+rapido app,A,14,15277,16600,70,29.94,90,63
+ola uber driver earnings,A,21,5114,3880,90,19.58,70,62
+game engine c++,B,24,15148,40550,70,14.87,30,62
+game development hindi,B,25,55224,135100,50,25.05,30,62
+ai in games,B,25,409959,4595000,10,184.13,30,59
+AI kaise kaam karta hai,A,25,212452,7410000,20,330.43,40,58
+gta 6 pc,B,13,131842,811000,30,112.17,70,58
+game physics explained,B,25,3312,142,90,8.22,80,58
+blinkit zepto 10 minute delivery,A,25,9291,13600,70,14.83,40,57
+app reverse engineering,A,18,16198,78900,50,25.34,20,56
+ai news hindi,A,25,455182,17700000,0,330.43,50,56
+tech news hindi,A,25,175137,10420000,20,92.51,10,56
+how this app works hindi,A,25,22512,270000,40,205.9,40,54
+zomato app,A,20,9325,65900,60,29.94,100,54
+reverse engineering android app,A,20,3062,12450,80,25.34,50,52
+nvidia gpu news,B,24,68360,1975000,20,43.57,20,52
+dlss frame generation,B,22,14176,69000,50,9.58,30,52
+graphics programming,B,19,4174,22115,70,10.34,70,52
+how gpus work,B,25,2733,1770,80,40.74,60,50
+vulkan vs directx,B,14,568,1540,100,2.63,20,50
+upi kaise kaam karta hai,A,25,910,118,90,5.04,80,48
+how apps make money,A,22,10609,309000,40,4.98,40,47
+uber surge pricing,A,18,918,54,80,13.7,80,46
+app kaise paise kamata hai,A,11,4762,153700,50,8.01,0,45
+unreal engine 5 nanite lumen,B,18,152,18,100,13.0,80,45
+rapido uber algorithm,A,1,130,53,100,1.35,100,44
+apps tracking your data,A,23,1659,10660,70,1.34,60,44
+android permissions privacy,A,14,814,43900,80,8.52,70,43
+ray tracing explained,B,24,1302,1225,70,9.5,60,43
+shader compilation stutter,B,24,182,42,90,2.39,60,42
+directx 12 graphics programming,B,6,16,690,100,0.9,17,42
+astrology app india,A,21,456,16700,80,3.85,90,41
+jioastro,A,3,3,15,100,0.16,67,41
+astrotalk,A,13,6752,160000,30,11.56,80,40
+zomato swiggy delivery algorithm,A,21,190,4045,70,5.66,90,36
+candy crush psychology,A,7,1,18,86,0.2,71,34
+astrotalk app,A,11,2995,160000,30,3.24,80,31
+data privacy india,A,22,3230,1491500,20,10.16,40,29
